@@ -3487,23 +3487,23 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          136.04062,
-          34.53797
+          136.03891,
+          34.53594
         ]
       },
       "properties": {
-        "name": "Muro-ji (puente Taiko) y dulces Yomogi-iri Sakae-kyo",
-        "category": "visita",
+        "name": "Eikichi (栄吉) - yomogi-iri kaiten-yaki",
+        "category": "restaurante",
         "city": "Uda",
-        "area": "Muro, Uda (Nara)",
-        "station": "Muroguchi-Ono (linea Kintetsu Osaka) + bus a Muroji; peninsula montanosa de Uda",
-        "notes": "Zona del templo MURO-JI (room de la 'mujer' del Koyasan), en Muro, Uda (Nara). En la entrada esta el PUENTE TAIKO rojo arqueado sobre el rio Muro. Por alli se toman unos dulces 'YOMOGI-IRI SAKAE-KYO' (con yomogi/artemisa; descritos como pastel de tofu frito relleno - CONFIRMAR tipo exacto), junto al cafe 'Kissa Muro'. La tienda podria ser 'Eikichi'. NOTA DE RUTA: Uda esta en la montana al este de Nara, algo apartado (Kintetsu hasta Muroguchi-Ono + bus): excursion larga desde Nara/Osaka. Coordenadas en Muro-ji; afinar la tienda/cafe con enlace de Google Maps. NUEVAS PISTAS (por confirmar): estaria cerca del sando (camino de acceso) de un templo 'SAKAE-JI', y el producto se llama 'YOMOGI' (yomogi-mochi / kusa-mochi, dulce de artemisa). No he podido verificar un templo 'Sakae-ji' en la zona de Uda/Muro, asi que el punto sigue anclado a Muro-ji; afinar con enlace de Google Maps del templo Sakae-ji o de la tienda.",
+        "area": "Muro (sando de Muro-ji), Uda (Nara)",
+        "station": "Muroguchi-Ono (Kintetsu Osaka) + bus a Muroji",
+        "notes": "VERIFICADO (OpenStreetMap): tienda 'よもぎ入り回転焼 栄吉' (Eikichi) en el camino de acceso (sando) del templo Muro-ji, en Muro, Uda (Nara). Producto estrella: KAITEN-YAKI con YOMOGI (よもぎ入り回転焼) = pastelito redondo a la plancha relleno (tipo imagawayaki/dorayaki) con masa de yomogi/artemisa (mugwort). Junto a Muro-ji y su PUENTE TAIKO rojo sobre el rio Muro. ('Sakae-kyo'/'Sakaeji' eran variantes del nombre 栄吉=Eikichi.) Zona de montana al este de Nara: excursion larga desde Nara/Osaka.",
         "hours": null,
         "url": null,
         "priority": "media",
         "day": null,
-        "marker-color": "#1abc9c",
-        "marker-symbol": "religious-buddhist"
+        "marker-color": "#e74c3c",
+        "marker-symbol": "restaurant"
       }
     }
   ]
