@@ -3793,6 +3793,30 @@
         "marker-color": "#1abc9c",
         "marker-symbol": "religious-buddhist"
       }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          139.70369,
+          35.65918
+        ]
+      },
+      "properties": {
+        "name": "Shibuya Hikarie 11F (mirador gratis del cruce)",
+        "category": "visita",
+        "city": "Tokio",
+        "area": "Shibuya (edificio Hikarie)",
+        "station": "Shibuya (conectado directamente al edificio Hikarie)",
+        "notes": "Mirador GRATUITO: en la planta 11 del centro comercial Shibuya Hikarie (Sky Lobby) hay ventanales con vistas en altura de Shibuya y del famoso cruce (scramble) desde arriba, sin pagar. Buena alternativa gratis al Shibuya Sky (de pago) y con AC. Conectado a la estacion de Shibuya. Verificar horario del centro comercial.",
+        "hours": null,
+        "url": null,
+        "priority": "media",
+        "day": null,
+        "marker-color": "#1abc9c",
+        "marker-symbol": "attraction"
+      }
     }
   ]
 }
