@@ -3553,6 +3553,30 @@
         "marker-color": "#e74c3c",
         "marker-symbol": "restaurant"
       }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          139.66855,
+          35.60783
+        ]
+      },
+      "properties": {
+        "name": "Jiyugaoka + pasteleria Aka (fresas daifuku)",
+        "category": "restaurante",
+        "city": "Tokio",
+        "area": "Jiyugaoka, Meguro-ku",
+        "station": "Jiyugaoka (lineas Tokyu Toyoko y Oimachi)",
+        "notes": "Jiyugaoka: barrio elegante y tranquilo del SO de Tokio, famoso por sus PASTELERIAS y cafes (meca de los dulces). Plan: la pasteleria 'AKA' por sus ICHIGO DAIFUKU (mochi relleno de fresa y pasta de judia). LOCAL EXACTO DE 'AKA' POR VERIFICAR (no me sale en OSM): coordenadas ANCLADAS a la estacion de Jiyugaoka; pasar enlace de Google Maps para fijar la tienda. Buen paseo con dulces; combinable con Setagaya (oeste).",
+        "hours": null,
+        "url": null,
+        "priority": "media",
+        "day": null,
+        "marker-color": "#e74c3c",
+        "marker-symbol": "restaurant"
+      }
     }
   ]
 }
