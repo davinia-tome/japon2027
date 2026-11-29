@@ -3745,6 +3745,54 @@
         "marker-color": "#e74c3c",
         "marker-symbol": "restaurant"
       }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          134.68961,
+          34.83797
+        ]
+      },
+      "properties": {
+        "name": "Koko-en (jardin japones)",
+        "category": "visita",
+        "city": "Himeji",
+        "area": "Junto al Castillo de Himeji",
+        "station": "Himeji (JR/Sanyo) + ~15 min a pie (al lado del castillo)",
+        "notes": "Jardin japones de estilo Edo (9 jardines amurallados con estanques, cascadas y casa de te) construido en 1992 junto al Castillo de Himeji, sobre el antiguo barrio samurai. Se combina directamente con el castillo (entrada conjunta disponible). Fresco y con sombra. Coordenadas OSM.",
+        "hours": null,
+        "url": null,
+        "priority": "media",
+        "day": null,
+        "marker-color": "#1abc9c",
+        "marker-symbol": "attraction"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          134.65909,
+          34.88877
+        ]
+      },
+      "properties": {
+        "name": "Engyo-ji (monte Shosha)",
+        "category": "visita",
+        "city": "Himeji",
+        "area": "Monte Shosha, Himeji",
+        "station": "Himeji (JR/Sanyo) + bus (~25-30 min) a Mount Shosha Ropeway + teleferico",
+        "notes": "Templo de montana (Tendai) en el monte Shosha, muy atmosferico entre cedros; se sube en TELEFERICO (ropeway) y luego paseo/bus por el bosque. Aqui se rodo 'El ultimo samurai'. Media jornada; mas fresco por la altura. Combina con el Castillo de Himeji y Koko-en como excursion de dia desde Osaka. Coordenadas OSM.",
+        "hours": null,
+        "url": null,
+        "priority": "media",
+        "day": null,
+        "marker-color": "#1abc9c",
+        "marker-symbol": "religious-buddhist"
+      }
     }
   ]
 }
