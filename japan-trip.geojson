@@ -3649,6 +3649,30 @@
         "marker-color": "#3498db",
         "marker-symbol": "shop"
       }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          135.77121,
+          35.00425
+        ]
+      },
+      "properties": {
+        "name": "Pontocho (callejon tradicional)",
+        "category": "visita",
+        "city": "Kioto",
+        "area": "Nakagyo-ku, junto al rio Kamo",
+        "station": "Sanjo / Gion-Shijo (Keihan); Kyoto-Kawaramachi (Hankyu)",
+        "notes": "Estrecho callejon peatonal de farolillos entre la calle Shijo y Sanjo, paralelo al rio Kamo: de los rincones mas con encanto de Kioto, lleno de restaurantes y casas de te tradicionales (machiya). Mejor pasearlo AL ATARDECER/noche (ambiente y fresco). En verano, muchos restaurantes montan terrazas 'kawayuka/noryo-yuka' sobre el rio Kamo. Aqui esta tambien Hohei Gyoza (ya en el mapa). Combina con Gion. Coordenadas aprox (tramo central).",
+        "hours": null,
+        "url": null,
+        "priority": "media",
+        "day": null,
+        "marker-color": "#1abc9c",
+        "marker-symbol": "attraction"
+      }
     }
   ]
 }
