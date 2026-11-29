@@ -775,17 +775,17 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          null,
-          null
+          139.8079,
+          35.79301
         ]
       },
       "properties": {
         "name": "Furuchon Ichiba (figuras de anime rebajadas)",
         "category": "tienda",
-        "city": null,
-        "area": null,
-        "station": "Pendiente (falta ciudad/ubicacion)",
-        "notes": "Tienda de figuras de anime de segunda mano / rebajadas. PENDIENTE: falta ciudad y ubicacion exacta; no tengo coordenadas verificadas. Pasar ciudad y enlace de Google Maps/direccion para fijarlo.",
+        "city": "Tokio",
+        "area": "Hokima, Adachi-ku (2-32-13, 121-0064)",
+        "station": "Takenotsuka (linea Tobu Skytree) - zona NE de Tokio; verificar bus/paseo",
+        "notes": "Tienda de figuras de anime de SEGUNDA MANO / rebajadas (Furuchon Ichiba). Direccion: 2-32-13 Hokima, Adachi-ku, Tokyo 121-0064. En el NE de Tokio (Adachi); algo apartada de las zonas turisticas. Coordenadas geocodificadas de la direccion (afinar con enlace de Google Maps si hace falta).",
         "hours": null,
         "url": null,
         "priority": "media",
