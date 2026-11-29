@@ -3577,6 +3577,30 @@
         "marker-color": "#e74c3c",
         "marker-symbol": "restaurant"
       }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          139.70407,
+          35.69092
+        ]
+      },
+      "properties": {
+        "name": "One Piece Base Shop (Shinjuku Marui)",
+        "category": "tienda",
+        "city": "Tokio",
+        "area": "Shinjuku Marui Main Building, 4ª planta, 3-30-13 Shinjuku",
+        "station": "Shinjuku (salida este de la estacion JR Shinjuku); Shinjuku-sanchome (metro)",
+        "notes": "Tienda oficial con TODO tipo de articulos del manga/anime ONE PIECE (figuras, ropa, merchandising). En la 4ª planta del Shinjuku Marui Main Building (新宿マルイ本館), direccion 3-30-13 Shinjuku, saliendo por la salida ESTE de la estacion JR de Shinjuku. Dentro de centro comercial (❄️ AC, bueno para el calor). Verificar horario del centro.",
+        "hours": null,
+        "url": null,
+        "priority": "media",
+        "day": null,
+        "marker-color": "#3498db",
+        "marker-symbol": "shop"
+      }
     }
   ]
 }
