@@ -3337,6 +3337,102 @@
         "marker-color": "#9b59b6",
         "marker-symbol": "lodging"
       }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          null,
+          null
+        ]
+      },
+      "properties": {
+        "name": "7-Eleven (konbini - qué probar)",
+        "category": "restaurante",
+        "city": null,
+        "area": null,
+        "station": "N/A (konbini; por todo Japon, 24h)",
+        "notes": "Productos estrella en 7-Eleven: smoothies de FRUTA CONGELADA (compras el vaso con fruta y lo rellenan/baten en maquina), ONIGIRIS (de los mejores konbini para onigiri) y el 'Premium Gold' hamburger stick (hamburguesa en palo).",
+        "hours": null,
+        "url": null,
+        "priority": "media",
+        "day": null,
+        "marker-color": "#e74c3c",
+        "marker-symbol": "restaurant"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          null,
+          null
+        ]
+      },
+      "properties": {
+        "name": "FamilyMart (konbini - qué probar)",
+        "category": "restaurante",
+        "city": null,
+        "area": null,
+        "station": "N/A (konbini; por todo Japon, 24h)",
+        "notes": "En FamilyMart: FAMICHIKI (pollo frito super jugoso, el rey del konbini); se puede pedir el 'Famichiki bun' (pan especial) para montarte un bocata. De postre: 'creamy puff' (petisu de nata) o el pudding.",
+        "hours": null,
+        "url": null,
+        "priority": "media",
+        "day": null,
+        "marker-color": "#e74c3c",
+        "marker-symbol": "restaurant"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          null,
+          null
+        ]
+      },
+      "properties": {
+        "name": "Lawson (konbini - qué probar)",
+        "category": "restaurante",
+        "city": null,
+        "area": null,
+        "station": "N/A (konbini; por todo Japon, 24h)",
+        "notes": "En Lawson: KARAAGE-KUN (bolitas de pollo frito, varios sabores), TAMAGO SANDO (sandwich de huevo cremoso, famosisimo) y los postres de su marca 'Uchi Cafe': roll cake y el Jersey Milk Pudding.",
+        "hours": null,
+        "url": null,
+        "priority": "media",
+        "day": null,
+        "marker-color": "#e74c3c",
+        "marker-symbol": "restaurant"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          null,
+          null
+        ]
+      },
+      "properties": {
+        "name": "Ministop (konbini - qué probar)",
+        "category": "restaurante",
+        "city": null,
+        "area": null,
+        "station": "N/A (konbini; por todo Japon, 24h)",
+        "notes": "En Ministop (tiene zona de comida recien hecha): SOFT SERVE de maquina (helado cremoso, varios sabores de temporada) y el HALO-HALO (postre con hielo raspado, fruta y helado) - perfecto para el calor de julio.",
+        "hours": null,
+        "url": null,
+        "priority": "media",
+        "day": null,
+        "marker-color": "#e74c3c",
+        "marker-symbol": "restaurant"
+      }
     }
   ]
 }
