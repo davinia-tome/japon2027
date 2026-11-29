@@ -3817,6 +3817,30 @@
         "marker-color": "#1abc9c",
         "marker-symbol": "attraction"
       }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          139.79652,
+          35.71064
+        ]
+      },
+      "properties": {
+        "name": "Asakusa Culture Center 8F (mirador gratis de Senso-ji)",
+        "category": "visita",
+        "city": "Tokio",
+        "area": "Asakusa, Taito-ku (frente a Kaminarimon)",
+        "station": "Asakusa (lineas Ginza [metro], Toei Asakusa, Tobu, Tsukuba Express)",
+        "notes": "Centro de informacion turistica de Asakusa (edificio de Kengo Kuma), justo enfrente de la puerta Kaminarimon. En la PLANTA 8 hay una TERRAZA MIRADOR GRATUITA con vistas desde arriba de la calle Nakamise y el templo SENSO-JI, y tambien del Tokyo Skytree. Cafe en esa planta. Perfecto para una foto aerea del templo sin pagar. Verificar horario (suele ~09:00-20:00). Muy cerca de vuestra base en Iriya.",
+        "hours": null,
+        "url": null,
+        "priority": "media",
+        "day": null,
+        "marker-color": "#1abc9c",
+        "marker-symbol": "attraction"
+      }
     }
   ]
 }
