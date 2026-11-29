@@ -3871,17 +3871,17 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          null,
-          null
+          139.56801,
+          35.65402
         ]
       },
       "properties": {
-        "name": "Kamei (ramen)",
+        "name": "Teuchi Mensai Kamei (ramen)",
         "category": "restaurante",
-        "city": null,
-        "area": null,
-        "station": "PENDIENTE DE UBICAR",
-        "notes": "Restaurante de ramen 'Kamei'. PENDIENTE: falta ciudad y ubicacion; hay varios locales con nombres parecidos, asi que no geocodifico sin dato fiable. Pasar CIUDAD y enlace de Google Maps/direccion para fijarlo.",
+        "city": "Tokio",
+        "area": "Kikunodai, Chofu-shi (1-55-1, 182-0007)",
+        "station": "Shibasaki (linea Keio) ~5 min a pie",
+        "notes": "Ramen 'Teuchi Mensai Kamei' con fideos caseros (teuchi). 3,9/5. 1000-2000 yen. En Chofu (oeste de Tokio), cerca de la estacion Shibasaki (Keio). Suele cerrar ciertos dias: verificar. Coordenadas OSM.",
         "hours": null,
         "url": null,
         "priority": "media",
@@ -3895,17 +3895,17 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          null,
-          null
+          139.65871,
+          35.68339
         ]
       },
       "properties": {
-        "name": "Hitosuji (ramen)",
+        "name": "Sosakumen Hitosuji (ramen)",
         "category": "restaurante",
-        "city": null,
-        "area": null,
-        "station": "PENDIENTE DE UBICAR",
-        "notes": "Restaurante de ramen 'Hitosuji'. PENDIENTE: falta ciudad y ubicacion; hay varios locales con nombres parecidos, asi que no geocodifico sin dato fiable. Pasar CIUDAD y enlace de Google Maps/direccion para fijarlo.",
+        "city": "Tokio",
+        "area": "Honan, Suginami-ku (2-18-6, 168-0062)",
+        "station": "Honancho (linea Marunouchi, metro)",
+        "notes": "Ramen creativo 'Sosakumen Hitosuji'. 4,3/5. 1000-2000 yen. En Suginami (oeste de Tokio), junto a la estacion Honancho (Marunouchi). Verificar dias de cierre. Coordenadas OSM.",
         "hours": null,
         "url": null,
         "priority": "media",
@@ -3919,17 +3919,17 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          null,
-          null
+          139.57485,
+          35.6313
         ]
       },
       "properties": {
-        "name": "Shibata (ramen)",
+        "name": "Chukasoba Shibata (中華そば しば田) (ramen)",
         "category": "restaurante",
-        "city": null,
-        "area": null,
-        "station": "PENDIENTE DE UBICAR",
-        "notes": "Restaurante de ramen 'Shibata'. PENDIENTE: falta ciudad y ubicacion; hay varios locales con nombres parecidos, asi que no geocodifico sin dato fiable. Pasar CIUDAD y enlace de Google Maps/direccion para fijarlo.",
+        "city": "Tokio",
+        "area": "Motoizumi, Komae (1-8-12, 201-0013)",
+        "station": "Komae (linea Odakyu) a pocos min a pie",
+        "notes": "Ramen 'Chukasoba Shibata' (chukasoba/shoyu muy valorado). 1000-2000 yen. En Komae (oeste de Tokio), cerca de la estacion Komae (Odakyu). Suele haber cola / dias de cierre: verificar. Coordenadas OSM.",
         "hours": null,
         "url": null,
         "priority": "media",
