@@ -3433,6 +3433,30 @@
         "marker-color": "#e74c3c",
         "marker-symbol": "restaurant"
       }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          null,
+          null
+        ]
+      },
+      "properties": {
+        "name": "Daily Yamazaki (konbini - pan recién hecho)",
+        "category": "restaurante",
+        "city": null,
+        "area": null,
+        "station": "N/A (konbini; por todo Japon)",
+        "notes": "Konbini de la marca Yamazaki (panaderia): algunas tiendas tienen HORNO PROPIO y sacan panecillos y MELONPAN RECIEN HECHOS (ademas de otros bollos y pan de curry). Buscar las que llevan panaderia 'Daily Hot' para el pan caliente. Sin ubicacion fija.",
+        "hours": null,
+        "url": null,
+        "priority": "media",
+        "day": null,
+        "marker-color": "#e74c3c",
+        "marker-symbol": "restaurant"
+      }
     }
   ]
 }
