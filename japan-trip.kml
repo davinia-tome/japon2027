@@ -513,7 +513,7 @@ Zona: Hankyu Osaka-umeda
 Estacion: Osaka-umeda (linea Hankyu Kyoto)
 Tren turistico/tematico con decoracion tradicional japonesa en la linea Hankyu Kyoto. Recorrido: Osaka-umeda -&gt; Kyoto-kawaramachi. Sin recargo (tarifa normal Hankyu, sin reserva), pero SOLO circula ciertos dias (fines de semana/festivos) - VERIFICAR calendario. Punto situado en la estacion de origen (Osaka-umeda). Coordenadas aproximadas.</description><styleUrl>#s_transporte</styleUrl><Point><coordinates>135.4983,34.7055,0</coordinates></Point></Placemark>
 </Folder>
-<Folder><name>alojamiento (3)</name>
+<Folder><name>alojamiento (4)</name>
 <Placemark><name>e-stay Namba (hostel)</name><description>Ciudad: Osaka
 Zona: Namba
 Estacion: Namba (lineas Midosuji/Yotsubashi/Sennichimae, metro + Nankai/Kintetsu) -- aprox.
@@ -529,6 +529,11 @@ Zona: Mibu-Amagaike 35-53, Nakagyo-ku
 Estacion: Cerca de Nijo (JR Sagano/San&#x27;in + linea Tozai, metro) y Shijo-Omiya/Omiya (Hankyu, Randen)
 RESERVA con opcion de CANCELACION en Booking (371 EUR), 2 adultos + 2 ninos (7 y 11). Fechas: check-in 2027-07-15, check-out 2027-07-19 (4 noches) -&gt; encaja con la Fase 2 (Kioto). Direccion: Kioto, Nakagyo-ku, Mibu-Amagaike 35-53. Ubicacion (centro-oeste de Kioto): BIEN para Arashiyama (JR Sagano directo desde Nijo) y para moverse en metro Tozai/Hankyu/Randen; Higashiyama/Gion y Fushimi quedan algo mas lejos (bus o 1 transbordo). Shinkansen a Nagoya: Nijo -&gt; Kyoto Station (1 parada). Coordenadas APROXIMADAS (zona Mibu/Nijo); confirmar direccion exacta. URL: https://www.booking.com/hotel/jp/feng-ting-ri-shi-xiao-wu-...kyoto-shi.es.html
 https://www.booking.com/hotel/jp/feng-ting-ri-shi-xiao-wu-jrdi-xia-tie-er-tiao-yi-yoritu-bu-4fen-xian-s-kyoto-shi.es.html</description><styleUrl>#s_alojamiento</styleUrl><Point><coordinates>135.74074,35.0074,0</coordinates></Point></Placemark>
+<Placemark><name>Louis Stage Iriya (alojamiento Tokio - RESERVADO)</name><description>Ciudad: Tokio
+Zona: Iriya, Taito-ku (NE, cerca de Ueno/Asakusa)
+Estacion: Iriya (linea Hibiya, metro); cerca de Uguisudani (JR Yamanote) y Ueno
+RESERVA (Booking) para la fase de Tokio, 2 adultos + 2 ninos. FECHAS a CONFIRMAR: el enlace no las trae; segun el plan serian 23 jul -&gt; 1 ago (9 noches). En Iriya (Taito-ku), NORESTE de Tokio. UBICACION: EXCELENTE para Asakusa, Ueno/Ameyoko, Yanaka, Kappabashi, Katsushika/Yotsugi y sobre todo el Sumidagawa Hanabi (rio Sumida, al lado); acceso general por Hibiya + Yamanote (Uguisudani/Ueno). Mas lejos del oeste (Shibuya/Harajuku/Setagaya) y de Kawagoe (via Ueno/Ikebukuro). Coordenadas APROXIMADAS (zona Iriya); confirmar direccion exacta. URL: https://www.booking.com/hotel/jp/yi-you-louis-stage-iriya.es.html
+https://www.booking.com/hotel/jp/yi-you-louis-stage-iriya.es.html</description><styleUrl>#s_alojamiento</styleUrl><Point><coordinates>139.78458,35.72071,0</coordinates></Point></Placemark>
 </Folder>
 </Document>
 </kml>
