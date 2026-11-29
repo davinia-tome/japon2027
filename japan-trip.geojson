@@ -3481,6 +3481,30 @@
         "marker-color": "#1abc9c",
         "marker-symbol": "religious-buddhist"
       }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          null,
+          null
+        ]
+      },
+      "properties": {
+        "name": "Puente Taiko + dulces Sakae-kyo (POR VERIFICAR)",
+        "category": "restaurante",
+        "city": null,
+        "area": null,
+        "station": "N/A - PENDIENTE DE UBICAR",
+        "notes": "PENDIENTE DE VERIFICAR Y GEOCODIFICAR (nombres no confirmados, falta ciudad/enlace). Datos recordados: zona de un PUENTE TAIKO (太鼓橋, puente arqueado; el mas famoso es el del Sumiyoshi Taisha en Osaka - por confirmar); cerca, un santuario 'Yomogi-iri'; y unos dulces 'Sakae-kyo' descritos como un PASTEL DE TOFU FRITO RELLENO (posible aburaage/inari dulce-salado), que se toman al lado de un cafe 'Kissa Murou'; la tienda podria llamarse 'Eikichi'. ACCION: pasar ciudad o enlaces de Google Maps / nombres en japones para fijar.",
+        "hours": null,
+        "url": null,
+        "priority": "media",
+        "day": null,
+        "marker-color": "#e74c3c",
+        "marker-symbol": "restaurant"
+      }
     }
   ]
 }
