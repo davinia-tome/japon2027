@@ -3745,6 +3745,30 @@
         "marker-color": "#e74c3c",
         "marker-symbol": "restaurant"
       }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          139.721,
+          35.652
+        ]
+      },
+      "properties": {
+        "name": "Dolce Tacubo (pasteleria - creamy puff)",
+        "category": "restaurante",
+        "city": "Tokio",
+        "area": "Minami-Azabu / Hiroo (Minato-ku)",
+        "station": "Hiroo (linea Hibiya, metro) - verificar",
+        "notes": "Pasteleria italiana 'Dolce Tacubo' en Tokio, muy valorada; famosa por sus CHOUX / cream puffs (petisus de nata rellenos al momento). LOCAL EXACTO POR VERIFICAR (no me sale en OSM; suele estar en Minami-Azabu/Hiroo, Minato-ku): coordenadas aproximadas, pasar enlace de Google Maps para fijar.",
+        "hours": null,
+        "url": null,
+        "priority": "media",
+        "day": null,
+        "marker-color": "#e74c3c",
+        "marker-symbol": "restaurant"
+      }
     }
   ]
 }
