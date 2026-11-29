@@ -3673,6 +3673,54 @@
         "marker-color": "#1abc9c",
         "marker-symbol": "attraction"
       }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          135.78132,
+          34.99648
+        ]
+      },
+      "properties": {
+        "name": "Ninenzaka y Sannenzaka (cuestas tradicionales)",
+        "category": "visita",
+        "city": "Kioto",
+        "area": "Higashiyama sur (camino a Kiyomizu-dera)",
+        "station": "Kiyomizu-Gojo (Keihan) + paseo; o bus",
+        "notes": "Las dos cuestas empedradas mas bonitas de Kioto, con casas de madera tradicionales, tiendas de dulces/souvenirs y casas de te, de camino a Kiyomizu-dera. Muy concurridas: mejor TEMPRANO. Combinan con Kiyomizu-dera, Kodai-ji y Gion el mismo dia (Higashiyama sur). OJO: son escaleras/cuestas (no aptas para bici). Coordenadas aprox.",
+        "hours": null,
+        "url": null,
+        "priority": "media",
+        "day": null,
+        "marker-color": "#1abc9c",
+        "marker-symbol": "attraction"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          135.7829,
+          35.01607
+        ]
+      },
+      "properties": {
+        "name": "Santuario Heian (Heian-jingu)",
+        "category": "visita",
+        "city": "Kioto",
+        "area": "Okazaki, Sakyo-ku",
+        "station": "Higashiyama (linea Tozai, metro); cerca del zoo y museos de Okazaki",
+        "notes": "Gran santuario sintoista de 1895 (conmemora 1100 anos de Kioto como capital), con un enorme TORII rojo a la entrada y un bonito jardin japones (Shin'en, de pago) con estanques y cerezos llorones. En Okazaki (Higashiyama norte), cerca del Paseo del Filosofo/Nanzen-ji. Coordenadas aprox.",
+        "hours": null,
+        "url": null,
+        "priority": "media",
+        "day": null,
+        "marker-color": "#1abc9c",
+        "marker-symbol": "religious-shinto"
+      }
     }
   ]
 }
