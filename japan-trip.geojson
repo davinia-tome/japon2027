@@ -3841,6 +3841,30 @@
         "marker-color": "#1abc9c",
         "marker-symbol": "attraction"
       }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          135.50096,
+          34.67326
+        ]
+      },
+      "properties": {
+        "name": "Daimaru Shinsaibashi (grandes almacenes)",
+        "category": "tienda",
+        "city": "Osaka",
+        "area": "Shinsaibashi, Chuo-ku",
+        "station": "Shinsaibashi (lineas Midosuji/Nagahori, metro); junto a la galeria Shinsaibashi-suji",
+        "notes": "Grandes almacenes historicos en Shinsaibashi (edificio art deco de Vories). SUELEN TENER RUTAS DE SELLOS por capas/etapas (stamp rally, a menudo tematicas de personajes/anime en temporada) - preguntar/consultar al llegar. Tambien buen refugio ❄️ del calor, con planta de comida (depachika). Junto a la galeria comercial Shinsaibashi-suji y a un paso de Dotonbori/Namba. Coordenadas OSM.",
+        "hours": null,
+        "url": null,
+        "priority": "media",
+        "day": null,
+        "marker-color": "#3498db",
+        "marker-symbol": "shop"
+      }
     }
   ]
 }
