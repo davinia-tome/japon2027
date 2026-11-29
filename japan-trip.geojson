@@ -3745,6 +3745,30 @@
         "marker-color": "#e74c3c",
         "marker-symbol": "restaurant"
       }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          132.46188,
+          34.3913
+        ]
+      },
+      "properties": {
+        "name": "Okonomimura (お好み村) - okonomiyaki",
+        "category": "restaurante",
+        "city": "Hiroshima",
+        "area": "三川町",
+        "station": "Hondori / Hatchobori (tranvia) si es Hiroshima; verificar",
+        "notes": "Edificio con MUCHOS puestos de OKONOMIYAKI (tortitas japonesas) en varias plantas, para elegir y comer al momento. OSM lo ubica en Hiroshima. NOTA: la 'Okonomimura' mas famosa es la de HIROSHIMA (okonomiyaki estilo Hiroshima, en capas con fideos); tambien hay una en Osaka (Sennichimae, estilo Kansai/mezclado). CONFIRMAR cual quieres (Hiroshima no esta en la ruta actual; Osaka si). Coordenadas segun OSM.",
+        "hours": null,
+        "url": null,
+        "priority": "media",
+        "day": null,
+        "marker-color": "#e74c3c",
+        "marker-symbol": "restaurant"
+      }
     }
   ]
 }
