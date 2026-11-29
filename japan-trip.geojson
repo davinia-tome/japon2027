@@ -3593,10 +3593,10 @@
         "city": "Tokio",
         "area": "Shinjuku Marui Main Building, 4ª planta, 3-30-13 Shinjuku",
         "station": "Shinjuku (salida este de la estacion JR Shinjuku); Shinjuku-sanchome (metro)",
-        "notes": "Tienda oficial con TODO tipo de articulos del manga/anime ONE PIECE (figuras, ropa, merchandising). En la 4ª planta del Shinjuku Marui Main Building (新宿マルイ本館), direccion 3-30-13 Shinjuku, saliendo por la salida ESTE de la estacion JR de Shinjuku. Dentro de centro comercial (❄️ AC, bueno para el calor). Verificar horario del centro.",
+        "notes": "Tienda oficial con TODO tipo de articulos del manga/anime ONE PIECE (figuras, ropa, merchandising). En la 4ª planta del Shinjuku Marui Main Building (新宿マルイ本館), direccion 3-30-13 Shinjuku, saliendo por la salida ESTE de la estacion JR de Shinjuku. Dentro de centro comercial (❄️ AC, bueno para el calor). Verificar horario del centro. IMPORTANTE - ACCESO POR SORTEO: para entrar hay que registrarse en la web 'One Piece Base', tener una cuenta de Bandai Namco Japan, elegir dia y hora y resultar elegido en el SORTEO (no es entrada libre). Gestionarlo con antelacion desde la web oficial.",
         "hours": null,
         "url": null,
-        "priority": "media",
+        "priority": "alta",
         "day": null,
         "marker-color": "#3498db",
         "marker-symbol": "shop"
