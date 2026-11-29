@@ -3457,6 +3457,30 @@
         "marker-color": "#e74c3c",
         "marker-symbol": "restaurant"
       }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          135.77369,
+          34.97608
+        ]
+      },
+      "properties": {
+        "name": "Templo Tofuku-ji",
+        "category": "visita",
+        "city": "Kioto",
+        "area": "Higashiyama sur (cerca de Fushimi)",
+        "station": "Tofukuji (linea JR Nara / Keihan), a 1 parada de Fushimi Inari",
+        "notes": "Gran templo zen (cabeza de la escuela Rinzai), famoso por el puente cubierto TSUTENKYO sobre el valle de arces Sengyokukan: espectacular en otono (momiji) y muy verde/fresco en verano. Tambien el jardin moderno Hojo (geometrico, de Mirei Shigemori). Muy cerca de Fushimi Inari (1 parada): COMBINAN el mismo dia (D6). Verificar horario (suele ~09:00-16:00, algunas zonas de pago). Coordenadas aprox.",
+        "hours": null,
+        "url": null,
+        "priority": "media",
+        "day": null,
+        "marker-color": "#1abc9c",
+        "marker-symbol": "religious-buddhist"
+      }
     }
   ]
 }
