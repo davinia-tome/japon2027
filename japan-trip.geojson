@@ -3505,6 +3505,30 @@
         "marker-color": "#e74c3c",
         "marker-symbol": "restaurant"
       }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          139.78366,
+          35.64546
+        ]
+      },
+      "properties": {
+        "name": "Toyosu Senkyakubanrai (calle gastronomica + ashiyu)",
+        "category": "visita",
+        "city": "Tokio",
+        "area": "Toyosu, Koto-ku (junto al mercado de Toyosu)",
+        "station": "Shijomae (linea Yurikamome); Toyosu (linea Yurakucho, metro)",
+        "notes": "Complejo junto al mercado de Toyosu (abierto 2024): calle gastronomica de ambiente Edo con puestos de sushi, marisco y street food, mas el onsen Manyo Club. EN LA PLANTA 8: un ASHIYU GARDEN (jardin de baño de pies) con footbath GRATUITO para remojar los pies mientras se ven las VISTAS DE LA BAHIA/mar de Tokio. Buen plan para el calor y con ninos (descanso de pies). Combinable con el mercado de Toyosu (sushi fresco) por la manana. Coordenadas aprox.",
+        "hours": null,
+        "url": null,
+        "priority": "media",
+        "day": null,
+        "marker-color": "#1abc9c",
+        "marker-symbol": "attraction"
+      }
     }
   ]
 }
