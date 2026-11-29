@@ -3865,6 +3865,78 @@
         "marker-color": "#3498db",
         "marker-symbol": "shop"
       }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          null,
+          null
+        ]
+      },
+      "properties": {
+        "name": "Kamei (ramen)",
+        "category": "restaurante",
+        "city": null,
+        "area": null,
+        "station": "PENDIENTE DE UBICAR",
+        "notes": "Restaurante de ramen 'Kamei'. PENDIENTE: falta ciudad y ubicacion; hay varios locales con nombres parecidos, asi que no geocodifico sin dato fiable. Pasar CIUDAD y enlace de Google Maps/direccion para fijarlo.",
+        "hours": null,
+        "url": null,
+        "priority": "media",
+        "day": null,
+        "marker-color": "#e74c3c",
+        "marker-symbol": "restaurant"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          null,
+          null
+        ]
+      },
+      "properties": {
+        "name": "Hitosuji (ramen)",
+        "category": "restaurante",
+        "city": null,
+        "area": null,
+        "station": "PENDIENTE DE UBICAR",
+        "notes": "Restaurante de ramen 'Hitosuji'. PENDIENTE: falta ciudad y ubicacion; hay varios locales con nombres parecidos, asi que no geocodifico sin dato fiable. Pasar CIUDAD y enlace de Google Maps/direccion para fijarlo.",
+        "hours": null,
+        "url": null,
+        "priority": "media",
+        "day": null,
+        "marker-color": "#e74c3c",
+        "marker-symbol": "restaurant"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          null,
+          null
+        ]
+      },
+      "properties": {
+        "name": "Shibata (ramen)",
+        "category": "restaurante",
+        "city": null,
+        "area": null,
+        "station": "PENDIENTE DE UBICAR",
+        "notes": "Restaurante de ramen 'Shibata'. PENDIENTE: falta ciudad y ubicacion; hay varios locales con nombres parecidos, asi que no geocodifico sin dato fiable. Pasar CIUDAD y enlace de Google Maps/direccion para fijarlo.",
+        "hours": null,
+        "url": null,
+        "priority": "media",
+        "day": null,
+        "marker-color": "#e74c3c",
+        "marker-symbol": "restaurant"
+      }
     }
   ]
 }
