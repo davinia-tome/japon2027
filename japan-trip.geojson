@@ -3625,6 +3625,30 @@
         "marker-color": "#3498db",
         "marker-symbol": "shop"
       }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          139.76712,
+          35.68123
+        ]
+      },
+      "properties": {
+        "name": "Jump Shop (figuras y merchandising de anime)",
+        "category": "tienda",
+        "city": "Tokio",
+        "area": "Tokyo Station (Tokyo Character Street) - una de sus sedes",
+        "station": "Tokyo (First Avenue, lado Yaesu). Tambien en Tokyo Skytree (Solamachi), Odaiba, etc.",
+        "notes": "Tienda oficial de SHUEISHA/Weekly Shonen Jump: figuras y merchandising de anime/manga (One Piece, Dragon Ball, Naruto, Demon Slayer, Jujutsu Kaisen, My Hero Academia...). CADENA con varias sedes en Tokio; coordenadas puestas en la de la estacion de Tokio (Tokyo Character Street, junto a la Dragon Ball Store), reasignable a la de Tokyo Skytree/Solamachi u otra que caiga en la ruta. Dentro de centro comercial ❄️.",
+        "hours": null,
+        "url": null,
+        "priority": "media",
+        "day": null,
+        "marker-color": "#3498db",
+        "marker-symbol": "shop"
+      }
     }
   ]
 }
