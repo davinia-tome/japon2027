@@ -3535,19 +3535,19 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          139.7006,
-          35.6896
+          139.70244,
+          35.69495
         ]
       },
       "properties": {
-        "name": "10-yen sushi (Shinjuku) - POR VERIFICAR",
+        "name": "Namae-no-nai Sushiya (名前のない寿司屋) - 10 yen sushi, Shinjuku",
         "category": "restaurante",
         "city": "Tokio",
         "area": "Shinjuku",
         "station": "Shinjuku (JR Yamanote y varias lineas)",
-        "notes": "Sitio de sushi en Shinjuku conocido por una oferta de sushi a 10 yenes (gancho/promocion, normalmente limitada; el resto a precio normal). LOCAL EXACTO POR VERIFICAR: no he podido confirmar nombre/ubicacion en fuentes fiables; coordenadas ANCLADAS a la estacion de Shinjuku como referencia. Pasar enlace de Google Maps para fijarlo y confirmar condiciones de la oferta.",
+        "notes": "'El restaurante de sushi sin nombre' en Shinjuku, conocido por su sushi a 10 YENES (gancho/promocion). Coordenadas de OpenStreetMap. Enlace Google: https://share.google/kwuDycbWqjuOXtq9i . Verificar horario y condiciones de la oferta (suele haber cola).",
         "hours": null,
-        "url": null,
+        "url": "https://share.google/kwuDycbWqjuOXtq9i",
         "priority": "media",
         "day": null,
         "marker-color": "#e74c3c",
