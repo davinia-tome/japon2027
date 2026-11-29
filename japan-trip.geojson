@@ -3721,6 +3721,30 @@
         "marker-color": "#1abc9c",
         "marker-symbol": "religious-shinto"
       }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          135.77483,
+          35.00399
+        ]
+      },
+      "properties": {
+        "name": "Ichiryumanbai (tsukemen/dipping noodles) - Teramachi",
+        "category": "restaurante",
+        "city": "Kioto",
+        "area": "Teramachi (Nakagyo-ku)",
+        "station": "Kyoto-Kawaramachi (Hankyu) / Sanjo (Keihan); calle comercial Teramachi",
+        "notes": "Restaurante de TSUKEMEN (dipping noodles: fideos que se mojan en un caldo concentrado aparte) en la zona de Teramachi, Kioto. Coordenadas de OpenStreetMap.",
+        "hours": null,
+        "url": null,
+        "priority": "media",
+        "day": null,
+        "marker-color": "#e74c3c",
+        "marker-symbol": "restaurant"
+      }
     }
   ]
 }
