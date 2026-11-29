@@ -33,7 +33,7 @@ Estacion: Okayama (JR y Shinkansen Sanyo), salida oeste
 Horario: 10:00-18:00 (ultima entrada 17:30). Cierra lunes y durante cambios de exposicion.
 Museo de historia y cultura de la ciudad de Okayama, a pocos minutos a pie de la estacion de Okayama (salida oeste). QUE VER (a VERIFICAR contenidos/exposicion temporal y horarios en la web oficial): recorrido por la historia local desde la arqueologia y la epoca de la ciudad-castillo (joka-machi) hasta la era moderna, con maquetas y objetos; suele incluir una seccion sobre el bombardeo aereo de Okayama en la II GM. Tiene ademas salas de exposiciones temporales. Encaja como complemento cultural el mismo dia que el Castillo de Okayama y el jardin Koraku-en, y de paso hacia Kurashiki. Coordenadas APROXIMADAS (zona estacion); pasar enlace de Google Maps para fijar el local.</description><styleUrl>#s_museo</styleUrl><Point><coordinates>133.9178,34.6668,0</coordinates></Point></Placemark>
 </Folder>
-<Folder><name>visita (52)</name>
+<Folder><name>visita (57)</name>
 <Placemark><name>Barrio de Shibamata</name><description>Ciudad: Tokio
 Zona: Katsushika-ku
 Estacion: Shibamata (linea Keisei Kanamachi)
@@ -94,7 +94,7 @@ Gran jardin nacional que combina estilos japones, ingles y frances; de los mejor
 Zona: Minoo, norte de Osaka
 Estacion: Sin estacion; bus desde Senri-Chuo o estacion Minoo (Hankyu) -- verificar
 Horario: L-V y domingos 08:00-17:00; sabados 08:00-18:00 (ultima entrada 30 min antes). Abierto a diario.
-Templo conocido por los miles de munecos daruma (amuletos de la buena suerte / &#x27;ganar&#x27;) repartidos por todo el recinto. En las montanas de Minoo, al norte de Osaka: acceso algo complicado sin coche (bus), verificar transporte. Coordenadas aproximadas.</description><styleUrl>#s_visita</styleUrl><Point><coordinates>135.5035,34.8614,0</coordinates></Point></Placemark>
+Templo conocido por los miles de munecos daruma (amuletos de la buena suerte / &#x27;ganar&#x27;) repartidos por todo el recinto. En las montanas de Minoo, al norte de Osaka: acceso algo complicado sin coche (bus), verificar transporte. Coordenadas aproximadas. Tiene ademas una RUTA DE SELLOS por capas/etapas (sellos que se van juntando a lo largo del recorrido por el recinto): divertido para hacer con ninos mientras se visita.</description><styleUrl>#s_visita</styleUrl><Point><coordinates>135.5035,34.8614,0</coordinates></Point></Placemark>
 <Placemark><name>Nakazakicho</name><description>Ciudad: Osaka
 Zona: Kita-ku (al norte de Umeda)
 Estacion: Nakazakicho (linea Tanimachi, metro)
@@ -284,8 +284,28 @@ Zona: Hongu-cho, Tanabe (Wakayama)
 Estacion: Bus desde Kii-Tanabe (JR) o Shingu; peninsula de Kii (sin tren directo)
 Horario: Santuario a diario (recinto ~06:00-19:00 aprox., verificar)
 Gran santuario, corazon espiritual del Kumano Kodo (Patrimonio de la Humanidad). RUTA FACIL CON NINOS: el tramo final &#x27;Hosshinmon-oji -&gt; Hongu Taisha&#x27; (~7 km, mayormente cuesta abajo, 2-3 h por bosque y aldeas) es el mas accesible y popular; se puede acortar cogiendo el bus a Hosshinmon-oji y bajando. Cerca: OYUNOHARA (el torii mas grande de Japon, impresionante para ninos) y los onsen de Yunomine/Kawayu (banos de rio). NOTA DE RUTA: peninsula de Kii, lejos (sin tren, se llega en bus desde Kii-Tanabe/Shingu); pata aparte de 1-2 noches (onsen + Kumano). Coordenadas del santuario.</description><styleUrl>#s_visita</styleUrl><Point><coordinates>135.77363,33.84035,0</coordinates></Point></Placemark>
+<Placemark><name>Templo Tofuku-ji</name><description>Ciudad: Kioto
+Zona: Higashiyama sur (cerca de Fushimi)
+Estacion: Tofukuji (linea JR Nara / Keihan), a 1 parada de Fushimi Inari
+Gran templo zen (cabeza de la escuela Rinzai), famoso por el puente cubierto TSUTENKYO sobre el valle de arces Sengyokukan: espectacular en otono (momiji) y muy verde/fresco en verano. Tambien el jardin moderno Hojo (geometrico, de Mirei Shigemori). Muy cerca de Fushimi Inari (1 parada): COMBINAN el mismo dia (D6). Verificar horario (suele ~09:00-16:00, algunas zonas de pago). Coordenadas aprox.</description><styleUrl>#s_visita</styleUrl><Point><coordinates>135.77369,34.97608,0</coordinates></Point></Placemark>
+<Placemark><name>Toyosu Senkyakubanrai (calle gastronomica + ashiyu)</name><description>Ciudad: Tokio
+Zona: Toyosu, Koto-ku (junto al mercado de Toyosu)
+Estacion: Shijomae (linea Yurikamome); Toyosu (linea Yurakucho, metro)
+Complejo junto al mercado de Toyosu (abierto 2024): calle gastronomica de ambiente Edo con puestos de sushi, marisco y street food, mas el onsen Manyo Club. EN LA PLANTA 8: un ASHIYU GARDEN (jardin de baño de pies) con footbath GRATUITO para remojar los pies mientras se ven las VISTAS DE LA BAHIA/mar de Tokio. Buen plan para el calor y con ninos (descanso de pies). Combinable con el mercado de Toyosu (sushi fresco) por la manana. Coordenadas aprox.</description><styleUrl>#s_visita</styleUrl><Point><coordinates>139.78366,35.64546,0</coordinates></Point></Placemark>
+<Placemark><name>Pontocho (callejon tradicional)</name><description>Ciudad: Kioto
+Zona: Nakagyo-ku, junto al rio Kamo
+Estacion: Sanjo / Gion-Shijo (Keihan); Kyoto-Kawaramachi (Hankyu)
+Estrecho callejon peatonal de farolillos entre la calle Shijo y Sanjo, paralelo al rio Kamo: de los rincones mas con encanto de Kioto, lleno de restaurantes y casas de te tradicionales (machiya). Mejor pasearlo AL ATARDECER/noche (ambiente y fresco). En verano, muchos restaurantes montan terrazas &#x27;kawayuka/noryo-yuka&#x27; sobre el rio Kamo. Aqui esta tambien Hohei Gyoza (ya en el mapa). Combina con Gion. Coordenadas aprox (tramo central).</description><styleUrl>#s_visita</styleUrl><Point><coordinates>135.77121,35.00425,0</coordinates></Point></Placemark>
+<Placemark><name>Ninenzaka y Sannenzaka (cuestas tradicionales)</name><description>Ciudad: Kioto
+Zona: Higashiyama sur (camino a Kiyomizu-dera)
+Estacion: Kiyomizu-Gojo (Keihan) + paseo; o bus
+Las dos cuestas empedradas mas bonitas de Kioto, con casas de madera tradicionales, tiendas de dulces/souvenirs y casas de te, de camino a Kiyomizu-dera. Muy concurridas: mejor TEMPRANO. Combinan con Kiyomizu-dera, Kodai-ji y Gion el mismo dia (Higashiyama sur). OJO: son escaleras/cuestas (no aptas para bici). Coordenadas aprox.</description><styleUrl>#s_visita</styleUrl><Point><coordinates>135.78132,34.99648,0</coordinates></Point></Placemark>
+<Placemark><name>Santuario Heian (Heian-jingu)</name><description>Ciudad: Kioto
+Zona: Okazaki, Sakyo-ku
+Estacion: Higashiyama (linea Tozai, metro); cerca del zoo y museos de Okazaki
+Gran santuario sintoista de 1895 (conmemora 1100 anos de Kioto como capital), con un enorme TORII rojo a la entrada y un bonito jardin japones (Shin&#x27;en, de pago) con estanques y cerezos llorones. En Okazaki (Higashiyama norte), cerca del Paseo del Filosofo/Nanzen-ji. Coordenadas aprox.</description><styleUrl>#s_visita</styleUrl><Point><coordinates>135.7829,35.01607,0</coordinates></Point></Placemark>
 </Folder>
-<Folder><name>tienda (11)</name>
+<Folder><name>tienda (14)</name>
 <Placemark><name>Taishakuten Sando (calle de tiendas)</name><description>Ciudad: Tokio
 Zona: Shibamata, Katsushika-ku
 Estacion: Shibamata (linea Keisei Kanamachi)
@@ -330,6 +350,18 @@ Juguetería mítica de varias plantas en la avenida Omotesando (Harajuku): Snoop
 Zona: Kawagoe (Saitama)
 Estacion: Hon-Kawagoe (Seibu Shinjuku) / Kawagoe (JR/Tobu Tojo) + bus/paseo
 &#x27;Callejon de las tiendas de dulces&#x27; (Penny Candy Alley): callecita empedrada con tiendas tradicionales de dagashi (chuches a la antigua) y especialidades de Kawagoe como dulces y helado de boniato morado (satsumaimo), senbei gigantes, dango y karinto. Ambiente retro, ideal con ninos. Junto a Kurazukuri / Toki no Kane. Coordenadas APROXIMADAS.</description><styleUrl>#s_tienda</styleUrl><Point><coordinates>139.482,35.9267,0</coordinates></Point></Placemark>
+<Placemark><name>One Piece Base Shop (Shinjuku Marui)</name><description>Ciudad: Tokio
+Zona: Shinjuku Marui Main Building, 4ª planta, 3-30-13 Shinjuku
+Estacion: Shinjuku (salida este de la estacion JR Shinjuku); Shinjuku-sanchome (metro)
+Tienda oficial con TODO tipo de articulos del manga/anime ONE PIECE (figuras, ropa, merchandising). En la 4ª planta del Shinjuku Marui Main Building (新宿マルイ本館), direccion 3-30-13 Shinjuku, saliendo por la salida ESTE de la estacion JR de Shinjuku. Dentro de centro comercial (❄️ AC, bueno para el calor). Verificar horario del centro. IMPORTANTE - ACCESO POR SORTEO: para entrar hay que registrarse en la web &#x27;One Piece Base&#x27;, tener una cuenta de Bandai Namco Japan, elegir dia y hora y resultar elegido en el SORTEO (no es entrada libre). Gestionarlo con antelacion desde la web oficial.</description><styleUrl>#s_tienda</styleUrl><Point><coordinates>139.70407,35.69092,0</coordinates></Point></Placemark>
+<Placemark><name>Dragon Ball Store (Tokyo Station)</name><description>Ciudad: Tokio
+Zona: Tokyo Station (Tokyo Character Street, lado Yaesu)
+Estacion: Tokyo (JR + Shinkansen + metro Marunouchi); zona subterranea First Avenue, salida Yaesu
+Tienda oficial de DRAGON BALL dentro de la estacion de Tokio, en la &#x27;Tokyo Character Street&#x27; (First Avenue Tokyo Station, planta subterranea del lado YAESU) - una galeria con muchas tiendas de anime/personajes (Pokemon, Ghibli/Donguri, Jump, etc.), ideal para un rato ❄️ con AC. Merchandising de Dragon Ball. Verificar horario (suele ~10:00-20:30). Coordenadas en la estacion de Tokio.</description><styleUrl>#s_tienda</styleUrl><Point><coordinates>139.76712,35.68123,0</coordinates></Point></Placemark>
+<Placemark><name>Jump Shop (figuras y merchandising de anime)</name><description>Ciudad: Tokio
+Zona: Tokyo Station (Tokyo Character Street) - una de sus sedes
+Estacion: Tokyo (First Avenue, lado Yaesu). Tambien en Tokyo Skytree (Solamachi), Odaiba, etc.
+Tienda oficial de SHUEISHA/Weekly Shonen Jump: figuras y merchandising de anime/manga (One Piece, Dragon Ball, Naruto, Demon Slayer, Jujutsu Kaisen, My Hero Academia...). CADENA con varias sedes en Tokio; coordenadas puestas en la de la estacion de Tokio (Tokyo Character Street, junto a la Dragon Ball Store), reasignable a la de Tokyo Skytree/Solamachi u otra que caiga en la ruta. Dentro de centro comercial ❄️.</description><styleUrl>#s_tienda</styleUrl><Point><coordinates>139.76712,35.68123,0</coordinates></Point></Placemark>
 </Folder>
 <Folder><name>actividad (26)</name>
 <Placemark><name>Torneo de sumo de Nagoya (Nagoya Basho)</name><description>Ciudad: Nagoya
@@ -459,7 +491,7 @@ Estacion: Kii-Katsuura (linea JR Kisei) + bus a Nachi-no-Taki; peninsula de Kii
 Horario: 14 de julio (anual); CONFIRMAR horario de la procesion
 Gran festival del fuego en el santuario Kumano Nachi Taisha, junto a las Cataratas de Nachi (la cascada mas alta de Japon). FECHA FIJA: 14 de julio cada ano (CONFIRMAR horario/edicion). Procesion con 12 grandes mikoshi en forma de abanico y enormes antorchas encendidas (~50 kg) que purifican el camino; muy espectacular. NOTA DE RUTA: en la peninsula de Kii (sur de Wakayama), LEJOS del corredor del viaje (~4 h desde Osaka); el 14 jul estariais en Osaka (coincide con el dia de USJ), asi que solo encaja si dedicais una pata aparte a Kumano/Kii. Coordenadas en el santuario/cascada.</description><styleUrl>#s_actividad</styleUrl><Point><coordinates>135.89044,33.66843,0</coordinates></Point></Placemark>
 </Folder>
-<Folder><name>restaurante (11)</name>
+<Folder><name>restaurante (14)</name>
 <Placemark><name>Itamae Sushi Shinbashi</name><description>Ciudad: Tokio
 Zona: Shinbashi, Minato-ku
 Estacion: Shinbashi (JR y lineas Ginza/Asakusa, metro + Yurikamome)
@@ -506,6 +538,19 @@ Zona: Wakayama Marina City
 Estacion: Kainan (linea JR Kisei) + bus; o coche. Al sur de Osaka
 Horario: Verificar (show de corte de atun a horas concretas del dia)
 Mercado de pescado en Wakayama Marina City, famoso por el ESPECTACULO DE CORTE DE ATUN (maguro no kaitai show, varias veces al dia) y por comer sushi/marisco fresquisimo; hay zona de BBQ para asar lo que compras. Plan con ninos. NOTA DE RUTA: al sur de Osaka (~1-1,5 h), hacia la peninsula de Kii -&gt; excursion desde Osaka o combinable con una pata a Kumano/Wakayama. Verificar horarios del show de atun. Coordenadas corregidas a Wakayama Marina City (el geocodificador apuntaba por error al centro de Wakayama).</description><styleUrl>#s_restaurante</styleUrl><Point><coordinates>135.1536,34.1464,0</coordinates></Point></Placemark>
+<Placemark><name>Eikichi (栄吉) - yomogi-iri kaiten-yaki</name><description>Ciudad: Uda
+Zona: Muro (sando de Muro-ji), Uda (Nara)
+Estacion: Muroguchi-Ono (Kintetsu Osaka) + bus a Muroji
+VERIFICADO (OpenStreetMap): tienda &#x27;よもぎ入り回転焼 栄吉&#x27; (Eikichi) en el camino de acceso (sando) del templo Muro-ji, en Muro, Uda (Nara). Producto estrella: KAITEN-YAKI con YOMOGI (よもぎ入り回転焼) = pastelito redondo a la plancha relleno (tipo imagawayaki/dorayaki) con masa de yomogi/artemisa (mugwort). Junto a Muro-ji y su PUENTE TAIKO rojo sobre el rio Muro. (&#x27;Sakae-kyo&#x27;/&#x27;Sakaeji&#x27; eran variantes del nombre 栄吉=Eikichi.) Zona de montana al este de Nara: excursion larga desde Nara/Osaka. (Tambien citado como &#x27;yomogi-iri katsuyaki&#x27; en Murou; el nombre oficial en OSM es 回転焼 kaiten-yaki.)</description><styleUrl>#s_restaurante</styleUrl><Point><coordinates>136.03891,34.53594,0</coordinates></Point></Placemark>
+<Placemark><name>Namae-no-nai Sushiya (名前のない寿司屋) - 10 yen sushi, Shinjuku</name><description>Ciudad: Tokio
+Zona: Shinjuku
+Estacion: Shinjuku (JR Yamanote y varias lineas)
+&#x27;El restaurante de sushi sin nombre&#x27; en Shinjuku, conocido por su sushi a 10 YENES (gancho/promocion). Coordenadas de OpenStreetMap. Enlace Google: https://share.google/kwuDycbWqjuOXtq9i . Verificar horario y condiciones de la oferta (suele haber cola).
+https://share.google/kwuDycbWqjuOXtq9i</description><styleUrl>#s_restaurante</styleUrl><Point><coordinates>139.70244,35.69495,0</coordinates></Point></Placemark>
+<Placemark><name>Jiyugaoka + pasteleria Aka (fresas daifuku)</name><description>Ciudad: Tokio
+Zona: Jiyugaoka, Meguro-ku
+Estacion: Jiyugaoka (lineas Tokyu Toyoko y Oimachi)
+Jiyugaoka: barrio elegante y tranquilo del SO de Tokio, famoso por sus PASTELERIAS y cafes (meca de los dulces). Plan: la pasteleria &#x27;AKA&#x27; por sus ICHIGO DAIFUKU (mochi relleno de fresa y pasta de judia). LOCAL EXACTO DE &#x27;AKA&#x27; POR VERIFICAR (no me sale en OSM): coordenadas ANCLADAS a la estacion de Jiyugaoka; pasar enlace de Google Maps para fijar la tienda. Buen paseo con dulces; combinable con Setagaya (oeste).</description><styleUrl>#s_restaurante</styleUrl><Point><coordinates>139.66855,35.60783,0</coordinates></Point></Placemark>
 </Folder>
 <Folder><name>transporte (1)</name>
 <Placemark><name>Kyo-train Garaku (tren tematico Hankyu)</name><description>Ciudad: Osaka
@@ -532,7 +577,7 @@ https://www.booking.com/hotel/jp/feng-ting-ri-shi-xiao-wu-jrdi-xia-tie-er-tiao-y
 <Placemark><name>Louis Stage Iriya (alojamiento Tokio - RESERVADO)</name><description>Ciudad: Tokio
 Zona: Iriya, Taito-ku (NE, cerca de Ueno/Asakusa)
 Estacion: Iriya (linea Hibiya, metro); cerca de Uguisudani (JR Yamanote) y Ueno
-RESERVA (Booking) para la fase de Tokio, 2 adultos + 2 ninos. FECHAS a CONFIRMAR: el enlace no las trae; segun el plan serian 23 jul -&gt; 1 ago (9 noches). En Iriya (Taito-ku), NORESTE de Tokio. UBICACION: EXCELENTE para Asakusa, Ueno/Ameyoko, Yanaka, Kappabashi, Katsushika/Yotsugi y sobre todo el Sumidagawa Hanabi (rio Sumida, al lado); acceso general por Hibiya + Yamanote (Uguisudani/Ueno). Mas lejos del oeste (Shibuya/Harajuku/Setagaya) y de Kawagoe (via Ueno/Ikebukuro). Coordenadas APROXIMADAS (zona Iriya); confirmar direccion exacta. URL: https://www.booking.com/hotel/jp/yi-you-louis-stage-iriya.es.html
+RESERVA (Booking), 2 adultos + 2 ninos. Precio: 1262 EUR. Fechas CONFIRMADAS: 23 jul -&gt; 1 ago (9 noches). En Iriya (Taito-ku), NORESTE de Tokio. UBICACION: EXCELENTE para Asakusa, Ueno/Ameyoko, Yanaka, Kappabashi, Katsushika/Yotsugi y sobre todo el Sumidagawa Hanabi (rio Sumida, al lado); acceso general por Hibiya + Yamanote (Uguisudani/Ueno). Mas lejos del oeste (Shibuya/Harajuku/Setagaya) y de Kawagoe (via Ueno/Ikebukuro). Coordenadas APROXIMADAS (zona Iriya); confirmar direccion exacta. URL: https://www.booking.com/hotel/jp/yi-you-louis-stage-iriya.es.html
 https://www.booking.com/hotel/jp/yi-you-louis-stage-iriya.es.html</description><styleUrl>#s_alojamiento</styleUrl><Point><coordinates>139.78458,35.72071,0</coordinates></Point></Placemark>
 </Folder>
 </Document>
