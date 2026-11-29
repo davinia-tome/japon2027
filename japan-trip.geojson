@@ -3601,6 +3601,30 @@
         "marker-color": "#3498db",
         "marker-symbol": "shop"
       }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          139.76712,
+          35.68123
+        ]
+      },
+      "properties": {
+        "name": "Dragon Ball Store (Tokyo Station)",
+        "category": "tienda",
+        "city": "Tokio",
+        "area": "Tokyo Station (Tokyo Character Street, lado Yaesu)",
+        "station": "Tokyo (JR + Shinkansen + metro Marunouchi); zona subterranea First Avenue, salida Yaesu",
+        "notes": "Tienda oficial de DRAGON BALL dentro de la estacion de Tokio, en la 'Tokyo Character Street' (First Avenue Tokyo Station, planta subterranea del lado YAESU) - una galeria con muchas tiendas de anime/personajes (Pokemon, Ghibli/Donguri, Jump, etc.), ideal para un rato ❄️ con AC. Merchandising de Dragon Ball. Verificar horario (suele ~10:00-20:30). Coordenadas en la estacion de Tokio.",
+        "hours": null,
+        "url": null,
+        "priority": "media",
+        "day": null,
+        "marker-color": "#3498db",
+        "marker-symbol": "shop"
+      }
     }
   ]
 }
