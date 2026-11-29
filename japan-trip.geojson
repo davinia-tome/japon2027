@@ -3937,6 +3937,30 @@
         "marker-color": "#e74c3c",
         "marker-symbol": "restaurant"
       }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          136.12919,
+          34.77161
+        ]
+      },
+      "properties": {
+        "name": "Iga-ryu Ninja Museum",
+        "category": "actividad",
+        "city": "Iga",
+        "area": "Ueno Park, Iga (Mie)",
+        "station": "Uenoshi (linea Iga Tetsudo); desde Osaka/Nara via Kintetsu a Iga-Kambe + Iga line",
+        "notes": "Museo del ninjutsu en Iga (Mie), cuna de los ninja Iga-ryu. Incluye: CASA NINJA con trucos (puertas giratorias, pasadizos, escondites), museo de herramientas/historia, ESPECTACULO de demostracion ninja con armas reales, y experiencia de LANZAMIENTO DE SHURIKEN (estrellas). Plan TOP para ninos. CONSULTAR HORARIOS DE LOS ESPECTACULOS en la web: https://www.iganinja.jp/about/ninjashow/index.html . NOTA DE RUTA: Iga esta en Mie, entre Nara/Osaka y Nagoya (via Kintetsu + linea Iga); encaja como excursion o parada de camino. Coordenadas aprox (Ueno Park).",
+        "hours": null,
+        "url": "https://www.iganinja.jp/about/ninjashow/index.html",
+        "priority": "media",
+        "day": null,
+        "marker-color": "#e67e22",
+        "marker-symbol": "star"
+      }
     }
   ]
 }
