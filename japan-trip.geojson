@@ -3529,6 +3529,30 @@
         "marker-color": "#1abc9c",
         "marker-symbol": "attraction"
       }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          139.7006,
+          35.6896
+        ]
+      },
+      "properties": {
+        "name": "10-yen sushi (Shinjuku) - POR VERIFICAR",
+        "category": "restaurante",
+        "city": "Tokio",
+        "area": "Shinjuku",
+        "station": "Shinjuku (JR Yamanote y varias lineas)",
+        "notes": "Sitio de sushi en Shinjuku conocido por una oferta de sushi a 10 yenes (gancho/promocion, normalmente limitada; el resto a precio normal). LOCAL EXACTO POR VERIFICAR: no he podido confirmar nombre/ubicacion en fuentes fiables; coordenadas ANCLADAS a la estacion de Shinjuku como referencia. Pasar enlace de Google Maps para fijarlo y confirmar condiciones de la oferta.",
+        "hours": null,
+        "url": null,
+        "priority": "media",
+        "day": null,
+        "marker-color": "#e74c3c",
+        "marker-symbol": "restaurant"
+      }
     }
   ]
 }
