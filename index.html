@@ -349,22 +349,47 @@
           if (/[Oo]nsen/.test(c)) return '#0d9488';
           return '#64748b';
         };
-        el.innerHTML = (data.dias || []).map(day => {
+        const days = data.dias || [];
+        el.innerHTML = days.map(day => {
+          const col = cityColor(day.ciudad);
           const items = (day.items || []).map(it => `
             <li class="text-xs text-slate-600 leading-relaxed">
               • <b>${it.n}</b>${it.a ? ` <span class="text-slate-400">· ${it.a}</span>` : ''}${it.h ? ` <span class="text-rose-500">· 🕒 ${it.h}</span>` : ''}
             </li>`).join('');
+          const hasMap = (day.pts || []).length > 0;
           return `
-            <div class="section-card p-5" style="border-left:5px solid ${cityColor(day.ciudad)}">
+            <div class="section-card p-5" style="border-left:5px solid ${col}">
               <div class="flex items-center justify-between gap-2 mb-1">
                 <span class="text-[11px] font-black uppercase tracking-widest text-slate-400">Día ${day.d} · ${day.fecha}</span>
-                <span class="text-[11px] font-bold px-2 py-0.5 rounded-full text-white" style="background:${cityColor(day.ciudad)}">${day.ciudad}</span>
+                <span class="text-[11px] font-bold px-2 py-0.5 rounded-full text-white" style="background:${col}">${day.ciudad}</span>
               </div>
               <h4 class="font-black text-slate-800 leading-snug mb-1">${day.titulo}</h4>
               ${day.alojamiento && day.alojamiento !== '—' ? `<div class="text-[11px] text-slate-500 mb-2">🛏️ ${day.alojamiento}</div>` : ''}
-              <ul class="space-y-1">${items}</ul>
+              <ul class="space-y-1 mb-3">${items}</ul>
+              ${hasMap ? `<div id="mm-${day.d}" style="height:180px;border-radius:0.75rem;overflow:hidden;z-index:0"></div>` : ''}
             </div>`;
         }).join('');
+
+        // Mini-mapas por día
+        days.forEach(day => {
+          const pts = day.pts || [];
+          if (!pts.length) return;
+          const col = cityColor(day.ciudad);
+          const mp = L.map(`mm-${day.d}`, { zoomControl: false, attributionControl: false, scrollWheelZoom: false });
+          L.tileLayer('https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png', { maxZoom: 19 }).addTo(mp);
+          const latlngs = [];
+          pts.forEach((p, i) => {
+            latlngs.push([p.lat, p.lng]);
+            L.marker([p.lat, p.lng], {
+              icon: L.divIcon({ className: '', iconSize: [20, 20], iconAnchor: [10, 10],
+                html: `<div style="background:${col};color:#fff;width:20px;height:20px;border-radius:50%;border:2px solid #fff;box-shadow:0 1px 3px rgba(0,0,0,.4);display:flex;align-items:center;justify-content:center;font-size:11px;font-weight:700">${i + 1}</div>` })
+            }).bindPopup(`<b>${i + 1}. ${p.n}</b>`).addTo(mp);
+          });
+          if (latlngs.length > 1) L.polyline(latlngs, { color: col, weight: 2, opacity: 0.6, dashArray: '4,4' }).addTo(mp);
+          if (latlngs.length === 1) mp.setView(latlngs[0], 15);
+          else mp.fitBounds(latlngs, { padding: [25, 25] });
+          setTimeout(() => mp.invalidateSize(), 200);
+        });
       }
 
       fetch('itinerary.json')
