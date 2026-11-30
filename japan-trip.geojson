@@ -4351,17 +4351,17 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          139.70053,
-          35.65953
+          139.7003,
+          35.65983
         ]
       },
       "properties": {
         "name": "Share Lounge Shibuya (vistas al cruce + buffet)",
         "category": "restaurante",
         "city": "Tokio",
-        "area": "Shibuya (edificio Tsutaya/QFRONT, sobre el Starbucks del cruce)",
+        "area": "Shibuya, edificio SHIBUYA TSUTAYA (QFRONT), frente al cruce",
         "station": "Shibuya (frente al cruce/scramble)",
-        "notes": "Tsutaya SHARE LOUNGE en el edificio del famoso Starbucks del cruce de Shibuya (Tsutaya/QFRONT): salon en planta alta con VISTAS AL CRUCE (scramble) y BUFFET LIBRE de snacks, aperitivos, helados, refrescos, cafe, incluso bentos; dan cables para CARGAR EL MOVIL y hay enchufes/wifi. Tarifa ~1.870 YEN/hora por persona. Buen plan para descansar del calor con AC viendo el cruce, alternativa comoda al Starbucks (siempre lleno). Verificar precio/condiciones. Coordenadas aprox (edificio del cruce).",
+        "notes": "Tsutaya SHARE LOUNGE en el edificio del famoso Starbucks del cruce de Shibuya (Tsutaya/QFRONT): salon en planta alta con VISTAS AL CRUCE (scramble) y BUFFET LIBRE de snacks, aperitivos, helados, refrescos, cafe, incluso bentos; dan cables para CARGAR EL MOVIL y hay enchufes/wifi. Tarifa ~1.870 YEN/hora por persona. Buen plan para descansar del calor con AC viendo el cruce, alternativa comoda al Starbucks (siempre lleno). Verificar precio/condiciones. Ubicado en el edificio SHIBUYA TSUTAYA (QFRONT), frente al cruce. Coordenadas OSM del edificio.",
         "hours": null,
         "url": null,
         "priority": "media",
