@@ -4225,6 +4225,30 @@
         "marker-color": "#e74c3c",
         "marker-symbol": "restaurant"
       }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          139.76805,
+          35.70769
+        ]
+      },
+      "properties": {
+        "name": "Yushima Tenjin (Tenmangu)",
+        "category": "visita",
+        "city": "Tokio",
+        "area": "Yushima, Bunkyo-ku (cerca de Ueno)",
+        "station": "Yushima (linea Chiyoda, metro) / Ueno-Hirokoji; cerca de Ueno",
+        "notes": "Santuario sintoista dedicado a Tenjin (Sugawara no Michizane), deidad del ESTUDIO/academico: aqui se pide BUENA FORTUNA EN LOS EXAMENES/estudios (los estudiantes cuelgan miles de tablillas 'ema' con sus deseos). Famoso tambien por los ciruelos en febrero. Cerca de Ueno, en Bunkyo: combina con el dia del NE (Ueno/Yanesen), cerca de vuestra base. Coordenadas OSM.",
+        "hours": null,
+        "url": null,
+        "priority": "media",
+        "day": null,
+        "marker-color": "#1abc9c",
+        "marker-symbol": "religious-shinto"
+      }
     }
   ]
 }
