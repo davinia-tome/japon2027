@@ -4537,6 +4537,30 @@
         "marker-color": "#e74c3c",
         "marker-symbol": "restaurant"
       }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          139.7347,
+          35.6061
+        ]
+      },
+      "properties": {
+        "name": "Wagyu Ramen Yoshi (和牛ラーメン 繕)",
+        "category": "restaurante",
+        "city": "Tokio",
+        "area": "Higashioi 5-5-8, Oimachi (Shinagawa-ku), 140-0011",
+        "station": "Oimachi (JR Keihin-Tohoku / Rinkai / Tokyu Oimachi) a pocos min a pie",
+        "notes": "Pequeno local de ramen especializado en caldos y toppings de TERNERA WAGYU, a muy BUEN PRECIO (1.000-2.000 yen). En Oimachi (Shinagawa), al sur de Tokio. Coordenadas aprox (Oimachi).",
+        "hours": "Mar-Sab 11:00-23:00; Dom 11:00-22:00. Cierra lunes (o el martes si el lunes es festivo).",
+        "url": null,
+        "priority": "media",
+        "day": null,
+        "marker-color": "#e74c3c",
+        "marker-symbol": "restaurant"
+      }
     }
   ]
 }
