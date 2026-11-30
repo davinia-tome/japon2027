@@ -4369,6 +4369,78 @@
         "marker-color": "#e74c3c",
         "marker-symbol": "restaurant"
       }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          139.70022,
+          35.65765
+        ]
+      },
+      "properties": {
+        "name": "Shibuya Fukuras - azotea (mirador gratis)",
+        "category": "visita",
+        "city": "Tokio",
+        "area": "Shibuya (edificio Fukuras, salida oeste)",
+        "station": "Shibuya",
+        "notes": "Mirador GRATUITO en la azotea del edificio Shibuya Fukuras (terraza 'SHIBU NIWA', planta ~17): vistas de Shibuya al aire libre, sin pagar. Junto a la salida oeste de la estacion. Coordenadas OSM.",
+        "hours": null,
+        "url": null,
+        "priority": "media",
+        "day": null,
+        "marker-color": "#1abc9c",
+        "marker-symbol": "attraction"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          139.69875,
+          35.66193
+        ]
+      },
+      "properties": {
+        "name": "Parco Shibuya - azotea (mirador gratis)",
+        "category": "visita",
+        "city": "Tokio",
+        "area": "Shibuya (grandes almacenes Parco)",
+        "station": "Shibuya",
+        "notes": "Azotea GRATUITA del centro comercial Parco (zona 'ComMune'/roof): vistas de Shibuya al aire libre. Dentro del edificio hay tambien Nintendo Tokyo, Pokemon Center, Jump Shop, etc. (plan friki + mirador). Coordenadas OSM.",
+        "hours": null,
+        "url": null,
+        "priority": "media",
+        "day": null,
+        "marker-color": "#1abc9c",
+        "marker-symbol": "attraction"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          139.70222,
+          35.65838
+        ]
+      },
+      "properties": {
+        "name": "Shibuya Scramble Square 12F (mirador gratis)",
+        "category": "visita",
+        "city": "Tokio",
+        "area": "Shibuya (edificio de Shibuya Sky)",
+        "station": "Shibuya",
+        "notes": "En el edificio de Shibuya Sky, la PLANTA 12 tiene una zona con VISTAS GRATIS del cruce/Shibuya (alternativa gratuita al Shibuya Sky de pago de la azotea). Verificar acceso/horario. Coordenadas OSM.",
+        "hours": null,
+        "url": null,
+        "priority": "media",
+        "day": null,
+        "marker-color": "#1abc9c",
+        "marker-symbol": "attraction"
+      }
     }
   ]
 }
