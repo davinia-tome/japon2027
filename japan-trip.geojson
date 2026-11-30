@@ -3961,6 +3961,54 @@
         "marker-color": "#e67e22",
         "marker-symbol": "star"
       }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          136.12436,
+          34.76706
+        ]
+      },
+      "properties": {
+        "name": "Route Inn Grantia Wakuranoyado Iga-Ueno-jo-mae (RESERVADO)",
+        "category": "alojamiento",
+        "city": "Iga",
+        "area": "Iga-Ueno (frente al castillo), Iga (Mie)",
+        "station": "Uenoshi (linea Iga Tetsudo)",
+        "notes": "RESERVA (Booking) 113 EUR, noche del 19 jul (check-in 19 -> check-out 20). Hotel Route Inn Grantia con banos tipo onsen ('Wakuranoyado'), frente al castillo de Iga-Ueno. Base para el Iga-ryu Ninja Museum (al lado, en Ueno Park). Encaja entre Kioto y Nagoya. Coordenadas aprox (Iga-Ueno); confirmar direccion exacta.",
+        "hours": null,
+        "url": null,
+        "priority": "alta",
+        "day": null,
+        "marker-color": "#9b59b6",
+        "marker-symbol": "lodging"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          136.90987,
+          35.16681
+        ]
+      },
+      "properties": {
+        "name": "The b Nagoya (RESERVADO)",
+        "category": "alojamiento",
+        "city": "Nagoya",
+        "area": "zona Sakae/centro de Nagoya",
+        "station": "Sakae / Nagoya Station segun ubicacion (metro)",
+        "notes": "RESERVA (Booking) 57 EUR, noche del 20 jul (check-in 20 -> check-out 21). Hotel 'the b nagoya' en el centro de Nagoya. Base para el sumo (castillo/IG Arena) y para Kinjofuto (Maglev/Legoland) antes de seguir a Izu. Coordenadas aprox; confirmar direccion exacta.",
+        "hours": null,
+        "url": null,
+        "priority": "alta",
+        "day": null,
+        "marker-color": "#9b59b6",
+        "marker-symbol": "lodging"
+      }
     }
   ]
 }
