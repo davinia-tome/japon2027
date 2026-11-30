@@ -2321,7 +2321,7 @@
         "city": "Tokio",
         "area": "Setagaya (tienda original, cerca de Setagaya-Daita)",
         "station": "Setagaya-Daita (linea Odakyu); sucursal en Kichijoji (JR Chuo/Keio Inokashira)",
-        "notes": "Pasteleria/cafe famosa por sus cream puffs (petisus) con forma de TOTORO, hechos a mano y rellenos de crema (sabores que cambian con la temporada). La unica oficialmente vinculada al mundo Ghibli en este sentido. DOS locales en Tokio: (1) tienda original en Setagaya (cerca de la estacion Setagaya-Daita, linea Odakyu), con cafe en la planta de arriba; (2) sucursal en KICHIJOJI, muy cerca del parque Inokashira y del Museo Ghibli de Mitaka - combinan perfectamente. Suele haber cola y pueden agotarse. Coordenadas APROXIMADAS (tienda de Setagaya); pasar enlace de Google Maps para fijar el local exacto y verificar dias de apertura.",
+        "notes": "Pasteleria/cafe famosa por sus cream puffs (petisus) con forma de TOTORO, hechos a mano y rellenos de crema (sabores que cambian con la temporada). La unica oficialmente vinculada al mundo Ghibli en este sentido. DOS locales en Tokio: (1) tienda original en Setagaya (cerca de la estacion Setagaya-Daita, linea Odakyu), con cafe en la planta de arriba; (2) sucursal en KICHIJOJI, muy cerca del parque Inokashira y del Museo Ghibli de Mitaka - combinan perfectamente. Suele haber cola y pueden agotarse. Coordenadas APROXIMADAS (tienda de Setagaya); pasar enlace de Google Maps para fijar el local exacto y verificar dias de apertura. SUCURSAL DE KICHIJOJI: solo aceptan EFECTIVO y los Totoro pueden AGOTARSE pronto (cuando se acaban, ya no cocinan mas ese dia) -> ir temprano. Al lado esta Kichijoji Petit Mura.",
         "hours": null,
         "url": null,
         "priority": "media",
@@ -4026,6 +4026,30 @@
         "area": "Kashiya Yokocho (calle de dulces), Kawagoe",
         "station": "Hon-Kawagoe (Seibu) / Kawagoe (JR/Tobu) + bus/paseo",
         "notes": "Tienda de DULCES 'Ameya' (ame = caramelo) en Kawagoe, en la zona de la calle de dulces (Kashiya Yokocho). LOCAL EXACTO POR VERIFICAR (no me sale en OSM): coordenadas ancladas a Kashiya Yokocho; pasar enlace de Google Maps si quieres el punto exacto. Confirmar tambien que es en Kawagoe (no en Ameyoko/Ueno).",
+        "hours": null,
+        "url": null,
+        "priority": "media",
+        "day": null,
+        "marker-color": "#3498db",
+        "marker-symbol": "shop"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          139.57473,
+          35.70466
+        ]
+      },
+      "properties": {
+        "name": "Kichijoji Petit Mura (pueblecito de hadas)",
+        "category": "tienda",
+        "city": "Tokio",
+        "area": "Kichijoji, Musashino",
+        "station": "Kichijoji (JR Chuo / Keio Inokashira)",
+        "notes": "Pequena zona de tiendas y cafes con decoracion de cuento, como un PUEBLECITO DE HADAS (inspirada en Moomin), en Kichijoji. Muy fotogenico y con encanto para ninos. Al lado de la sucursal de Shiro-Hige's (Totoro) y cerca del parque Inokashira. Coordenadas OSM.",
         "hours": null,
         "url": null,
         "priority": "media",
