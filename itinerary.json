@@ -1,0 +1,141 @@
+{
+  "titulo": "Itinerario Japón 2027",
+  "vuelo": "Air China · Madrid→Osaka (10 jul 12:55 → KIX 11 jul 12:40) / Haneda→Madrid (1 ago 21:10 → 2 ago 08:00)",
+  "nota": "Ritmo relajado con niños (6 y 11) y anti-calor: exteriores temprano/atardecer, mediodía a cubierto o piscina. Horarios por confirmar cerca de la fecha.",
+  "dias": [
+    { "d": 1, "fecha": "dom 11 jul", "ciudad": "Osaka", "titulo": "Llegada",
+      "alojamiento": "Sanmi Tsutenkaku 502 — Ebisuchō/Shinsekai (Naniwa-ku)",
+      "items": [
+        {"n": "Llegada a KIX 14:50 → Ebisuchō", "h": "tarde"},
+        {"n": "Tsūtenkaku / Shinsekai (kushikatsu)", "a": "Shinsekai"},
+        {"n": "Dotonbori / Namba + cena 551 Horai (butaman) y A Happy Pancake", "a": "Namba"}
+      ] },
+    { "d": 2, "fecha": "lun 12 jul", "ciudad": "Osaka", "titulo": "Osaka centro",
+      "alojamiento": "Sanmi Tsutenkaku 502",
+      "items": [
+        {"n": "Castillo de Osaka (temprano)", "a": "Chūō-ku", "h": "09:00–18:00 (torre)"},
+        {"n": "Daimaru Shinsaibashi + Shinsaibashi-suji (❄️ mediodía)", "a": "Shinsaibashi"},
+        {"n": "Umeda Sky Building — Floating Garden (atardecer)", "a": "Umeda", "h": "09:30–22:30"}
+      ] },
+    { "d": 3, "fecha": "mar 13 jul", "ciudad": "Osaka", "titulo": "Universal Studios Japan 🎢",
+      "alojamiento": "Sanmi Tsutenkaku 502",
+      "items": [
+        {"n": "USJ — día completo (entrada con fecha)", "a": "Universal-City (JR Yumesaki)", "h": "~08:30/09:00–21:00/22:00"}
+      ] },
+    { "d": 4, "fecha": "mié 14 jul", "ciudad": "Osaka", "titulo": "Nara (excursión) + tarde floja",
+      "alojamiento": "Sanmi Tsutenkaku 502",
+      "items": [
+        {"n": "Nara muy temprano: ciervos + Tōdai-ji + Kasuga Taisha", "a": "Nara (~45 min, Kintetsu/JR)"},
+        {"n": "Vuelta a mediodía — piscina/descanso", "h": "tarde"}
+      ] },
+    { "d": 5, "fecha": "jue 15 jul", "ciudad": "Osaka → Kioto", "titulo": "Norte de Osaka + traslado",
+      "alojamiento": "Kioto — Mibu-Amagaike 35-53 (Nakagyō-ku)",
+      "items": [
+        {"n": "Cup Noodles Museum Ikeda (haz tu cup noodle) o Minoo (Katsuo-ji + cascada)", "a": "norte de Osaka (Hankyu)", "h": "Ikeda 09:30–16:30 (cierra martes)"},
+        {"n": "🚄 Traslado a Kioto (opción: Kyo-train Garaku si circula)", "h": "mediodía"}
+      ] },
+    { "d": 6, "fecha": "vie 16 jul", "ciudad": "Kioto", "titulo": "Fushimi al amanecer + Higashiyama al atardecer",
+      "alojamiento": "Kioto — Mibu/Nijō",
+      "items": [
+        {"n": "Fushimi Inari (amanecer) + Tōfuku-ji", "a": "Fushimi (sur)", "h": "Fushimi 24h"},
+        {"n": "❄️ Mediodía descanso", "h": "mediodía"},
+        {"n": "Kiyomizu-dera + Ninenzaka/Sannenzaka + Kōdai-ji (atardecer)", "a": "Higashiyama sur", "h": "Kiyomizu 06:00–18:30"},
+        {"n": "Cena en Pontocho (Hohei Gyoza)", "a": "Pontocho"}
+      ] },
+    { "d": 7, "fecha": "sáb 17 jul", "ciudad": "Kioto", "titulo": "🏮 Gion Matsuri (gran desfile)",
+      "alojamiento": "Kioto — Mibu/Nijō",
+      "items": [
+        {"n": "Desfile Yamahoko Junko", "a": "Shijō/Kawaramachi/Oike", "h": "desde ~09:00"},
+        {"n": "❄️ Mediodía a cubierto", "h": "mediodía"},
+        {"n": "Pontocho / Kamogawa (tarde-noche, al fresco)", "a": "centro"}
+      ] },
+    { "d": 8, "fecha": "dom 18 jul", "ciudad": "Kioto", "titulo": "Oeste (Arashiyama) o escapada fresca (Kibune)",
+      "alojamiento": "Kioto — Mibu/Nijō",
+      "items": [
+        {"n": "Opción A: Arashiyama/Sagano (bambú + Tenryū-ji, Adashino/Giō-ji) + Kinkaku-ji", "a": "oeste/NO", "h": "ir temprano"},
+        {"n": "Opción B (anti-calor): Kibune (nagashi somen + Kifune-jinja + sendero a Kurama-dera)", "a": "norte (Eizan)"}
+      ] },
+    { "d": 9, "fecha": "lun 19 jul", "ciudad": "Kioto → Iga", "titulo": "Kioto mañana + ninja",
+      "alojamiento": "Route Inn Grantia Wakuranoyado Iga-Ueno-jō-mae (113 €)",
+      "items": [
+        {"n": "Mañana: Hashi Lab (hacer palillos, Kyoto Station) o Nishiki + check-out", "a": "Kioto"},
+        {"n": "🚄 Kioto → Iga (~2 h, Kintetsu)", "h": "mediodía"},
+        {"n": "Iga-ryū Ninja Museum (casa ninja, show, shuriken)", "a": "Ueno Park, Iga", "h": "confirmar horario de shows"}
+      ] },
+    { "d": 10, "fecha": "mar 20 jul", "ciudad": "Iga → Nagoya", "titulo": "🏯 Sumo de Nagoya",
+      "alojamiento": "The b Nagoya — Sakae (57 €)",
+      "items": [
+        {"n": "Mañana: Iga (museo/castillo) + 🚄 a Nagoya (~1,5 h)", "h": "mañana"},
+        {"n": "Sumo de Nagoya (entrada anticipada: sumo.pia.jp)", "a": "IG Arena", "h": "Makuuchi ~15:30–18:00"}
+      ] },
+    { "d": 11, "fecha": "mié 21 jul", "ciudad": "Nagoya → onsen", "titulo": "Kinjōfuto + traslado onsen",
+      "alojamiento": "Onsen — POR CONFIRMAR (Izu/Gero)",
+      "items": [
+        {"n": "Kinjōfuto: SCMaglev & Railway Park y/o Legoland (❄️)", "a": "Kinjōfuto (Aonami)"},
+        {"n": "🚄 Traslado a la parada de onsen (por confirmar)", "h": "tarde"}
+      ] },
+    { "d": 12, "fecha": "jue 22 jul", "ciudad": "Onsen (por confirmar)", "titulo": "Día de onsen y naturaleza",
+      "alojamiento": "Onsen — POR CONFIRMAR",
+      "items": [
+        {"n": "Descanso / onsen / naturaleza (alivio del calor a mitad de viaje)"}
+      ] },
+    { "d": 13, "fecha": "vie 23 jul", "ciudad": "Onsen → Tokio", "titulo": "Traslado a Tokio",
+      "alojamiento": "Louis Stage Iriya — Iriya, Taitō-ku (1.262 €)",
+      "items": [
+        {"n": "Mañana onsen + 🚄 a Tokio", "h": "mediodía"},
+        {"n": "Llegada e instalación en Iriya; paseo suave por Yanaka Ginza", "a": "Yanaka/Iriya"}
+      ] },
+    { "d": 14, "fecha": "sáb 24 jul", "ciudad": "Tokio", "titulo": "teamLab + centro",
+      "alojamiento": "Louis Stage Iriya",
+      "items": [
+        {"n": "teamLab Borderless (❄️, reservar franja)", "a": "Azabudai Hills", "h": "~08:30–21:00"},
+        {"n": "Tokyo Station Character Street (Dragon Ball, Jump, Pokémon) / Ginza", "a": "Tokyo/Ginza"}
+      ] },
+    { "d": 15, "fecha": "dom 25 jul", "ciudad": "Tokio", "titulo": "Asakusa + NE",
+      "alojamiento": "Louis Stage Iriya",
+      "items": [
+        {"n": "Senso-ji (temprano) + Asakusa Culture Center 8F (vistas gratis) + Kagetsudo (melon pan)", "a": "Asakusa"},
+        {"n": "Kappabashi (❄️) + Ueno/Ameyoko + Nezu/Shinobazu", "a": "Ueno"}
+      ] },
+    { "d": 16, "fecha": "lun 26 jul", "ciudad": "Tokio", "titulo": "Katsushika (Oliver y Benji) + Shibamata",
+      "alojamiento": "Louis Stage Iriya",
+      "items": [
+        {"n": "Ruta de 9 estatuas de Captain Tsubasa (Yotsugi/Shin-Koiwa)", "a": "Katsushika"},
+        {"n": "Shibamata: Taishakuten, Yamamoto-tei, museo Tora-san, calle de dulces", "a": "Shibamata"}
+      ] },
+    { "d": 17, "fecha": "mar 27 jul", "ciudad": "Tokio", "titulo": "Shinjuku + Shibuya/Harajuku",
+      "alojamiento": "Louis Stage Iriya",
+      "items": [
+        {"n": "Shinjuku Gyoen (abre martes) + mirador gratis del Tōchō + One Piece Base (Marui)", "a": "Shinjuku"},
+        {"n": "Harajuku (Kiddy Land, Yoyogi Park) + Shibuya Sky/Hikarie 11F (atardecer)", "a": "Shibuya"}
+      ] },
+    { "d": 18, "fecha": "mié 28 jul", "ciudad": "Tokio", "titulo": "Excursión a Kawagoe",
+      "alojamiento": "Louis Stage Iriya",
+      "items": [
+        {"n": "Kurazukuri, Toki no Kane, Hikawa (pesca de omikuji + furin), calle de dulces (batata)", "a": "Kawagoe (Saitama)", "h": "bus de día Koedo Loop"}
+      ] },
+    { "d": 19, "fecha": "jue 29 jul", "ciudad": "Tokio", "titulo": "Kawasaki (museos)",
+      "alojamiento": "Louis Stage Iriya",
+      "items": [
+        {"n": "Museo Fujiko F. Fujio (Doraemon, reserva de hora)", "a": "Kawasaki (Mukōgaoka-Yūen)", "h": "10:00–18:00"},
+        {"n": "Nihon Minka-en (mañana)", "a": "Ikuta Ryokuchi", "h": "09:30–17:00 (cierra lunes)"}
+      ] },
+    { "d": 20, "fecha": "vie 30 jul", "ciudad": "Tokio", "titulo": "Setagaya / Kichijōji (oeste)",
+      "alojamiento": "Louis Stage Iriya",
+      "items": [
+        {"n": "Gotokuji (maneki-neko) o Kichijōji: Inokashira Park, Shiro-Hige's (Totoro), Petit Mura, Satou (menchi-katsu), Harmonica Yokocho", "a": "Setagaya / Kichijōji"}
+      ] },
+    { "d": 21, "fecha": "sáb 31 jul", "ciudad": "Tokio", "titulo": "🎆 Sumidagawa Hanabi",
+      "alojamiento": "Louis Stage Iriya",
+      "items": [
+        {"n": "Día ligero; por la tarde pronto al río Sumida a coger sitio", "a": "río Sumida (al lado de Iriya)"},
+        {"n": "Fuegos artificiales (confirmar fecha, último sábado de julio)", "h": "~19:00–20:30"}
+      ] },
+    { "d": 22, "fecha": "dom 1 ago", "ciudad": "Tokio → ✈", "titulo": "Salida",
+      "alojamiento": "—",
+      "items": [
+        {"n": "Mañana de compras cerca (Ueno/Asakusa/Tokyo Station) + maletas", "h": "mañana"},
+        {"n": "A Haneda ~18:00 — vuelo 21:10", "a": "Haneda"}
+      ] }
+  ]
+}
