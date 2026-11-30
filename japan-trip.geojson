@@ -4753,6 +4753,174 @@
         "marker-color": "#22a6e6",
         "marker-symbol": "star"
       }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          139.77263,
+          35.69917
+        ]
+      },
+      "properties": {
+        "name": "Akihabara Electric Town (barrio otaku)",
+        "category": "visita",
+        "city": "Tokio",
+        "area": "Akihabara (Chiyoda/Taito)",
+        "station": "Akihabara",
+        "notes": "El barrio mitico de la electronica + anime/manga/figuras/videojuegos retro. Calles llenas de tiendas friki de varias plantas; ambiente de neon por la tarde-noche. A 1-2 paradas de vuestra base (Iriya/Ueno). Coordenadas OSM.",
+        "hours": null,
+        "url": null,
+        "priority": "alta",
+        "day": null,
+        "marker-color": "#bc1a1a",
+        "marker-symbol": "star"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          139.7731,
+          35.6984
+        ]
+      },
+      "properties": {
+        "name": "Mandarake Complex Akihabara",
+        "category": "tienda",
+        "city": "Tokio",
+        "area": "Akihabara",
+        "station": "Akihabara",
+        "notes": "8 plantas de manga, figuras, doujinshi y coleccionismo de segunda mano. Una visita en si mismo. Coordenadas APROX (ancladas a la estacion de Akihabara); pasar enlace para fijar.",
+        "hours": null,
+        "url": null,
+        "priority": "alta",
+        "day": null,
+        "marker-color": "#db9834",
+        "marker-symbol": "shop"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          139.7731,
+          35.6984
+        ]
+      },
+      "properties": {
+        "name": "Super Potato (videojuegos retro)",
+        "category": "tienda",
+        "city": "Tokio",
+        "area": "Akihabara",
+        "station": "Akihabara",
+        "notes": "Templo del videojuego retro (Famicom, Super Famicom, cartuchos, consolas antiguas) con una pequena recreativa retro arriba. Muy divertido con ninos/nostalgia. Coordenadas APROX (ancladas a la estacion de Akihabara); pasar enlace para fijar.",
+        "hours": null,
+        "url": null,
+        "priority": "alta",
+        "day": null,
+        "marker-color": "#db9834",
+        "marker-symbol": "shop"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          139.7731,
+          35.6984
+        ]
+      },
+      "properties": {
+        "name": "Yodobashi Camera Akiba",
+        "category": "tienda",
+        "city": "Tokio",
+        "area": "Akihabara",
+        "station": "Akihabara",
+        "notes": "Centro gigante de electronica (varias plantas) con enorme seccion de juguetes, figuras, gachapon y videojuegos. Bueno para el calor (cubierto) y para los ninos. Coordenadas APROX (ancladas a la estacion de Akihabara); pasar enlace para fijar.",
+        "hours": null,
+        "url": null,
+        "priority": "alta",
+        "day": null,
+        "marker-color": "#db9834",
+        "marker-symbol": "shop"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          139.77195,
+          35.69788
+        ]
+      },
+      "properties": {
+        "name": "Akihabara Radio Kaikan (edificio de figuras)",
+        "category": "tienda",
+        "city": "Tokio",
+        "area": "Akihabara",
+        "station": "Akihabara",
+        "notes": "Edificio emblematico lleno de tiendas de figuras, trading cards, Kotobukiya, etc. Justo al lado de la estacion. Coordenadas OSM.",
+        "hours": null,
+        "url": null,
+        "priority": "alta",
+        "day": null,
+        "marker-color": "#db9834",
+        "marker-symbol": "shop"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          139.77125,
+          35.70186
+        ]
+      },
+      "properties": {
+        "name": "Akihabara Gachapon Kaikan (capsulas)",
+        "category": "actividad",
+        "city": "Tokio",
+        "area": "Akihabara",
+        "station": "Akihabara",
+        "notes": "Salon con cientos de maquinas de gachapon (capsulas de juguete). Baratito y un exito seguro con los ninos. Coordenadas OSM.",
+        "hours": null,
+        "url": null,
+        "priority": "media",
+        "day": null,
+        "marker-color": "#22a6e6",
+        "marker-symbol": "star"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          139.7731,
+          35.6984
+        ]
+      },
+      "properties": {
+        "name": "Animate Akihabara",
+        "category": "tienda",
+        "city": "Tokio",
+        "area": "Akihabara",
+        "station": "Akihabara",
+        "notes": "Sucursal de Animate (anime/manga/merchandising) en Akihabara. Coordenadas APROX (ancladas a la estacion de Akihabara); pasar enlace para fijar.",
+        "hours": null,
+        "url": null,
+        "priority": "alta",
+        "day": null,
+        "marker-color": "#db9834",
+        "marker-symbol": "shop"
+      }
     }
   ]
 }
