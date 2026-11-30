@@ -4561,6 +4561,30 @@
         "marker-color": "#e74c3c",
         "marker-symbol": "restaurant"
       }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          139.705,
+          35.6702
+        ]
+      },
+      "properties": {
+        "name": "Okonomiyaki YaiYai (Harajuku)",
+        "category": "restaurante",
+        "city": "Tokio",
+        "area": "Harajuku, Shibuya-ku",
+        "station": "Harajuku (JR Yamanote) / Meiji-jingumae",
+        "notes": "Restaurante de OKONOMIYAKI (y monjayaki/yakisoba) 'YaiYai' en Harajuku: tortitas japonesas que te preparan o haces en la plancha de la mesa (teppan). Opcion para okonomiyaki en Tokio (ya que no vamos a Hiroshima/Okonomimura). En pleno Harajuku: combina con el dia de Shibuya/Harajuku. Coordenadas aprox (Harajuku); afinar con Google Maps.",
+        "hours": null,
+        "url": null,
+        "priority": "media",
+        "day": null,
+        "marker-color": "#e74c3c",
+        "marker-symbol": "restaurant"
+      }
     }
   ]
 }
