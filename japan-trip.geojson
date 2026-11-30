@@ -4681,6 +4681,30 @@
         "marker-color": "#e74c3c",
         "marker-symbol": "restaurant"
       }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          139.7519,
+          35.7056
+        ]
+      },
+      "properties": {
+        "name": "Asobono (parque de bolas cubierto)",
+        "category": "actividad",
+        "city": "Tokio",
+        "area": "Tokyo Dome City (LaQua), Bunkyo-ku",
+        "station": "Suidobashi (JR) / Korakuen (metro)",
+        "notes": "Gran parque infantil CUBIERTO (indoor) en Tokyo Dome City: piscina de bolas gigante, zonas de juego por edades, toboganes, area para bebes... Plan PERFECTO para DIA DE LLUVIA o para escapar del calor (AC) con ninos. Se paga entrada (por tramos de tiempo). En Tokyo Dome City (al lado del parque de atracciones y el spa LaQua), zona Suidobashi/Korakuen. Coordenadas aprox (Tokyo Dome City).",
+        "hours": null,
+        "url": null,
+        "priority": "media",
+        "day": null,
+        "marker-color": "#e67e22",
+        "marker-symbol": "star"
+      }
     }
   ]
 }
