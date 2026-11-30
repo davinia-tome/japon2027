@@ -4249,6 +4249,30 @@
         "marker-color": "#1abc9c",
         "marker-symbol": "religious-shinto"
       }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          139.7728,
+          35.71008
+        ]
+      },
+      "properties": {
+        "name": "Estanque Shinobazu (Shinobazu-no-ike)",
+        "category": "visita",
+        "city": "Tokio",
+        "area": "Parque de Ueno, Taito-ku",
+        "station": "Ueno (JR/metro) / Keisei-Ueno",
+        "notes": "Gran estanque dentro del Parque de Ueno, cubierto de FLORES DE LOTO en verano (julio-agosto es su mejor momento, florecen por la manana) - muy bonito y fresco de pasear. Hay barcas de remo/cisne y, en un islote, el templo Benten-do (Bentendo). En pleno Parque de Ueno, al lado de Ameyoko: combina con el dia del NE, cerca de vuestra base en Iriya. Coordenadas OSM.",
+        "hours": null,
+        "url": null,
+        "priority": "media",
+        "day": null,
+        "marker-color": "#1abc9c",
+        "marker-symbol": "attraction"
+      }
     }
   ]
 }
