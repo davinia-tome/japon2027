@@ -597,17 +597,21 @@
       "d": 16,
       "fecha": "lun 26 jul",
       "ciudad": "Tokio",
-      "titulo": "teamLab + centro (día tranquilo, interior ❄️)",
+      "titulo": "teamLab + Akihabara (día inmersivo, casi todo ❄️)",
       "alojamiento": "Louis Stage Iriya — Iriya, Taitō-ku (1.262 €)",
       "items": [
         {
           "n": "teamLab Borderless (reservar franja)",
           "a": "Azabudai Hills",
-          "h": "abre lunes · ~08:30–21:00"
+          "h": "abre lunes (confirmar cierre) · ~08:30–21:00"
         },
         {
-          "n": "Tokyo Station Character Street (Dragon Ball, Jump, Pokémon) / Ginza (Itoya)",
+          "n": "Tokyo Station Character Street (Dragon Ball, Jump, Pokémon) + Ginza/Itoya",
           "a": "Tokyo/Ginza"
+        },
+        {
+          "n": "Akihabara (tarde ❄️): Electric Town, Radio Kaikan, Super Potato, Yodobashi, gachapon, Mandarake, Animate",
+          "a": "Akihabara (1 parada de Tokyo Station)"
         }
       ],
       "pts": [
@@ -630,6 +634,41 @@
           "n": "Jump Shop (figuras y merchandising de anime)",
           "lat": 35.68123,
           "lng": 139.76712
+        },
+        {
+          "n": "Akihabara Electric Town (barrio otaku)",
+          "lat": 35.69917,
+          "lng": 139.77263
+        },
+        {
+          "n": "Mandarake Complex Akihabara",
+          "lat": 35.6984,
+          "lng": 139.7731
+        },
+        {
+          "n": "Super Potato (videojuegos retro)",
+          "lat": 35.6984,
+          "lng": 139.7731
+        },
+        {
+          "n": "Yodobashi Camera Akiba",
+          "lat": 35.6984,
+          "lng": 139.7731
+        },
+        {
+          "n": "Akihabara Radio Kaikan (edificio de figuras)",
+          "lat": 35.69788,
+          "lng": 139.77195
+        },
+        {
+          "n": "Akihabara Gachapon Kaikan (capsulas)",
+          "lat": 35.70186,
+          "lng": 139.77125
+        },
+        {
+          "n": "Animate Akihabara",
+          "lat": 35.6984,
+          "lng": 139.7731
         }
       ]
     },
@@ -820,7 +859,7 @@
       "d": 19,
       "fecha": "jue 29 jul",
       "ciudad": "Tokio",
-      "titulo": "🚃 Excursión a Kawasaki (museos)",
+      "titulo": "🚃 Kawasaki (museos) + Ikebukuro otaku (tarde)",
       "alojamiento": "Louis Stage Iriya — Iriya, Taitō-ku (1.262 €)",
       "items": [
         {
@@ -832,6 +871,10 @@
           "n": "Nihon Minka-en",
           "a": "Ikuta Ryokuchi",
           "h": "09:30–17:00 (cierra lunes)"
+        },
+        {
+          "n": "Ikebukuro (tarde, vuelta vía Shinjuku): Animate + Otome Road + Sunshine City (❄️: Namja Town, Pokémon Center) + Mandarake",
+          "a": "Ikebukuro"
         }
       ],
       "pts": [
@@ -844,6 +887,31 @@
           "n": "Museo Fujiko F. Fujio (Doraemon)",
           "lat": 35.609,
           "lng": 139.5622
+        },
+        {
+          "n": "Animate Ikebukuro (tienda insignia)",
+          "lat": 35.73034,
+          "lng": 139.71525
+        },
+        {
+          "n": "Otome Road (calle otaku)",
+          "lat": 35.73054,
+          "lng": 139.71791
+        },
+        {
+          "n": "Pokemon Center Mega Tokyo + Pikachu Sweets",
+          "lat": 35.72889,
+          "lng": 139.71918
+        },
+        {
+          "n": "Mandarake Ikebukuro",
+          "lat": 35.73078,
+          "lng": 139.71804
+        },
+        {
+          "n": "Sunshine City (Namja Town, tiendas)",
+          "lat": 35.72885,
+          "lng": 139.71955
         }
       ]
     },
