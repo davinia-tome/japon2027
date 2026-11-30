@@ -4201,6 +4201,30 @@
         "marker-color": "#3498db",
         "marker-symbol": "shop"
       }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          139.77524,
+          35.7104
+        ]
+      },
+      "properties": {
+        "name": "Niku no Ohyama (pinchos de carne fritos) - Ueno",
+        "category": "restaurante",
+        "city": "Tokio",
+        "area": "Ueno (Okachimachi/Ameyoko), Taito-ku",
+        "station": "Ueno / Okachimachi (JR); zona de Ameyoko",
+        "notes": "Carniceria-izakaya 'Niku no Ohyama' (肉の大山) en Ueno: famosa por sus PINCHOS DE CARNE EMPANADOS Y FRITOS (menchi-katsu, croquetas, kushikatsu) para comer de pie en la ventanilla, y por sus BEBIDAS MUY BARATAS (cerveza/highball). Ambiente popular, economico y animado. En la zona de Ameyoko, cerca de vuestra base (NE): combina con el dia de Ueno/Asakusa. Coordenadas OSM.",
+        "hours": null,
+        "url": null,
+        "priority": "media",
+        "day": null,
+        "marker-color": "#e74c3c",
+        "marker-symbol": "restaurant"
+      }
     }
   ]
 }
