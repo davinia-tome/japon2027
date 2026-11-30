@@ -4633,6 +4633,126 @@
         "marker-color": "#e67e22",
         "marker-symbol": "star"
       }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          139.71525,
+          35.73034
+        ]
+      },
+      "properties": {
+        "name": "Animate Ikebukuro (tienda insignia)",
+        "category": "tienda",
+        "city": "Ikebukuro",
+        "area": "Higashi-Ikebukuro (Otome Road)",
+        "station": "Ikebukuro",
+        "notes": "La tienda de anime/manga MAS GRANDE del mundo (Animate), ~10 plantas: manga, figuras, merchandising, papeleria, eventos. Nucleo de la zona otaku de Ikebukuro. Coordenadas OSM.",
+        "hours": null,
+        "url": null,
+        "priority": "alta",
+        "day": null,
+        "marker-color": "#db3434",
+        "marker-symbol": "shop"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          139.71791,
+          35.73054
+        ]
+      },
+      "properties": {
+        "name": "Otome Road (calle otaku)",
+        "category": "visita",
+        "city": "Ikebukuro",
+        "area": "Higashi-Ikebukuro (junto a Sunshine City)",
+        "station": "Ikebukuro",
+        "notes": "Calle mitica del anime/manga orientada sobre todo al publico femenino (doujinshi, cosplay, tiendas como K-Books, Mandarake). Al lado de Animate y Sunshine City. Coordenadas OSM.",
+        "hours": null,
+        "url": null,
+        "priority": "alta",
+        "day": null,
+        "marker-color": "#bc1a1a",
+        "marker-symbol": "star"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          139.71918,
+          35.72889
+        ]
+      },
+      "properties": {
+        "name": "Pokemon Center Mega Tokyo + Pikachu Sweets",
+        "category": "tienda",
+        "city": "Ikebukuro",
+        "area": "Sunshine City (World Import Mart 2F)",
+        "station": "Ikebukuro",
+        "notes": "Uno de los Pokemon Center mas grandes, dentro de Sunshine City; al lado el cafe Pikachu Sweets. Ideal para los ninos. Coordenadas OSM.",
+        "hours": null,
+        "url": null,
+        "priority": "alta",
+        "day": null,
+        "marker-color": "#db9834",
+        "marker-symbol": "shop"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          139.71804,
+          35.73078
+        ]
+      },
+      "properties": {
+        "name": "Mandarake Ikebukuro",
+        "category": "tienda",
+        "city": "Ikebukuro",
+        "area": "Higashi-Ikebukuro (Otome Road)",
+        "station": "Ikebukuro",
+        "notes": "Sucursal de Mandarake (manga, doujinshi y coleccionismo de segunda mano) en plena Otome Road. Coordenadas OSM.",
+        "hours": null,
+        "url": null,
+        "priority": "alta",
+        "day": null,
+        "marker-color": "#db9834",
+        "marker-symbol": "shop"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          139.71955,
+          35.72885
+        ]
+      },
+      "properties": {
+        "name": "Sunshine City (Namja Town, tiendas)",
+        "category": "actividad",
+        "city": "Ikebukuro",
+        "area": "Higashi-Ikebukuro",
+        "station": "Ikebukuro",
+        "notes": "Gran complejo CUBIERTO (❄️, bueno para calor/lluvia): Namja Town (parque de interior de gyoza/postres), Pokemon Center, Sanrio, tiendas, restaurantes. (El acuario tiene animales en cautividad: omitido a proposito.) Coordenadas OSM.",
+        "hours": null,
+        "url": null,
+        "priority": "media",
+        "day": null,
+        "marker-color": "#22a6e6",
+        "marker-symbol": "star"
+      }
     }
   ]
 }
