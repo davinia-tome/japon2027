@@ -4657,6 +4657,30 @@
         "marker-color": "#1abc9c",
         "marker-symbol": "religious-shinto"
       }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          139.64623,
+          35.70148
+        ]
+      },
+      "properties": {
+        "name": "Gyoza Dokoro Tachibana (gyozas) - Koenji",
+        "category": "restaurante",
+        "city": "Tokio",
+        "area": "Koenji-minami 3-69-1, Suginami-ku, 166-0003",
+        "station": "Koenji (linea JR Chuo)",
+        "notes": "Bar de GYOZAS 'Gyoza Dokoro Tachibana' en Koenji: te ponen GYOZAS GRATIS al pedir bebida (tipo tapa con la consumicion). Ambiente local y economico. En Koenji-minami, cerca de la estacion de Koenji (JR Chuo); combina con el Koenji Hikawa/Kishojin. Coordenadas OSM de la direccion.",
+        "hours": null,
+        "url": null,
+        "priority": "media",
+        "day": null,
+        "marker-color": "#e74c3c",
+        "marker-symbol": "restaurant"
+      }
     }
   ]
 }
