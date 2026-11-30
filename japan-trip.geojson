@@ -1063,30 +1063,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          null,
-          null
-        ]
-      },
-      "properties": {
-        "name": "Grand Pacific (hotel de apartamentos)",
-        "category": "alojamiento",
-        "city": "Osaka",
-        "area": null,
-        "station": "Pendiente de geocodificar",
-        "notes": "Hotel de apartamentos en Osaka. Coordenadas PENDIENTES: falta ubicacion/direccion exacta para fijar el punto; pasar enlace de Google Maps o direccion.",
-        "hours": null,
-        "url": null,
-        "priority": "media",
-        "day": null,
-        "marker-color": "#9b59b6",
-        "marker-symbol": "lodging"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           139.7742,
           35.7085
         ]
@@ -1176,30 +1152,6 @@
         "day": null,
         "marker-color": "#3498db",
         "marker-symbol": "shop"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          135.502,
-          34.665
-        ]
-      },
-      "properties": {
-        "name": "e-stay Namba (hostel)",
-        "category": "alojamiento",
-        "city": "Osaka",
-        "area": "Namba",
-        "station": "Namba (lineas Midosuji/Yotsubashi/Sennichimae, metro + Nankai/Kintetsu) -- aprox.",
-        "notes": "Alojamiento tipo hostel 'e-stay Namba' reservado via Booking, en la zona de Namba (Osaka). Fechas de la busqueda: check-in 2027-07-12, check-out 2027-07-16 (4 noches). Ocupacion: 2 adultos + 2 ninos (7 y 11 anos). NOTA: estas fechas de julio 2027 coinciden con el torneo de sumo de Nagoya (11-25 jul). Coordenadas APROXIMADAS (zona Namba); afinar con la direccion exacta.",
-        "hours": null,
-        "url": "https://www.booking.com/hotel/jp/hui-mei-xu-ting-hosuteru-jia.es.html",
-        "priority": "media",
-        "day": null,
-        "marker-color": "#9b59b6",
-        "marker-symbol": "lodging"
       }
     },
     {
@@ -1344,30 +1296,6 @@
         "day": null,
         "marker-color": "#e74c3c",
         "marker-symbol": "restaurant"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          null,
-          null
-        ]
-      },
-      "properties": {
-        "name": "Dormy Inn (cadena de hoteles)",
-        "category": "alojamiento",
-        "city": null,
-        "area": null,
-        "station": "N/A (cadena, sin ubicacion fija)",
-        "notes": "Cadena de hoteles japoneses de muy buena relacion calidad-precio: onsen/sento en la ultima planta, ramen gratis por la noche ('yonaki soba') y lavanderia. CADENA con hoteles en todas las ciudades principales; sin coordenadas fijas: anclar la sucursal (ciudad/zona) cuando se decida alojamiento.",
-        "hours": null,
-        "url": "https://www.hotespa.net/dormyinn/",
-        "priority": "media",
-        "day": null,
-        "marker-color": "#9b59b6",
-        "marker-symbol": "lodging"
       }
     },
     {
