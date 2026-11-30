@@ -4129,6 +4129,30 @@
         "marker-color": "#e74c3c",
         "marker-symbol": "restaurant"
       }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          139.57932,
+          35.70375
+        ]
+      },
+      "properties": {
+        "name": "Harmonica Yokocho (callejon de yakitori/izakayas)",
+        "category": "restaurante",
+        "city": "Tokio",
+        "area": "Kichijoji, Musashino",
+        "station": "Kichijoji (JR Chuo / Keio Inokashira), salida norte",
+        "notes": "Laberinto de callejones estrechos con decenas de bares y puestos diminutos (yakitori, izakayas, tapas) de ambiente retro Showa, junto a la salida norte de la estacion de Kichijoji. De dia hay tiendas/comida; de noche se anima para cenar y tomar de bar en bar. Parte del dia de Kichijoji (con Inokashira, Totoro, Petit Mura, Satou). Coordenadas OSM.",
+        "hours": null,
+        "url": null,
+        "priority": "media",
+        "day": null,
+        "marker-color": "#e74c3c",
+        "marker-symbol": "restaurant"
+      }
     }
   ]
 }
