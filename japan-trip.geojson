@@ -4009,6 +4009,30 @@
         "marker-color": "#9b59b6",
         "marker-symbol": "lodging"
       }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          139.482,
+          35.9267
+        ]
+      },
+      "properties": {
+        "name": "Ameya (tienda de dulces) - Kawagoe",
+        "category": "tienda",
+        "city": "Kawagoe",
+        "area": "Kashiya Yokocho (calle de dulces), Kawagoe",
+        "station": "Hon-Kawagoe (Seibu) / Kawagoe (JR/Tobu) + bus/paseo",
+        "notes": "Tienda de DULCES 'Ameya' (ame = caramelo) en Kawagoe, en la zona de la calle de dulces (Kashiya Yokocho). LOCAL EXACTO POR VERIFICAR (no me sale en OSM): coordenadas ancladas a Kashiya Yokocho; pasar enlace de Google Maps si quieres el punto exacto. Confirmar tambien que es en Kawagoe (no en Ameyoko/Ueno).",
+        "hours": null,
+        "url": null,
+        "priority": "media",
+        "day": null,
+        "marker-color": "#3498db",
+        "marker-symbol": "shop"
+      }
     }
   ]
 }
