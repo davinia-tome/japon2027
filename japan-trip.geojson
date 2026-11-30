@@ -4057,6 +4057,30 @@
         "marker-color": "#3498db",
         "marker-symbol": "shop"
       }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          139.57149,
+          35.69626
+        ]
+      },
+      "properties": {
+        "name": "Inokashira Park (parque)",
+        "category": "visita",
+        "city": "Tokio",
+        "area": "Kichijoji / Mitaka, Musashino",
+        "station": "Kichijoji (JR Chuo / Keio Inokashira) ~5 min a pie; Inokashira-koen (Keio)",
+        "notes": "Gran parque con un estanque central (barcas de remo y de cisne), muy verde y agradable, ambiente relajado; buen respiro del calor a la sombra de los arboles. En Kichijoji, zona de cafes y tiendas con encanto. En un extremo del parque (lado Mitaka) esta el MUSEO GHIBLI de Mitaka (requiere entrada con fecha/hora comprada por adelantado). Al lado de Shiro-Hige's (Totoro) y Petit Mura: dia perfecto en Kichijoji. Coordenadas OSM.",
+        "hours": null,
+        "url": null,
+        "priority": "media",
+        "day": null,
+        "marker-color": "#1abc9c",
+        "marker-symbol": "attraction"
+      }
     }
   ]
 }
