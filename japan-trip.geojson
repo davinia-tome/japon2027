@@ -4441,6 +4441,30 @@
         "marker-color": "#1abc9c",
         "marker-symbol": "attraction"
       }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          139.69875,
+          35.66193
+        ]
+      },
+      "properties": {
+        "name": "Mawari Sushi (sushi) - Shibuya",
+        "category": "restaurante",
+        "city": "Tokio",
+        "area": "Shibuya (edificio Parco, por confirmar)",
+        "station": "Shibuya",
+        "notes": "Restaurante de sushi 'Mawari Sushi' (probablemente kaiten/sushi en cinta) en Shibuya; segun tu, en el edificio PARCO. LOCAL EXACTO POR VERIFICAR (no me sale en OSM): coordenadas ancladas al edificio Parco; confirmar planta/local con enlace de Google Maps.",
+        "hours": null,
+        "url": null,
+        "priority": "media",
+        "day": null,
+        "marker-color": "#e74c3c",
+        "marker-symbol": "restaurant"
+      }
     }
   ]
 }
