@@ -4489,6 +4489,30 @@
         "marker-color": "#e74c3c",
         "marker-symbol": "restaurant"
       }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          null,
+          null
+        ]
+      },
+      "properties": {
+        "name": "Shinpachi Shokudo (teishoku - comida casera)",
+        "category": "restaurante",
+        "city": null,
+        "area": null,
+        "station": "N/A (cadena; varias sucursales en Tokio: Shinjuku, Shibuya, etc.)",
+        "notes": "Cadena de TEISHOKU (menus caseros japoneses) 'Shinpachi Shokudo' (しんぱち食堂), especializada en PESCADO o CARNE A LA PLANCHA recien hechos, con sopa de miso, arroz y acompanamientos, a MUY BUEN PRECIO. Autentico y economico, como comer en casa. CADENA con varias sucursales (Tokio: Shinjuku, Shibuya, Ikebukuro...); sin coordenadas fijas: anclar la que caiga en la ruta.",
+        "hours": null,
+        "url": null,
+        "priority": "media",
+        "day": null,
+        "marker-color": "#e74c3c",
+        "marker-symbol": "restaurant"
+      }
     }
   ]
 }
