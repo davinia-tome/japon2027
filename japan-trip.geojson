@@ -4519,8 +4519,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          103.8437,
-          1.27732
+          139.766,
+          35.6716
         ]
       },
       "properties": {
@@ -4529,7 +4529,7 @@
         "city": "Tokio",
         "area": "Ginza, Chuo-ku",
         "station": "Ginza / Higashi-Ginza (metro)",
-        "notes": "'Ginza Tendon Itsuki' (銀座 天丼 いつき): TENDON (cuenco de arroz con tempura) muy bueno y a BUEN PRECIO en pleno Ginza; suele haber cola. Opcion economica para comer tempura en una zona normalmente cara. Coordenadas OSM.",
+        "notes": "'Ginza Tendon Itsuki' (銀座 天丼 いつき): TENDON (arroz con tempura) muy bueno y a BUEN PRECIO en pleno Ginza; suele haber cola. Coordenadas APROX en Ginza (OSM solo encontraba la sucursal de Singapur); afinar con enlace de Google Maps.",
         "hours": null,
         "url": null,
         "priority": "media",
