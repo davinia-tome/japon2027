@@ -4321,6 +4321,30 @@
         "marker-color": "#2ecc71",
         "marker-symbol": "rail"
       }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          139.69517,
+          35.67141
+        ]
+      },
+      "properties": {
+        "name": "Yoyogi Park (parque)",
+        "category": "visita",
+        "city": "Tokio",
+        "area": "Yoyogi / Harajuku, Shibuya-ku",
+        "station": "Harajuku (JR Yamanote) / Meiji-jingumae / Yoyogi-koen (Chiyoda, metro)",
+        "notes": "Uno de los grandes parques de Tokio, amplias zonas de cesped y arboles para descansar/picnic; ambiente relajado y animado los findes (musicos, grupos). Junto al santuario Meiji Jingu y a Harajuku: combina con el dia de Shibuya/Harajuku. Buen respiro verde del calor (sombra). Coordenadas OSM.",
+        "hours": null,
+        "url": null,
+        "priority": "media",
+        "day": null,
+        "marker-color": "#1abc9c",
+        "marker-symbol": "attraction"
+      }
     }
   ]
 }
