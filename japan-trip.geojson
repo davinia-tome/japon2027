@@ -4585,6 +4585,30 @@
         "marker-color": "#e74c3c",
         "marker-symbol": "restaurant"
       }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          139.83155,
+          35.77871
+        ]
+      },
+      "properties": {
+        "name": "Yamashita Honki Udon (Sanuki udon)",
+        "category": "restaurante",
+        "city": "Tokio",
+        "area": null,
+        "station": null,
+        "notes": "Restaurante 'Yamashita Honki Udon' (山下本気うどん) para probar el SANUKI UDON (fideos udon gruesos y firmes estilo Kagawa/Sanuki), con toppings variados y tempura. Coordenadas OSM.",
+        "hours": null,
+        "url": null,
+        "priority": "media",
+        "day": null,
+        "marker-color": "#e74c3c",
+        "marker-symbol": "restaurant"
+      }
     }
   ]
 }
