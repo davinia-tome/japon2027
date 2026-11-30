@@ -4609,6 +4609,30 @@
         "marker-color": "#e74c3c",
         "marker-symbol": "restaurant"
       }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          null,
+          null
+        ]
+      },
+      "properties": {
+        "name": "Katsuya (tonkatsu fast-food)",
+        "category": "restaurante",
+        "city": null,
+        "area": null,
+        "station": "N/A (cadena; muchisimas sucursales por todo Japon)",
+        "notes": "Cadena de comida rapida 'Katsuya' especializada en TONKATSU (cerdo rebozado) y katsudon a MUY BUEN PRECIO: katsudon, curry katsu, menus con col y arroz. Rapido, barato y rico; se pide en mostrador/maquina. CADENA con muchisimas sucursales por todo Japon; sin coordenadas fijas: anclar la que caiga en la ruta.",
+        "hours": null,
+        "url": null,
+        "priority": "media",
+        "day": null,
+        "marker-color": "#e74c3c",
+        "marker-symbol": "restaurant"
+      }
     }
   ]
 }
