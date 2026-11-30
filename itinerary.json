@@ -919,15 +919,23 @@
       "d": 20,
       "fecha": "vie 30 jul",
       "ciudad": "Tokio",
-      "titulo": "Kichijōji / Setagaya (día tranquilo, oeste)",
+      "titulo": "Oeste por la línea Chūō: Kichijōji + Nakano Broadway (día tranquilo)",
       "alojamiento": "Louis Stage Iriya — Iriya, Taitō-ku (1.262 €)",
       "items": [
         {
-          "n": "Inokashira Park, Shiro-Hige's (Totoro), Kichijōji Petit Mura, Satou (menchi-katsu), Harmonica Yokocho",
+          "n": "Kichijōji (mañana, exterior temprano): Inokashira Park, Shiro-Hige's (Totoro), Petit Mura, Satou (menchi-katsu), Harmonica Yokocho",
           "a": "Kichijōji"
         },
         {
-          "n": "Opción: Gotokuji (maneki-neko)",
+          "n": "Kōenji (opcional, de paso en la Chūō): santuario Hikawa/Kishōjin (del buen tiempo), ambiente retro",
+          "a": "Kōenji"
+        },
+        {
+          "n": "Nakano Broadway (tarde ❄️): Mandarake y plantas de figuras/retro (muchas tiendas abren ~mediodía)",
+          "a": "Nakano"
+        },
+        {
+          "n": "Opción: Gotokuji (maneki-neko), desvío por la línea Setagaya",
           "a": "Setagaya"
         }
       ],
@@ -938,24 +946,14 @@
           "lng": 139.6475
         },
         {
-          "n": "Sankaku Chitai (callejon de izakayas)",
-          "lat": 35.6436,
-          "lng": 139.6693
-        },
-        {
-          "n": "Komazawa Olympic Park (zona de agua infantil)",
-          "lat": 35.626,
-          "lng": 139.662
+          "n": "Nakano Broadway (figuras de anime)",
+          "lat": 35.708,
+          "lng": 139.6655
         },
         {
           "n": "Shiro-Hige's Cream Puff Factory (Totoro)",
           "lat": 35.6622,
           "lng": 139.6633
-        },
-        {
-          "n": "Setagaya Hachiman-gu",
-          "lat": 35.647,
-          "lng": 139.6503
         },
         {
           "n": "Kichijoji Petit Mura (pueblecito de hadas)",
@@ -976,6 +974,16 @@
           "n": "Harmonica Yokocho (callejon de yakitori/izakayas)",
           "lat": 35.70375,
           "lng": 139.57932
+        },
+        {
+          "n": "Koenji Hikawa Shrine (y Kishojin, santuario del tiempo)",
+          "lat": 35.70453,
+          "lng": 139.65101
+        },
+        {
+          "n": "Gyoza Dokoro Tachibana (gyozas) - Koenji",
+          "lat": 35.70148,
+          "lng": 139.64623
         }
       ]
     },
