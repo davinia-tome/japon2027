@@ -4465,6 +4465,30 @@
         "marker-color": "#e74c3c",
         "marker-symbol": "restaurant"
       }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          139.70154,
+          35.65999
+        ]
+      },
+      "properties": {
+        "name": "Nonbei Yokocho (callejon de izakayas)",
+        "category": "restaurante",
+        "city": "Tokio",
+        "area": "Shibuya (junto a las vias, cerca de la estacion)",
+        "station": "Shibuya",
+        "notes": "'Callejon de los borrachos': dos callejuelas estrechas con decenas de bares e izakayas diminutos de ambiente retro Showa, pegado a las vias del tren junto a la estacion de Shibuya. Supervivientes del Shibuya moderno; mejor de noche para cenar/tomar de bar en bar. Alternativa con encanto a los centros comerciales. Coordenadas OSM/aprox.",
+        "hours": null,
+        "url": null,
+        "priority": "media",
+        "day": null,
+        "marker-color": "#e74c3c",
+        "marker-symbol": "restaurant"
+      }
     }
   ]
 }
