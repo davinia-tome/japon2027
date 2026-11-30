@@ -4177,6 +4177,30 @@
         "marker-color": "#1abc9c",
         "marker-symbol": "religious-shinto"
       }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          139.80303,
+          35.75129
+        ]
+      },
+      "properties": {
+        "name": "Domremy Outlet (dulces a precio de outlet)",
+        "category": "tienda",
+        "city": "Tokio",
+        "area": null,
+        "station": null,
+        "notes": "Tienda outlet de dulces 'Domremy Outlet' (ドンレミーアウトレット): venden los BORDES/recortes de tartas y SOBRAS de elaboraciones (tartaletas, pudding, roll cake, etc.) a precios MUY BAJOS. Ganga para golosos. CADENA con varias sucursales en Tokio (p.ej. zona Oshiage/Kinshicho, Tabata...). Coordenadas OSM de una sucursal: 千住三丁目.",
+        "hours": null,
+        "url": null,
+        "priority": "media",
+        "day": null,
+        "marker-color": "#3498db",
+        "marker-symbol": "shop"
+      }
     }
   ]
 }
