@@ -4081,6 +4081,54 @@
         "marker-color": "#1abc9c",
         "marker-symbol": "attraction"
       }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          139.5796,
+          35.7038
+        ]
+      },
+      "properties": {
+        "name": "Satou (menchi katsu) - Kichijoji",
+        "category": "restaurante",
+        "city": "Tokio",
+        "area": "Kichijoji (Sun Road), Musashino",
+        "station": "Kichijoji (JR Chuo / Keio Inokashira)",
+        "notes": "Carniceria historica 'Satou' en Kichijoji (Sun Road), famosa por su MENCHI-KATSU: bolas de carne picada rebozadas y fritas, como croquetas gigantes, muy jugosas. Para llevar en ventanilla; SUELE HABER COLA. A probar en el dia de Kichijoji. Coordenadas aprox (Kichijoji).",
+        "hours": null,
+        "url": null,
+        "priority": "media",
+        "day": null,
+        "marker-color": "#e74c3c",
+        "marker-symbol": "restaurant"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          null,
+          null
+        ]
+      },
+      "properties": {
+        "name": "Kooriya Peace (kakigori)",
+        "category": "restaurante",
+        "city": null,
+        "area": null,
+        "station": "PENDIENTE",
+        "notes": "Para PROBAR KAKIGORI (granizado de hielo raspado finisimo con siropes/sabores, a menudo con crema o fruta): 'Kooriya Peace' (氷屋ぴぃす), heladeria de kakigori muy valorada. LOCAL/CIUDAD POR VERIFICAR (no me sale en OSM): pasar ciudad y enlace de Google Maps para fijarlo.",
+        "hours": null,
+        "url": null,
+        "priority": "media",
+        "day": null,
+        "marker-color": "#e74c3c",
+        "marker-symbol": "restaurant"
+      }
     }
   ]
 }
