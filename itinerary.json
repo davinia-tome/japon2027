@@ -449,15 +449,19 @@
       "d": 13,
       "fecha": "vie 23 jul",
       "ciudad": "Onsen → Tokio",
-      "titulo": "Traslado a Tokio",
+      "titulo": "Traslado a Tokio + Ikebukuro otaku (si da la tarde)",
       "alojamiento": "Louis Stage Iriya — Iriya, Taitō-ku (1.262 €)",
       "items": [
         {
-          "n": "Mañana onsen + 🚄 a Tokio",
+          "n": "Mañana de onsen + 🚄 a Tokio",
           "h": "mediodía"
         },
         {
-          "n": "Llegada e instalación en Iriya; paseo suave por Yanaka Ginza",
+          "n": "Instalación en Iriya. Si llegáis con tarde: Ikebukuro (~15-20 min por Yamanote desde Ueno) — Animate, Otome Road, Sunshine City (❄️: Namja Town, Pokémon Center), Mandarake",
+          "a": "Ikebukuro"
+        },
+        {
+          "n": "Si llegáis tarde: paseo suave por Yanaka Ginza, cerca de casa",
           "a": "Yanaka/Iriya"
         }
       ],
@@ -471,6 +475,31 @@
           "n": "Louis Stage Iriya (alojamiento Tokio - RESERVADO)",
           "lat": 35.72071,
           "lng": 139.78458
+        },
+        {
+          "n": "Animate Ikebukuro (tienda insignia)",
+          "lat": 35.73034,
+          "lng": 139.71525
+        },
+        {
+          "n": "Otome Road (calle otaku)",
+          "lat": 35.73054,
+          "lng": 139.71791
+        },
+        {
+          "n": "Pokemon Center Mega Tokyo + Pikachu Sweets",
+          "lat": 35.72889,
+          "lng": 139.71918
+        },
+        {
+          "n": "Mandarake Ikebukuro",
+          "lat": 35.73078,
+          "lng": 139.71804
+        },
+        {
+          "n": "Sunshine City (Namja Town, tiendas)",
+          "lat": 35.72885,
+          "lng": 139.71955
         }
       ]
     },
@@ -859,7 +888,7 @@
       "d": 19,
       "fecha": "jue 29 jul",
       "ciudad": "Tokio",
-      "titulo": "🚃 Kawasaki (museos) + Ikebukuro otaku (tarde)",
+      "titulo": "🚃 Excursión a Kawasaki (museos)",
       "alojamiento": "Louis Stage Iriya — Iriya, Taitō-ku (1.262 €)",
       "items": [
         {
@@ -871,10 +900,6 @@
           "n": "Nihon Minka-en",
           "a": "Ikuta Ryokuchi",
           "h": "09:30–17:00 (cierra lunes)"
-        },
-        {
-          "n": "Ikebukuro (tarde, vuelta vía Shinjuku): Animate + Otome Road + Sunshine City (❄️: Namja Town, Pokémon Center) + Mandarake",
-          "a": "Ikebukuro"
         }
       ],
       "pts": [
@@ -887,31 +912,6 @@
           "n": "Museo Fujiko F. Fujio (Doraemon)",
           "lat": 35.609,
           "lng": 139.5622
-        },
-        {
-          "n": "Animate Ikebukuro (tienda insignia)",
-          "lat": 35.73034,
-          "lng": 139.71525
-        },
-        {
-          "n": "Otome Road (calle otaku)",
-          "lat": 35.73054,
-          "lng": 139.71791
-        },
-        {
-          "n": "Pokemon Center Mega Tokyo + Pikachu Sweets",
-          "lat": 35.72889,
-          "lng": 139.71918
-        },
-        {
-          "n": "Mandarake Ikebukuro",
-          "lat": 35.73078,
-          "lng": 139.71804
-        },
-        {
-          "n": "Sunshine City (Namja Town, tiendas)",
-          "lat": 35.72885,
-          "lng": 139.71955
         }
       ]
     },
