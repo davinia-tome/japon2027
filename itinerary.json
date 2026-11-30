@@ -1,7 +1,7 @@
 {
   "titulo": "Itinerario Japón 2027",
   "vuelo": "Air China · Madrid→Osaka (10 jul 12:55 → KIX 11 jul 12:40) / Haneda→Madrid (1 ago 21:10 → 2 ago 08:00)",
-  "nota": "Ritmo relajado con niños (6 y 11) y anti-calor: exteriores temprano/atardecer, mediodía a cubierto o piscina. Horarios por confirmar cerca de la fecha.",
+  "nota": "Ritmo relajado con niños (6 y 11) y anti-calor: exteriores temprano/atardecer, mediodía a cubierto o piscina. Se alterna un día tranquilo antes/después de cada día completo o con mucho transporte. Horarios por confirmar cerca de la fecha.",
   "dias": [
     {
       "d": 1,
@@ -478,56 +478,20 @@
       "d": 14,
       "fecha": "sáb 24 jul",
       "ciudad": "Tokio",
-      "titulo": "teamLab + centro",
-      "alojamiento": "Louis Stage Iriya",
+      "titulo": "Asakusa, Ueno y Yanaka (día tranquilo, cerca de casa)",
+      "alojamiento": "Louis Stage Iriya — Iriya, Taitō-ku (1.262 €)",
       "items": [
         {
-          "n": "teamLab Borderless (❄️, reservar franja)",
-          "a": "Azabudai Hills",
-          "h": "~08:30–21:00"
-        },
-        {
-          "n": "Tokyo Station Character Street (Dragon Ball, Jump, Pokémon) / Ginza",
-          "a": "Tokyo/Ginza"
-        }
-      ],
-      "pts": [
-        {
-          "n": "Itoya Ginza (G.Itoya) - papeleria",
-          "lat": 35.6718,
-          "lng": 139.7676
-        },
-        {
-          "n": "teamLab Borderless (museo de arte digital)",
-          "lat": 35.6605,
-          "lng": 139.74
-        },
-        {
-          "n": "Dragon Ball Store (Tokyo Station)",
-          "lat": 35.68123,
-          "lng": 139.76712
-        },
-        {
-          "n": "Jump Shop (figuras y merchandising de anime)",
-          "lat": 35.68123,
-          "lng": 139.76712
-        }
-      ]
-    },
-    {
-      "d": 15,
-      "fecha": "dom 25 jul",
-      "ciudad": "Tokio",
-      "titulo": "Asakusa + NE",
-      "alojamiento": "Louis Stage Iriya",
-      "items": [
-        {
-          "n": "Senso-ji (temprano) + Asakusa Culture Center 8F (vistas gratis) + Kagetsudo (melon pan)",
+          "n": "Senso-ji temprano + Asakusa Culture Center 8F (vistas gratis) + Kagetsudo (melon pan)",
           "a": "Asakusa"
         },
         {
-          "n": "Kappabashi (❄️) + Ueno/Ameyoko + Nezu/Shinobazu",
+          "n": "Kappabashi (❄️) + Ueno / Ameyoko",
           "a": "Ueno"
+        },
+        {
+          "n": "Nezu Shrine, Shinobazu, Yushima Tenjin + Yanaka Ginza",
+          "a": "Yanaka/Nezu"
         }
       ],
       "pts": [
@@ -589,15 +553,180 @@
       ]
     },
     {
+      "d": 15,
+      "fecha": "dom 25 jul",
+      "ciudad": "Tokio",
+      "titulo": "🚃 Excursión a Kawagoe (día completo)",
+      "alojamiento": "Louis Stage Iriya — Iriya, Taitō-ku (1.262 €)",
+      "items": [
+        {
+          "n": "Kurazukuri, Toki no Kane, Hikawa (omikuji de pesca + fūrin), Kashiya Yokocho (dulces de batata)",
+          "a": "Kawagoe (Saitama)",
+          "h": "bus de día Koedo Loop"
+        }
+      ],
+      "pts": [
+        {
+          "n": "Kawagoe Hikawa Shrine",
+          "lat": 35.9289,
+          "lng": 139.4857
+        },
+        {
+          "n": "Kurazukuri (barrio historico de Kawagoe)",
+          "lat": 35.9255,
+          "lng": 139.4833
+        },
+        {
+          "n": "Toki no Kane (Torre de la Campana)",
+          "lat": 35.9257,
+          "lng": 139.4838
+        },
+        {
+          "n": "Kashiya Yokocho (calle de dulces)",
+          "lat": 35.9267,
+          "lng": 139.482
+        },
+        {
+          "n": "Ameya (tienda de dulces) - Kawagoe",
+          "lat": 35.9267,
+          "lng": 139.482
+        }
+      ]
+    },
+    {
       "d": 16,
       "fecha": "lun 26 jul",
       "ciudad": "Tokio",
-      "titulo": "Katsushika (Oliver y Benji) + Shibamata",
-      "alojamiento": "Louis Stage Iriya",
+      "titulo": "teamLab + centro (día tranquilo, interior ❄️)",
+      "alojamiento": "Louis Stage Iriya — Iriya, Taitō-ku (1.262 €)",
       "items": [
         {
-          "n": "Ruta de 9 estatuas de Captain Tsubasa (Yotsugi/Shin-Koiwa)",
-          "a": "Katsushika"
+          "n": "teamLab Borderless (reservar franja)",
+          "a": "Azabudai Hills",
+          "h": "abre lunes · ~08:30–21:00"
+        },
+        {
+          "n": "Tokyo Station Character Street (Dragon Ball, Jump, Pokémon) / Ginza (Itoya)",
+          "a": "Tokyo/Ginza"
+        }
+      ],
+      "pts": [
+        {
+          "n": "Itoya Ginza (G.Itoya) - papeleria",
+          "lat": 35.6718,
+          "lng": 139.7676
+        },
+        {
+          "n": "teamLab Borderless (museo de arte digital)",
+          "lat": 35.6605,
+          "lng": 139.74
+        },
+        {
+          "n": "Dragon Ball Store (Tokyo Station)",
+          "lat": 35.68123,
+          "lng": 139.76712
+        },
+        {
+          "n": "Jump Shop (figuras y merchandising de anime)",
+          "lat": 35.68123,
+          "lng": 139.76712
+        }
+      ]
+    },
+    {
+      "d": 17,
+      "fecha": "mar 27 jul",
+      "ciudad": "Tokio",
+      "titulo": "Shinjuku + Shibuya/Harajuku (día completo)",
+      "alojamiento": "Louis Stage Iriya — Iriya, Taitō-ku (1.262 €)",
+      "items": [
+        {
+          "n": "Shinjuku Gyoen (abre martes) + mirador gratis del Tōchō + One Piece Base (Marui)",
+          "a": "Shinjuku"
+        },
+        {
+          "n": "Harajuku (Kiddy Land, Yoyogi Park) + Shibuya Sky/Hikarie 11F (atardecer)",
+          "a": "Shibuya"
+        }
+      ],
+      "pts": [
+        {
+          "n": "Shinjuku Gyoen",
+          "lat": 35.6852,
+          "lng": 139.71
+        },
+        {
+          "n": "Shibuya Sky (mirador)",
+          "lat": 35.658,
+          "lng": 139.7016
+        },
+        {
+          "n": "Tokyo Metropolitan Government Building (mirador gratuito)",
+          "lat": 35.6896,
+          "lng": 139.6917
+        },
+        {
+          "n": "Kiddy Land Harajuku (juguetes)",
+          "lat": 35.669,
+          "lng": 139.7055
+        },
+        {
+          "n": "One Piece Base Shop (Shinjuku Marui)",
+          "lat": 35.69092,
+          "lng": 139.70407
+        },
+        {
+          "n": "Shibuya Hikarie 11F (mirador gratis del cruce)",
+          "lat": 35.65918,
+          "lng": 139.70369
+        },
+        {
+          "n": "Yoyogi Park (parque)",
+          "lat": 35.67141,
+          "lng": 139.69517
+        },
+        {
+          "n": "Share Lounge Shibuya (vistas al cruce + buffet)",
+          "lat": 35.65983,
+          "lng": 139.7003
+        },
+        {
+          "n": "Shibuya Fukuras - azotea (mirador gratis)",
+          "lat": 35.65765,
+          "lng": 139.70022
+        },
+        {
+          "n": "Parco Shibuya - azotea (mirador gratis)",
+          "lat": 35.66193,
+          "lng": 139.69875
+        },
+        {
+          "n": "Shibuya Scramble Square 12F (mirador gratis)",
+          "lat": 35.65838,
+          "lng": 139.70222
+        },
+        {
+          "n": "Mawari Sushi (sushi) - Shibuya",
+          "lat": 35.66193,
+          "lng": 139.69875
+        },
+        {
+          "n": "Nonbei Yokocho (callejon de izakayas)",
+          "lat": 35.65999,
+          "lng": 139.70154
+        }
+      ]
+    },
+    {
+      "d": 18,
+      "fecha": "mié 28 jul",
+      "ciudad": "Tokio",
+      "titulo": "Katsushika (Oliver y Benji) + Shibamata (día tranquilo)",
+      "alojamiento": "Louis Stage Iriya — Iriya, Taitō-ku (1.262 €)",
+      "items": [
+        {
+          "n": "Ruta de 9 estatuas de Captain Tsubasa",
+          "a": "Yotsugi/Shin-Koiwa (Katsushika)"
         },
         {
           "n": "Shibamata: Taishakuten, Yamamoto-tei, museo Tora-san, calle de dulces",
@@ -688,144 +817,19 @@
       ]
     },
     {
-      "d": 17,
-      "fecha": "mar 27 jul",
-      "ciudad": "Tokio",
-      "titulo": "Shinjuku + Shibuya/Harajuku",
-      "alojamiento": "Louis Stage Iriya",
-      "items": [
-        {
-          "n": "Shinjuku Gyoen (abre martes) + mirador gratis del Tōchō + One Piece Base (Marui)",
-          "a": "Shinjuku"
-        },
-        {
-          "n": "Harajuku (Kiddy Land, Yoyogi Park) + Shibuya Sky/Hikarie 11F (atardecer)",
-          "a": "Shibuya"
-        }
-      ],
-      "pts": [
-        {
-          "n": "Shinjuku Gyoen",
-          "lat": 35.6852,
-          "lng": 139.71
-        },
-        {
-          "n": "Shibuya Sky (mirador)",
-          "lat": 35.658,
-          "lng": 139.7016
-        },
-        {
-          "n": "Tokyo Metropolitan Government Building (mirador gratuito)",
-          "lat": 35.6896,
-          "lng": 139.6917
-        },
-        {
-          "n": "Kiddy Land Harajuku (juguetes)",
-          "lat": 35.669,
-          "lng": 139.7055
-        },
-        {
-          "n": "One Piece Base Shop (Shinjuku Marui)",
-          "lat": 35.69092,
-          "lng": 139.70407
-        },
-        {
-          "n": "Shibuya Hikarie 11F (mirador gratis del cruce)",
-          "lat": 35.65918,
-          "lng": 139.70369
-        },
-        {
-          "n": "Yoyogi Park (parque)",
-          "lat": 35.67141,
-          "lng": 139.69517
-        },
-        {
-          "n": "Share Lounge Shibuya (vistas al cruce + buffet)",
-          "lat": 35.65983,
-          "lng": 139.7003
-        },
-        {
-          "n": "Shibuya Fukuras - azotea (mirador gratis)",
-          "lat": 35.65765,
-          "lng": 139.70022
-        },
-        {
-          "n": "Parco Shibuya - azotea (mirador gratis)",
-          "lat": 35.66193,
-          "lng": 139.69875
-        },
-        {
-          "n": "Shibuya Scramble Square 12F (mirador gratis)",
-          "lat": 35.65838,
-          "lng": 139.70222
-        },
-        {
-          "n": "Mawari Sushi (sushi) - Shibuya",
-          "lat": 35.66193,
-          "lng": 139.69875
-        },
-        {
-          "n": "Nonbei Yokocho (callejon de izakayas)",
-          "lat": 35.65999,
-          "lng": 139.70154
-        }
-      ]
-    },
-    {
-      "d": 18,
-      "fecha": "mié 28 jul",
-      "ciudad": "Tokio",
-      "titulo": "Excursión a Kawagoe",
-      "alojamiento": "Louis Stage Iriya",
-      "items": [
-        {
-          "n": "Kurazukuri, Toki no Kane, Hikawa (pesca de omikuji + furin), calle de dulces (batata)",
-          "a": "Kawagoe (Saitama)",
-          "h": "bus de día Koedo Loop"
-        }
-      ],
-      "pts": [
-        {
-          "n": "Kawagoe Hikawa Shrine",
-          "lat": 35.9289,
-          "lng": 139.4857
-        },
-        {
-          "n": "Kurazukuri (barrio historico de Kawagoe)",
-          "lat": 35.9255,
-          "lng": 139.4833
-        },
-        {
-          "n": "Toki no Kane (Torre de la Campana)",
-          "lat": 35.9257,
-          "lng": 139.4838
-        },
-        {
-          "n": "Kashiya Yokocho (calle de dulces)",
-          "lat": 35.9267,
-          "lng": 139.482
-        },
-        {
-          "n": "Ameya (tienda de dulces) - Kawagoe",
-          "lat": 35.9267,
-          "lng": 139.482
-        }
-      ]
-    },
-    {
       "d": 19,
       "fecha": "jue 29 jul",
       "ciudad": "Tokio",
-      "titulo": "Kawasaki (museos)",
-      "alojamiento": "Louis Stage Iriya",
+      "titulo": "🚃 Excursión a Kawasaki (museos)",
+      "alojamiento": "Louis Stage Iriya — Iriya, Taitō-ku (1.262 €)",
       "items": [
         {
           "n": "Museo Fujiko F. Fujio (Doraemon, reserva de hora)",
-          "a": "Kawasaki (Mukōgaoka-Yūen)",
-          "h": "10:00–18:00"
+          "a": "Mukōgaoka-Yūen",
+          "h": "10:00–18:00 (cierra martes)"
         },
         {
-          "n": "Nihon Minka-en (mañana)",
+          "n": "Nihon Minka-en",
           "a": "Ikuta Ryokuchi",
           "h": "09:30–17:00 (cierra lunes)"
         }
@@ -847,12 +851,16 @@
       "d": 20,
       "fecha": "vie 30 jul",
       "ciudad": "Tokio",
-      "titulo": "Setagaya / Kichijōji (oeste)",
-      "alojamiento": "Louis Stage Iriya",
+      "titulo": "Kichijōji / Setagaya (día tranquilo, oeste)",
+      "alojamiento": "Louis Stage Iriya — Iriya, Taitō-ku (1.262 €)",
       "items": [
         {
-          "n": "Gotokuji (maneki-neko) o Kichijōji: Inokashira Park, Shiro-Hige's (Totoro), Petit Mura, Satou (menchi-katsu), Harmonica Yokocho",
-          "a": "Setagaya / Kichijōji"
+          "n": "Inokashira Park, Shiro-Hige's (Totoro), Kichijōji Petit Mura, Satou (menchi-katsu), Harmonica Yokocho",
+          "a": "Kichijōji"
+        },
+        {
+          "n": "Opción: Gotokuji (maneki-neko)",
+          "a": "Setagaya"
         }
       ],
       "pts": [
@@ -908,7 +916,7 @@
       "fecha": "sáb 31 jul",
       "ciudad": "Tokio",
       "titulo": "🎆 Sumidagawa Hanabi",
-      "alojamiento": "Louis Stage Iriya",
+      "alojamiento": "Louis Stage Iriya — Iriya, Taitō-ku (1.262 €)",
       "items": [
         {
           "n": "Día ligero; por la tarde pronto al río Sumida a coger sitio",
