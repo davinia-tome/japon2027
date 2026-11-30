@@ -4297,6 +4297,30 @@
         "marker-color": "#e67e22",
         "marker-symbol": "star"
       }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          139.7016,
+          35.658
+        ]
+      },
+      "properties": {
+        "name": "Hachiko Bus (minibus de barrio de Shibuya)",
+        "category": "transporte",
+        "city": "Tokio",
+        "area": "Shibuya (varias rutas por el distrito)",
+        "station": "Shibuya (estacion); paradas por el distrito",
+        "notes": "Minibus comunitario del distrito de Shibuya, el 'Hachiko Bus': TARIFA PLANA de 100 YEN por trayecto (muy barato). Conecta zonas del distrito como Daikanyama, Ebisu, Harajuku/Jingumae, Sendagaya, etc., a traves de varias rutas de colores. Comodo y economico para moverse entre barrios de Shibuya sin metro. Verificar la ruta/color que os sirva. Coordenadas en la estacion de Shibuya (referencia).",
+        "hours": null,
+        "url": null,
+        "priority": "media",
+        "day": null,
+        "marker-color": "#2ecc71",
+        "marker-symbol": "rail"
+      }
     }
   ]
 }
