@@ -4513,6 +4513,30 @@
         "marker-color": "#e74c3c",
         "marker-symbol": "restaurant"
       }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          103.8437,
+          1.27732
+        ]
+      },
+      "properties": {
+        "name": "Ginza Tendon Itsuki (tempura/tendon)",
+        "category": "restaurante",
+        "city": "Tokio",
+        "area": "Ginza, Chuo-ku",
+        "station": "Ginza / Higashi-Ginza (metro)",
+        "notes": "'Ginza Tendon Itsuki' (銀座 天丼 いつき): TENDON (cuenco de arroz con tempura) muy bueno y a BUEN PRECIO en pleno Ginza; suele haber cola. Opcion economica para comer tempura en una zona normalmente cara. Coordenadas OSM.",
+        "hours": null,
+        "url": null,
+        "priority": "media",
+        "day": null,
+        "marker-color": "#e74c3c",
+        "marker-symbol": "restaurant"
+      }
     }
   ]
 }
