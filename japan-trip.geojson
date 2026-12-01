@@ -5004,14 +5004,14 @@
         ]
       },
       "properties": {
-        "name": "Spa World (piscinas + onsen)",
+        "name": "Spa World (parque acuático cubierto + onsen)",
         "category": "actividad",
         "city": "Osaka",
         "area": "Shinsekai (junto a vuestra base)",
         "station": "Dobutsuen-mae / Shin-Imamiya",
-        "notes": "Gran complejo de banos termales con ZONA DE PISCINAS (water park) abierta en verano: toboganes y piscinas para ninos, ademas de onsen por plantas tematicas (Europa/Asia). Justo al lado de vuestro alojamiento en Shinsekai/Ebisucho: buena opcion de agua/refresco a mediodia sin desplazarse. OJO: normas sobre tatuajes y horarios de la zona de piscinas (confirmar). Coordenadas OSM.",
-        "hours": "~10:00-22:45 (zona de piscinas en temporada; confirmar)",
-        "url": null,
+        "notes": "Gran complejo de ocio acuatico JUNTO A VUESTRA BASE (Shinsekai/Ebisucho). Tiene tres partes: 1) PARQUE ACUATICO CUBIERTO con TOBOGANES y piscinas (zona 'Spa Pool', bajo techo y climatizada -> sirve con cualquier tiempo y es refugio del calor; en algunas piscinas se puede ir con BANADOR, apto para ninos); 2) ONSEN y banos termales por plantas tematicas (zona Europa y zona Asia, que se alternan por sexos segun el mes; aqui se entra sin banador, desnudo y separado por sexos, como en todo onsen); 3) saunas y zona de descanso. Abierto todo el ano (no depende del verano, al ser cubierto). OJO: normas sobre TATUAJES (pueden impedir el acceso a la zona de onsen) y tarifas distintas para piscinas vs onsen; confirmar horarios de cada zona. Coordenadas OSM.",
+        "hours": "Complejo ~10:00-22:45 (zona de piscinas/toboganes puede tener horario propio; confirmar)",
+        "url": "https://www.spaworld.co.jp/",
         "priority": "alta",
         "day": null,
         "marker-color": "#27ae60",
