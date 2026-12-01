@@ -416,7 +416,7 @@
 
       function renderItinerary(data) {
         const meta = document.getElementById('itin-meta');
-        if (meta) meta.innerHTML = `✈️ ${data.vuelo || ''}<br><span class="text-slate-400">${data.nota || ''}</span>`;
+        if (meta) meta.innerHTML = `✈️ ${data.vuelo || ''}<br><span class="text-slate-400">${data.nota || ''}</span><br><span class="text-slate-400">👍🧒 = actividad que suele gustar a los niños</span>`;
         const el = document.getElementById('itinerary');
         if (!el) return;
         const cityColor = c => {
@@ -433,7 +433,7 @@
           const col = cityColor(day.ciudad);
           const items = (day.items || []).map(it => `
             <li class="text-xs text-slate-600 leading-relaxed">
-              • <b>${it.n}</b>${it.a ? ` <span class="text-slate-400">· ${it.a}</span>` : ''}${it.h ? ` <span class="text-rose-500">· 🕒 ${it.h}</span>` : ''}
+              • <b>${it.n}</b>${it.kids ? ' <span title="A los niños les encanta" style="white-space:nowrap">👍🧒</span>' : ''}${it.a ? ` <span class="text-slate-400">· ${it.a}</span>` : ''}${it.h ? ` <span class="text-rose-500">· 🕒 ${it.h}</span>` : ''}
             </li>`).join('');
           const hasMap = (day.pts || []).length > 0;
           return `

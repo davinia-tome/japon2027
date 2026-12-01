@@ -16,11 +16,13 @@
         },
         {
           "n": "Tsūtenkaku / Shinsekai (kushikatsu)",
-          "a": "Shinsekai"
+          "a": "Shinsekai",
+          "kids": true
         },
         {
           "n": "Dotonbori / Namba + cena 551 Horai (butaman) y A Happy Pancake",
-          "a": "Namba"
+          "a": "Namba",
+          "kids": true
         }
       ],
       "mediodia": "En tránsito (llegáis 14:50). Refugio de agua cerca de la base (Shinsekai): Spa World (piscinas cubiertas con bañador, a 2 min) o la explanada de Tennoji/Tenshiba (chorros de agua).",
@@ -56,12 +58,14 @@
         },
         {
           "n": "Opción refugio/compras ❄️: Daimaru Shinsaibashi (Nintendo Osaka / Pokémon Center / Capcom) + galería Shinsaibashi-suji",
-          "a": "Shinsaibashi"
+          "a": "Shinsaibashi",
+          "kids": true
         },
         {
           "n": "Umeda Sky Building — Floating Garden (atardecer)",
           "a": "Umeda",
-          "h": "09:30–22:30"
+          "h": "09:30–22:30",
+          "kids": true
         }
       ],
       "mediodia": "A cubierto: Daimaru Shinsaibashi (Nintendo/Pokémon, ❄️). Refugios de AGUA junto a las visitas: al bajar del Umeda Sky → Grand Green/Grand Front Osaka (fuentes y láminas de agua); junto al castillo → Parque Ogimachi (arroyo + juegos) y Kids Plaza Osaka (❄️). El castillo, temprano.",
@@ -93,7 +97,8 @@
         {
           "n": "USJ — día completo (entrada con fecha)",
           "a": "Universal-City (JR Yumesaki)",
-          "h": "~08:30/09:00–21:00/22:00"
+          "h": "~08:30/09:00–21:00/22:00",
+          "kids": true
         }
       ],
       "mediodia": "USJ: a las horas punta de calor, atracciones y shows BAJO TECHO, comer en restaurante con AC e hidratar bien.",
@@ -114,11 +119,13 @@
       "items": [
         {
           "n": "Nara muy temprano: ciervos + Tōdai-ji + Kasuga Taisha",
-          "a": "Nara (~45 min, Kintetsu/JR)"
+          "a": "Nara (~45 min, Kintetsu/JR)",
+          "kids": true
         },
         {
           "n": "Vuelta a mediodía — descanso en el hotel (con AC). Opción de agua: Spa World (piscinas), al lado de la base",
-          "h": "tarde"
+          "h": "tarde",
+          "kids": true
         }
       ],
       "mediodia": "Vuelta a Osaka a descansar en el hotel (con AC) — el hotel NO tiene piscina; si queréis agua, Spa World (zona de piscinas) está junto a la base en Shinsekai. Nara se hace a primera hora.",
@@ -155,7 +162,8 @@
         {
           "n": "Cup Noodles Museum Ikeda (haz tu cup noodle) o Minoo (Katsuo-ji + cascada)",
           "a": "norte de Osaka (Hankyu)",
-          "h": "Ikeda 09:30–16:30 (cierra martes)"
+          "h": "Ikeda 09:30–16:30 (cierra martes)",
+          "kids": true
         },
         {
           "n": "🚄 Traslado a Kioto (opción: Kyo-train Garaku si circula)",
@@ -196,7 +204,8 @@
         {
           "n": "Fushimi Inari (amanecer) + Tōfuku-ji",
           "a": "Fushimi (sur)",
-          "h": "Fushimi 24h"
+          "h": "Fushimi 24h",
+          "kids": true
         },
         {
           "n": "❄️ Mediodía descanso",
@@ -209,7 +218,8 @@
         },
         {
           "n": "Cena en Pontocho (Hohei Gyoza)",
-          "a": "Pontocho"
+          "a": "Pontocho",
+          "kids": true
         }
       ],
       "mediodia": "A cubierto a mediodía (descanso / comida con AC); Fushimi al amanecer. Refresco al atardecer: orillas del río Kamo en Sanjo/Shijo (pies en el agua), junto a Pontocho/Gion.",
@@ -269,7 +279,8 @@
         },
         {
           "n": "Pontocho / Kamogawa (tarde-noche, al fresco)",
-          "a": "centro"
+          "a": "centro",
+          "kids": true
         }
       ],
       "mediodia": "A cubierto: grandes almacenes de Shijō (Daimaru/Takashimaya) o Kyoto Station; el desfile es por la mañana.",
@@ -309,7 +320,8 @@
         },
         {
           "n": "Alternativa anti-calor: Kibune (nagashi somen + Kifune-jinja + Kurama-dera)",
-          "a": "norte (Eizan)"
+          "a": "norte (Eizan)",
+          "kids": true
         }
       ],
       "mediodia": "Mejor la opción de KIBUNE (montaña, río y sombra). Si hacéis Sagano/oeste: refresco en la orilla del río Katsura (Togetsukyo: pies al agua o barca) y el ashiyu (baño de pies) de la estación Randen.",
@@ -360,7 +372,8 @@
       "items": [
         {
           "n": "Mañana: Hashi Lab (hacer palillos, Kyoto Station) o Nishiki + check-out",
-          "a": "Kioto"
+          "a": "Kioto",
+          "kids": true
         },
         {
           "n": "🚄 Kioto → Iga (~2 h, Kintetsu)",
@@ -369,7 +382,8 @@
         {
           "n": "Iga-ryū Ninja Museum (casa ninja, show, shuriken)",
           "a": "Ueno Park, Iga",
-          "h": "confirmar horario de shows"
+          "h": "confirmar horario de shows",
+          "kids": true
         }
       ],
       "mediodia": "Tren Kioto→Iga con AC a mediodía; la casa ninja y los shows, bajo techo. Antes del tren, cerca de Kyoto Station: Parque Umekoji (arroyo Kawara para mojar los pies) o el Museo del Ferrocarril (❄️).",
@@ -405,7 +419,8 @@
         {
           "n": "Sumo de Nagoya (entrada anticipada: sumo.pia.jp)",
           "a": "IG Arena",
-          "h": "Makuuchi ~15:30–18:00"
+          "h": "Makuuchi ~15:30–18:00",
+          "kids": true
         }
       ],
       "mediodia": "Tren Iga→Nagoya con AC; el sumo (desde 15:30) es en pabellón con AC: plan ideal para la tarde.",
@@ -436,7 +451,8 @@
       "items": [
         {
           "n": "Kinjōfuto: SCMaglev & Railway Park y/o Legoland (❄️)",
-          "a": "Kinjōfuto (Aonami)"
+          "a": "Kinjōfuto (Aonami)",
+          "kids": true
         },
         {
           "n": "🚄 Traslado a la parada de onsen (por confirmar)",
@@ -479,7 +495,8 @@
         },
         {
           "n": "Instalación en Iriya. Si llegáis con tarde: Ikebukuro (~15-20 min por Yamanote desde Ueno) — Animate, Otome Road, Sunshine City (❄️: Namja Town, Pokémon Center), Mandarake",
-          "a": "Ikebukuro"
+          "a": "Ikebukuro",
+          "kids": true
         },
         {
           "n": "Si llegáis tarde: paseo suave por Yanaka Ginza, cerca de casa",
@@ -534,15 +551,18 @@
       "items": [
         {
           "n": "Senso-ji temprano + Asakusa Culture Center 8F (vistas gratis) + Kagetsudo (melon pan)",
-          "a": "Asakusa"
+          "a": "Asakusa",
+          "kids": true
         },
         {
           "n": "Kappabashi (❄️) + Ueno / Ameyoko",
-          "a": "Ueno"
+          "a": "Ueno",
+          "kids": true
         },
         {
           "n": "Nezu Shrine, Shinobazu, Yushima Tenjin + Yanaka Ginza",
-          "a": "Yanaka/Nezu"
+          "a": "Yanaka/Nezu",
+          "kids": true
         }
       ],
       "mediodia": "Refugio ❄️: Museo Nacional de Naturaleza y Ciencia (Ueno) o vuelta al hotel (lo tenéis al lado). Agua: Parque Sumida (chorros 'Shinsui Terrace' con vistas al Skytree) y kakigori junto a Shinobazu. Senso-ji y Yanaka, temprano/atardecer.",
@@ -614,7 +634,8 @@
         {
           "n": "Kurazukuri, Toki no Kane, Hikawa (omikuji de pesca + fūrin), Kashiya Yokocho (dulces de batata)",
           "a": "Kawagoe (Saitama)",
-          "h": "bus de día Koedo Loop"
+          "h": "bus de día Koedo Loop",
+          "kids": true
         }
       ],
       "mediodia": "Kawagoe: comer con AC y un rato a cubierto (museo Kurazukuri, cafés). Agua para la tarde: Kawagoe Aquatic Park (piscinas de olas y toboganes, abre a mediados de julio). Callejear temprano y al atardecer.",
@@ -656,15 +677,18 @@
         {
           "n": "teamLab Borderless (reservar franja)",
           "a": "Azabudai Hills",
-          "h": "abre lunes (confirmar cierre) · ~08:30–21:00"
+          "h": "abre lunes (confirmar cierre) · ~08:30–21:00",
+          "kids": true
         },
         {
           "n": "Tokyo Station Character Street (Dragon Ball, Jump, Pokémon) + Ginza/Itoya",
-          "a": "Tokyo/Ginza"
+          "a": "Tokyo/Ginza",
+          "kids": true
         },
         {
           "n": "Akihabara (tarde ❄️): Electric Town, Radio Kaikan, Super Potato, Yodobashi, gachapon, Mandarake, Animate",
-          "a": "Akihabara (1 parada de Tokyo Station)"
+          "a": "Akihabara (1 parada de Tokyo Station)",
+          "kids": true
         }
       ],
       "mediodia": "El día entero ES el refugio: teamLab + Akihabara, casi todo bajo techo con AC. Agua/sombra: arroyo 'Ashimizu' de Hinokicho Park (Tokyo Midtown, junto a Azabudai) y, en Akihabara, Parque Sakuma o las terrazas sobre el río de mAAch ecute Kanda Manseibashi.",
@@ -735,11 +759,13 @@
       "items": [
         {
           "n": "Shinjuku Gyoen (abre martes) + mirador gratis del Tōchō + One Piece Base (Marui)",
-          "a": "Shinjuku"
+          "a": "Shinjuku",
+          "kids": true
         },
         {
           "n": "Harajuku (Kiddy Land, Yoyogi Park) + Shibuya Sky/Hikarie 11F (atardecer)",
-          "a": "Shibuya"
+          "a": "Shibuya",
+          "kids": true
         }
       ],
       "mediodia": "A cubierto: grandes almacenes de Shinjuku o One Piece Base (Marui); Gyoen temprano y azoteas al atardecer. Frescor: bosque del Santuario Meiji y Parque Yoyogi; jabujabu-ike (chapoteo infantil) del Parque Shinjuku Chuo y niebla de la azotea de Miyashita Park.",
@@ -820,11 +846,13 @@
       "items": [
         {
           "n": "Ruta de 9 estatuas de Captain Tsubasa",
-          "a": "Yotsugi/Shin-Koiwa (Katsushika)"
+          "a": "Yotsugi/Shin-Koiwa (Katsushika)",
+          "kids": true
         },
         {
           "n": "Shibamata: Taishakuten, calle de dulces (Taishakuten Sando)",
-          "a": "Shibamata"
+          "a": "Shibamata",
+          "kids": true
         }
       ],
       "mediodia": "A cubierto en Shibamata (calle comercial Shin-Nakamise con vaporizadores). Agua: Parque de Shibamata junto al río Edo y la barca Yagiri no Watashi; y el enorme Parque Mizumoto (canales y arroyos/jabujabu-ike para buscar peces y cangrejos) a pocos min en bus. Las estatuas, a primera hora.",
@@ -911,7 +939,8 @@
         {
           "n": "Museo Fujiko F. Fujio (Doraemon, reserva de hora)",
           "a": "Mukōgaoka-Yūen",
-          "h": "10:00–18:00 (cierra martes)"
+          "h": "10:00–18:00 (cierra martes)",
+          "kids": true
         },
         {
           "n": "Nihon Minka-en (casas tradicionales al aire libre)",
@@ -942,7 +971,8 @@
       "items": [
         {
           "n": "Kichijōji (mañana, exterior temprano): Inokashira Park, Shiro-Hige's (Totoro), Petit Mura, Satou (menchi-katsu), Harmonica Yokocho",
-          "a": "Kichijōji"
+          "a": "Kichijōji",
+          "kids": true
         },
         {
           "n": "Kōenji (opcional, de paso en la Chūō): santuario Hikawa/Kishōjin (del buen tiempo), ambiente retro",
@@ -950,7 +980,8 @@
         },
         {
           "n": "Nakano Broadway (tarde ❄️): Mandarake y plantas de figuras/retro (muchas tiendas abren ~mediodía)",
-          "a": "Nakano"
+          "a": "Nakano",
+          "kids": true
         },
         {
           "n": "Opción: Gotokuji (maneki-neko), desvío por la línea Setagaya",
@@ -1019,7 +1050,8 @@
         },
         {
           "n": "Fuegos artificiales (confirmar fecha, último sábado de julio)",
-          "h": "~19:00–20:30"
+          "h": "~19:00–20:30",
+          "kids": true
         }
       ],
       "mediodia": "Descanso en el hotel (estáis al lado del río); al río Sumida al caer la tarde para coger sitio.",
