@@ -4921,6 +4921,150 @@
         "marker-color": "#db9834",
         "marker-symbol": "shop"
       }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          135.51,
+          34.6505
+        ]
+      },
+      "properties": {
+        "name": "Tennoji Park / Tenshiba (césped y juegos)",
+        "category": "actividad",
+        "city": "Osaka",
+        "area": "Tennoji (Tenshiba), junto a Shinsekai",
+        "station": "Tennoji / Dobutsuen-mae",
+        "notes": "Explanada de CÉSPED enorme (Tenshiba) justo al lado de vuestra base (Shinsekai/Ebisucho): zona de juegos infantil, cafes y espacio para correr. Hay un area de juego cubierta de pago (Bokun no Yume). (El zoo de Tennoji tiene animales en cautividad: omitido.) Coordenadas APROX; pasar enlace para fijar.",
+        "hours": null,
+        "url": null,
+        "priority": "alta",
+        "day": null,
+        "marker-color": "#27ae60",
+        "marker-symbol": "park"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          135.53019,
+          34.81202
+        ]
+      },
+      "properties": {
+        "name": "Expo '70 Commemorative Park (juegos gigantes)",
+        "category": "actividad",
+        "city": "Osaka",
+        "area": "Suita (norte de Osaka, linea Osaka Monorail)",
+        "station": "Banpaku-kinen-koen",
+        "notes": "Parque enorme del norte de Osaka: praderas inmensas, bosque y una gran zona de juegos atleticos (toboganes, tirolinas) y plaza de agua en verano. Cae de camino a la zona Minoo/Ikeda (Cup Noodles) que ya tienes. Coordenadas OSM.",
+        "hours": null,
+        "url": null,
+        "priority": "alta",
+        "day": null,
+        "marker-color": "#27ae60",
+        "marker-symbol": "park"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          135.7445,
+          34.98745
+        ]
+      },
+      "properties": {
+        "name": "Umekoji Park (césped + agua + juegos)",
+        "category": "actividad",
+        "city": "Kioto",
+        "area": "Junto a Kyoto Station (Shimogyo-ku)",
+        "station": "Umekoji-Kyotonishi / Kyoto Station",
+        "notes": "Gran parque al lado de la estacion de Kioto: pradera (Shibafu Hiroba), jardin Suzaku y una ZONA DE JUEGOS infantil con chorros de AGUA en verano. Perfecto para soltar a los ninos cerca de la estacion (y del Hashi Lab). Coordenadas OSM.",
+        "hours": null,
+        "url": null,
+        "priority": "alta",
+        "day": null,
+        "marker-color": "#27ae60",
+        "marker-symbol": "park"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          136.90883,
+          35.16737
+        ]
+      },
+      "properties": {
+        "name": "Hisaya Odori Park (césped y juegos, Sakae)",
+        "category": "actividad",
+        "city": "Nagoya",
+        "area": "Sakae (junto a vuestro hotel The b Nagoya)",
+        "station": "Hisaya-odori / Sakae",
+        "notes": "Parque lineal renovado en pleno Sakae, a un paso de vuestro hotel: cesped, zonas de juego, fuentes y tiendas (RAYARD). Ideal para un rato de desahogo el dia de Nagoya. Coordenadas OSM.",
+        "hours": null,
+        "url": null,
+        "priority": "alta",
+        "day": null,
+        "marker-color": "#27ae60",
+        "marker-symbol": "park"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          139.39432,
+          35.71226
+        ]
+      },
+      "properties": {
+        "name": "Showa Kinen Park (Rainbow Pool + toboganes)",
+        "category": "actividad",
+        "city": "Tokio",
+        "area": "Tachikawa (oeste, linea JR Chuo)",
+        "station": "Nishi-Tachikawa / Tachikawa",
+        "notes": "PARQUE ESTRELLA para ninos: en verano abre la Rainbow Pool (gran complejo de PISCINAS con toboganes), y todo el ano tiene el Bosque de los Ninos (tobogan-cama elastica 'nube' fuwafuwa, arenero del dragon, montanas para trepar) y praderas inmensas. Esta lejos (Tachikawa, linea Chuo) -> da para un dia entero de parque. Coordenadas OSM.",
+        "hours": null,
+        "url": null,
+        "priority": "alta",
+        "day": null,
+        "marker-color": "#27ae60",
+        "marker-symbol": "park"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          139.81418,
+          35.73297
+        ]
+      },
+      "properties": {
+        "name": "Higashi-Shirahige Park (agua infantil, cerca de la base)",
+        "category": "actividad",
+        "city": "Tokio",
+        "area": "Sumida-ku (junto al rio, zona NE)",
+        "station": "Higashi-Mukojima / Keisei-Hikifune",
+        "notes": "Parque junto al rio Sumida en el NE (cerca de vuestra base de Iriya): juegos infantiles y zona de AGUA (jabu-jabu) en verano para los peques. Opcion rapida para refrescarse sin cruzar la ciudad. Coordenadas OSM.",
+        "hours": null,
+        "url": null,
+        "priority": "alta",
+        "day": null,
+        "marker-color": "#27ae60",
+        "marker-symbol": "park"
+      }
     }
   ]
 }
