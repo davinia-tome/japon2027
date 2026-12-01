@@ -5,30 +5,95 @@
     {
       "titulo": "Antes del viaje",
       "items": [
-        { "id": "vuelos", "t": "Comprar los vuelos (Air China, 10 jul → 1 ago)", "nota": "Elegido; falta confirmar precio final y comprar." },
-        { "id": "pasaportes", "t": "Pasaportes de los niños (y revisar validez de los 4)", "nota": "Los de menores caducan antes; cita previa en Policía." },
-        { "id": "hoteles", "t": "Reservar alojamientos (Osaka, Kioto, Iga, Nagoya, Tokio)", "nota": "5 hoteles ya reservados.", "hecho": true },
-        { "id": "onsen", "t": "Reservar la parada de onsen del 21–23 jul", "nota": "Pendiente de decidir (Izu / Gero / Nagashima)." },
-        { "id": "vjw_reg", "t": "Visit Japan Web: crear cuenta y añadir a los 4 viajeros", "nota": "https://www.vjw.digital.go.jp/" },
-        { "id": "vjw_datos", "t": "Visit Japan Web: rellenar inmigración/aduanas y guardar el QR" },
-        { "id": "entradas", "t": "Comprar entradas con fecha/hora", "nota": "Sumo de Nagoya, USJ, teamLab Borderless, Shibuya Sky, Museo Doraemon (Lawson)." },
-        { "id": "esim", "t": "eSIMs de datos para Japón (una por móvil)" },
-        { "id": "ic", "t": "Tarjetas de transporte IC (Suica/ICOCA; IC infantil)" },
-        { "id": "banco", "t": "Tarjetas bancarias / divisa", "nota": "Comisiones en el extranjero, valorar Revolut, avisar al banco." },
-        { "id": "seguro", "t": "Consultar cobertura del seguro de Adeslas en Japón" },
-        { "id": "kawagoe", "t": "Kawagoe: ruta y horarios del bus Koedo Loop" }
+        {
+          "id": "vuelos",
+          "t": "Comprar los vuelos (Air China, 10 jul → 1 ago)",
+          "nota": "Elegido; falta confirmar precio final y comprar."
+        },
+        {
+          "id": "pasaportes",
+          "t": "Pasaportes de los niños (y revisar validez de los 4)",
+          "nota": "Los de menores caducan antes; cita previa en Policía."
+        },
+        {
+          "id": "hoteles",
+          "t": "Reservar alojamientos (Osaka, Kioto, Iga, Nagoya, Tokio)",
+          "nota": "5 hoteles ya reservados.",
+          "hecho": true
+        },
+        {
+          "id": "onsen",
+          "t": "Ajustar alojamiento de Nagoya: ampliar The b Nagoya a 4 noches (19–23 jul)",
+          "nota": "Al ir directos Kioto→Nagoya con base allí: ampliar Nagoya a 4 noches y CANCELAR la reserva de Iga (Route Inn Grantia). Ya no hay parada de onsen."
+        },
+        {
+          "id": "vjw_reg",
+          "t": "Visit Japan Web: crear cuenta y añadir a los 4 viajeros",
+          "nota": "https://www.vjw.digital.go.jp/"
+        },
+        {
+          "id": "vjw_datos",
+          "t": "Visit Japan Web: rellenar inmigración/aduanas y guardar el QR"
+        },
+        {
+          "id": "entradas",
+          "t": "Comprar entradas con fecha/hora",
+          "nota": "Sumo de Nagoya, USJ, teamLab Borderless, Shibuya Sky, Museo Doraemon (Lawson)."
+        },
+        {
+          "id": "esim",
+          "t": "eSIMs de datos para Japón (una por móvil)"
+        },
+        {
+          "id": "ic",
+          "t": "Tarjetas de transporte IC (Suica/ICOCA; IC infantil)"
+        },
+        {
+          "id": "banco",
+          "t": "Tarjetas bancarias / divisa",
+          "nota": "Comisiones en el extranjero, valorar Revolut, avisar al banco."
+        },
+        {
+          "id": "seguro",
+          "t": "Consultar cobertura del seguro de Adeslas en Japón"
+        },
+        {
+          "id": "kawagoe",
+          "t": "Kawagoe: ruta y horarios del bus Koedo Loop"
+        }
       ]
     },
     {
       "titulo": "Comprar al llegar a Japón",
       "items": [
-        { "id": "paraguas", "t": "Paraguas con protección solar (higasa / UV)" },
-        { "id": "crema", "t": "Crema de sol (Anessa, Biore UV)" },
-        { "id": "mosquitos", "t": "Antimosquitos (repelente + Muhi para picaduras)" },
-        { "id": "toallas", "t": "Mini toallas para el sudor (tenugui)" },
-        { "id": "airism", "t": "Ropa de verano Uniqlo AIRism (o GU)" },
-        { "id": "goshuincho", "t": "Cuaderno(s) de goshuin (goshuinchō)" },
-        { "id": "goshuin", "t": "Goshuin (sellos de templos/santuarios)" }
+        {
+          "id": "paraguas",
+          "t": "Paraguas con protección solar (higasa / UV)"
+        },
+        {
+          "id": "crema",
+          "t": "Crema de sol (Anessa, Biore UV)"
+        },
+        {
+          "id": "mosquitos",
+          "t": "Antimosquitos (repelente + Muhi para picaduras)"
+        },
+        {
+          "id": "toallas",
+          "t": "Mini toallas para el sudor (tenugui)"
+        },
+        {
+          "id": "airism",
+          "t": "Ropa de verano Uniqlo AIRism (o GU)"
+        },
+        {
+          "id": "goshuincho",
+          "t": "Cuaderno(s) de goshuin (goshuinchō)"
+        },
+        {
+          "id": "goshuin",
+          "t": "Goshuin (sellos de templos/santuarios)"
+        }
       ]
     }
   ]
