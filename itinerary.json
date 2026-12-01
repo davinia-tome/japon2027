@@ -915,27 +915,17 @@
       "d": 19,
       "fecha": "jue 29 jul",
       "ciudad": "Tokio",
-      "titulo": "🚃 Excursión a Kawasaki (museos)",
+      "titulo": "🚃 Kawasaki: Museo de Doraemon",
       "alojamiento": "Louis Stage Iriya — Iriya, Taitō-ku (1.262 €)",
       "items": [
         {
           "n": "Museo Fujiko F. Fujio (Doraemon, reserva de hora)",
           "a": "Mukōgaoka-Yūen",
           "h": "10:00–18:00 (cierra martes)"
-        },
-        {
-          "n": "Nihon Minka-en",
-          "a": "Ikuta Ryokuchi",
-          "h": "09:30–17:00 (cierra lunes)"
         }
       ],
-      "mediodia": "Reservar la franja del Museo Fujiko F. Fujio (Doraemon, cubierto ❄️) para el mediodía; el Minka-en (aire libre), por la mañana.",
+      "mediodia": "Reservar la franja del Museo Fujiko F. Fujio (Doraemon, cubierto ❄️) para el mediodía; es un día más corto, buena tarde para volver a descansar.",
       "pts": [
-        {
-          "n": "Nihon Minka-en (museo al aire libre)",
-          "lat": 35.6133,
-          "lng": 139.5531
-        },
         {
           "n": "Museo Fujiko F. Fujio (Doraemon)",
           "lat": 35.609,

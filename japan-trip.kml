@@ -9,13 +9,7 @@
 <Style id="s_actividad"><IconStyle><color>ff22a6e6</color><Icon><href>http://maps.google.com/mapfiles/kml/shapes/star.png</href></Icon></IconStyle></Style>
 <Style id="s_transporte"><IconStyle><color>ff2ecc71</color><Icon><href>http://maps.google.com/mapfiles/kml/shapes/rail.png</href></Icon></IconStyle></Style>
 <Style id="s_visita"><IconStyle><color>ffbc1a1a</color><Icon><href>http://maps.google.com/mapfiles/kml/shapes/camera.png</href></Icon></IconStyle></Style>
-<Folder><name>museo (4)</name>
-<Placemark><name>Nihon Minka-en (museo al aire libre)</name><description>Ciudad: Tokio
-Zona: Ikuta Ryokuchi, Tama-ku, Kawasaki
-Estacion: Mukogaoka-Yuen (linea Odakyu Odawara)
-Horario: 09:30-17:00 (ultima entrada 16:30). Cierra lunes (o martes si el lunes es festivo).
-Museo al aire libre de casas tradicionales japonesas (minka) dentro del parque Ikuta Ryokuchi. Direccion: 7-1-1 Masugata, Tama Ward, Kawasaki, Kanagawa 214-0032. Estacion mas cercana: Mukogaoka-Yuen (linea Odakyu desde Shinjuku). Pertenece a Kawasaki (area metropolitana de Tokio), al SO de Shinjuku.
-https://www.nihonminkaen.jp/</description><styleUrl>#s_museo</styleUrl><Point><coordinates>139.5531,35.6133,0</coordinates></Point></Placemark>
+<Folder><name>museo (2)</name>
 <Placemark><name>Museo Fujiko F. Fujio (Doraemon)</name><description>Ciudad: Tokio
 Zona: Tama-ku, Kawasaki
 Estacion: Mukogaoka-Yuen (linea Odakyu Odawara) + lanzadera/paseo
@@ -27,13 +21,8 @@ Zona: Shibamata, Katsushika-ku
 Estacion: Shibamata (linea Keisei Kanamachi)
 Horario: 09:00-17:00 (ultima entrada 16:30). Cierra el 3er martes del mes (20 jul 2027).
 Museo dedicado a la saga de cine &#x27;Otoko wa Tsurai yo&#x27; (Tora-san), con sets recreados. Junto al rio Edogawa, al lado de Yamamoto-tei (y del Museo Yamada Yoji). Cierra el recorrido de Shibamata. Coordenadas aproximadas.</description><styleUrl>#s_museo</styleUrl><Point><coordinates>139.8799,35.7591,0</coordinates></Point></Placemark>
-<Placemark><name>Okayama City Museum</name><description>Ciudad: Okayama
-Zona: Cerca de la estacion de Okayama (salida oeste)
-Estacion: Okayama (JR y Shinkansen Sanyo), salida oeste
-Horario: 10:00-18:00 (ultima entrada 17:30). Cierra lunes y durante cambios de exposicion.
-Museo de historia y cultura de la ciudad de Okayama, a pocos minutos a pie de la estacion de Okayama (salida oeste). QUE VER (a VERIFICAR contenidos/exposicion temporal y horarios en la web oficial): recorrido por la historia local desde la arqueologia y la epoca de la ciudad-castillo (joka-machi) hasta la era moderna, con maquetas y objetos; suele incluir una seccion sobre el bombardeo aereo de Okayama en la II GM. Tiene ademas salas de exposiciones temporales. Encaja como complemento cultural el mismo dia que el Castillo de Okayama y el jardin Koraku-en, y de paso hacia Kurashiki. Coordenadas APROXIMADAS (zona estacion); pasar enlace de Google Maps para fijar el local.</description><styleUrl>#s_museo</styleUrl><Point><coordinates>133.9178,34.6668,0</coordinates></Point></Placemark>
 </Folder>
-<Folder><name>visita (70)</name>
+<Folder><name>visita (88)</name>
 <Placemark><name>Barrio de Shibamata</name><description>Ciudad: Tokio
 Zona: Katsushika-ku
 Estacion: Shibamata (linea Keisei Kanamachi)
@@ -356,8 +345,82 @@ En el edificio de Shibuya Sky, la PLANTA 12 tiene una zona con VISTAS GRATIS del
 Zona: Koenji, Suginami-ku
 Estacion: Koenji (linea JR Chuo)
 Santuario en Koenji que alberga el KISHOJIN (気象神社), el UNICO santuario de Japon dedicado al TIEMPO/meteorologia. Sus EMA (tablillas de deseos) tienen forma de GETA (sandalias de madera tradicionales, como las de las geishas) - por la vieja costumbre de lanzar una geta al aire para adivinar el tiempo. Curioso y fotogenico. En Koenji (barrio bohemio del oeste, JR Chuo). Coordenadas OSM/aprox. Aqui se PIDE POR EL BUEN TIEMPO (que no llueva) - util si lo visitais antes de un dia importante al aire libre, como el Hanabi o una excursion. Tambien se cuelgan los munecos TERU TERU BOZU (munequitos blancos de tela/papel) para pedir que PARE DE LLOVER y salga el sol - muy visual y divertido para los ninos.</description><styleUrl>#s_visita</styleUrl><Point><coordinates>139.65101,35.70453,0</coordinates></Point></Placemark>
+<Placemark><name>Otome Road (calle otaku)</name><description>Ciudad: Ikebukuro
+Zona: Higashi-Ikebukuro (junto a Sunshine City)
+Estacion: Ikebukuro
+Calle mitica del anime/manga orientada sobre todo al publico femenino (doujinshi, cosplay, tiendas como K-Books, Mandarake). Al lado de Animate y Sunshine City. Coordenadas OSM.</description><styleUrl>#s_visita</styleUrl><Point><coordinates>139.71791,35.73054,0</coordinates></Point></Placemark>
+<Placemark><name>Akihabara Electric Town (barrio otaku)</name><description>Ciudad: Tokio
+Zona: Akihabara (Chiyoda/Taito)
+Estacion: Akihabara
+El barrio mitico de la electronica + anime/manga/figuras/videojuegos retro. Calles llenas de tiendas friki de varias plantas; ambiente de neon por la tarde-noche. A 1-2 paradas de vuestra base (Iriya/Ueno). Coordenadas OSM.</description><styleUrl>#s_visita</styleUrl><Point><coordinates>139.77263,35.69917,0</coordinates></Point></Placemark>
+<Placemark><name>Jizo-in (竹の寺, templo de bambú)</name><description>Ciudad: Kioto
+Zona: Nishikyo-ku (cerca de Katsura/Arashiyama)
+Estacion: Kamikatsura (linea Hankyu Arashiyama)
+Horario: 09:00-16:30 (ultima entrada ~16:15); confirmar
+Pequeno templo zen (Rinzai) APARTADO y POCO MASIFICADO, conocido como &#x27;Take-no-tera&#x27; (el templo del bambu): camino de acceso y jardin entre una bonita arboleda de BAMBU, muy tranquilo, alternativa serena al abarrotado bambu de Arashiyama. Jardin seco &#x27;Juroku Rakan&#x27;. En Nishikyo-ku, al suroeste; combina bien con el dia de Arashiyama/oeste. Coordenadas OSM.</description><styleUrl>#s_visita</styleUrl><Point><coordinates>135.68622,34.99069,0</coordinates></Point></Placemark>
+<Placemark><name>Ruriko-in (瑠璃光院)</name><description>Ciudad: Kioto
+Zona: Yase (NE, montañas de Hiei)
+Estacion: Yase-Hieizanguchi (Eizan)
+Templo poco masificado y de apertura limitada (temporadas de primavera/otono): famoso por el REFLEJO del jardin sobre las mesas laqueadas. Confirmar fechas de apertura y si abre en julio. Coordenadas OSM.</description><styleUrl>#s_visita</styleUrl><Point><coordinates>135.80859,35.06345,0</coordinates></Point></Placemark>
+<Placemark><name>Kennin-ji (建仁寺)</name><description>Ciudad: Kioto
+Zona: Gion (Higashiyama)
+Estacion: Gion-Shijo / Kiyomizu-Gojo
+El templo zen mas antiguo de Kioto, en pleno Gion pero tranquilo: famosos biombos de los dioses del viento y el trueno (reproduccion) y un dragon gemelo en el techo. Jardines serenos. Coordenadas OSM.</description><styleUrl>#s_visita</styleUrl><Point><coordinates>135.77374,35.00026,0</coordinates></Point></Placemark>
+<Placemark><name>Okazaki-jinja (岡崎神社, santuario de los conejos)</name><description>Ciudad: Kioto
+Zona: Okazaki (Higashiyama norte)
+Estacion: Higashiyama (Tozai)
+Santuario pequeno y poco concurrido dedicado a los conejos (okashira): estatuas y amuletos de conejo. Tranquilo, cerca del Heian-jingu. Coordenadas OSM.</description><styleUrl>#s_visita</styleUrl><Point><coordinates>135.78893,35.01733,0</coordinates></Point></Placemark>
+<Placemark><name>Keage Incline (蹴上インクライン)</name><description>Ciudad: Kioto
+Zona: Higashiyama (junto a Nanzen-ji)
+Estacion: Keage (Tozai)
+Antigua rampa de vias de tren en desuso, hoy paseo arbolado por las vias (foto bonita). Al lado de Nanzen-ji y el acueducto. Exterior: mejor temprano o al atardecer. Coordenadas OSM.</description><styleUrl>#s_visita</styleUrl><Point><coordinates>135.78962,35.00944,0</coordinates></Point></Placemark>
+<Placemark><name>Honen-in (法然院)</name><description>Ciudad: Kioto
+Zona: Higashiyama (Paseo del Filosofo)
+Estacion: Jodoji (bus)
+Templo tranquilo y atmosferico junto al Paseo del Filosofo: puerta de paja con musgo y los tumulos de arena rastrillada. Poco masificado; entrada al recinto gratuita. Coordenadas OSM.</description><styleUrl>#s_visita</styleUrl><Point><coordinates>135.79515,35.02258,0</coordinates></Point></Placemark>
+<Placemark><name>Kawai-jinja (河合神社)</name><description>Ciudad: Kioto
+Zona: Shimogamo (Tadasu no Mori)
+Estacion: Demachiyanagi
+Santuario dentro del bosque de Tadasu no Mori (recinto de Shimogamo): famoso por los ema con forma de espejo (belleza). Bosque sombreado y fresco, poco concurrido. Coordenadas OSM.</description><styleUrl>#s_visita</styleUrl><Point><coordinates>135.77194,35.03471,0</coordinates></Point></Placemark>
+<Placemark><name>Adashino Nenbutsu-ji (化野念仏寺)</name><description>Ciudad: Kioto
+Zona: Sagano (Arashiyama norte)
+Estacion: Torokko Arashiyama / bus
+Templo de Sagano con miles de estatuas de piedra (buddhas en memoria de difuntos) y un pequeno bosque de bambu. Zona alta de Sagano, mucho mas tranquila que Arashiyama. Coordenadas OSM.</description><styleUrl>#s_visita</styleUrl><Point><coordinates>135.66463,35.02692,0</coordinates></Point></Placemark>
+<Placemark><name>Jojakko-ji (常寂光寺)</name><description>Ciudad: Kioto
+Zona: Sagano (Arashiyama)
+Estacion: Saga-Arashiyama
+Templo en ladera con pagoda y mucho verde (y arce en otono), vistas sobre Sagano. Tranquilo, de los mas bonitos de la zona sin aglomeraciones. Coordenadas OSM.</description><styleUrl>#s_visita</styleUrl><Point><coordinates>135.66865,35.01969,0</coordinates></Point></Placemark>
+<Placemark><name>Kamigamo-jinja (上賀茂神社)</name><description>Ciudad: Kioto
+Zona: Norte de Kioto
+Estacion: Kitayama / bus
+Santuario Patrimonio de la Humanidad, uno de los mas antiguos de Kioto, con conos de arena y un arroyo en el recinto. Amplio y poco masificado, al norte. Coordenadas OSM.</description><styleUrl>#s_visita</styleUrl><Point><coordinates>135.75226,35.06047,0</coordinates></Point></Placemark>
+<Placemark><name>Okochi-Sanso (大河内山荘庭園)</name><description>Ciudad: Kioto
+Zona: Arashiyama (junto al bambu)
+Estacion: Saga-Arashiyama
+Villa-jardin de un actor de cine mudo, en lo alto del bambu de Arashiyama: jardines y miradores sobre Kioto. Entrada incluye te; mucho mas tranquilo que la arboleda de abajo. Coordenadas OSM.</description><styleUrl>#s_visita</styleUrl><Point><coordinates>135.66959,35.01663,0</coordinates></Point></Placemark>
+<Placemark><name>Otagi Nenbutsu-ji (愛宕念仏寺)</name><description>Ciudad: Kioto
+Zona: Sagano (Arashiyama, lo mas alto)
+Estacion: bus desde Arashiyama
+Templo apartado en lo alto de Sagano con 1.200 estatuas rakan de piedra talladas con expresiones divertidas (musgosas). Muy poco masificado por lo alejado; encanta a los ninos. Coordenadas OSM.</description><styleUrl>#s_visita</styleUrl><Point><coordinates>135.66123,35.03116,0</coordinates></Point></Placemark>
+<Placemark><name>Genko-an (源光庵)</name><description>Ciudad: Kioto
+Zona: Takagamine (noroeste)
+Estacion: bus
+Templo zen del noroeste famoso por sus dos ventanas: la &#x27;de la iluminacion&#x27; (redonda) y la &#x27;de la confusion&#x27; (cuadrada), enmarcando el jardin. Apartado y sereno. Coordenadas OSM.</description><styleUrl>#s_visita</styleUrl><Point><coordinates>135.73182,35.05484,0</coordinates></Point></Placemark>
+<Placemark><name>Horin-ji (法輪寺, Arashiyama)</name><description>Ciudad: Kioto
+Zona: Arashiyama (sur del puente Togetsukyo)
+Estacion: Arashiyama (Hankyu/Randen)
+Templo en ladera al sur del puente Togetsukyo, con mirador sobre Arashiyama y el santuario Dendengu (electronica). Bastante tranquilo frente al bullicio del puente. Coordenadas APROX; pasar enlace para fijar.</description><styleUrl>#s_visita</styleUrl><Point><coordinates>135.677,35.012,0</coordinates></Point></Placemark>
+<Placemark><name>Daitoku-ji (大徳寺)</name><description>Ciudad: Kioto
+Zona: Norte de Kioto (Murasakino)
+Estacion: Kitaoji / bus
+Gran complejo zen con muchos subtemplos y jardines secos (algunos visitables). Amplio, silencioso y poco turistico; ideal para pasear entre jardines con calma. Coordenadas APROX; pasar enlace para fijar.</description><styleUrl>#s_visita</styleUrl><Point><coordinates>135.7455,35.043,0</coordinates></Point></Placemark>
+<Placemark><name>Nanzen-ji Tenju-an (南禅寺 天授庵)</name><description>Ciudad: Kioto
+Zona: Higashiyama (recinto de Nanzen-ji)
+Estacion: Keage (Tozai)
+Horario: 09:00-17:00 (ultima entrada ~16:45); confirmar
+Subtemplo de Nanzen-ji con dos jardines preciosos (un jardin seco karesansui y un jardin de estanque con arces y musgo), mucho mas tranquilo que el recinto principal. De pago aparte. Combina con Nanzen-ji, el acueducto y la Keage Incline. Coordenadas APROX (Nanzen-ji); pasar enlace para fijar.</description><styleUrl>#s_visita</styleUrl><Point><coordinates>135.7935,35.0108,0</coordinates></Point></Placemark>
 </Folder>
-<Folder><name>tienda (19)</name>
+<Folder><name>tienda (27)</name>
 <Placemark><name>Taishakuten Sando (calle de tiendas)</name><description>Ciudad: Tokio
 Zona: Shibamata, Katsushika-ku
 Estacion: Shibamata (linea Keisei Kanamachi)
@@ -432,8 +495,40 @@ Estacion: Kichijoji (JR Chuo / Keio Inokashira)
 Pequena zona de tiendas y cafes con decoracion de cuento, como un PUEBLECITO DE HADAS (inspirada en Moomin), en Kichijoji. Muy fotogenico y con encanto para ninos. Al lado de la sucursal de Shiro-Hige&#x27;s (Totoro) y cerca del parque Inokashira. Coordenadas OSM.</description><styleUrl>#s_tienda</styleUrl><Point><coordinates>139.57473,35.70466,0</coordinates></Point></Placemark>
 <Placemark><name>Domremy Outlet (dulces a precio de outlet)</name><description>Ciudad: Tokio
 Tienda outlet de dulces &#x27;Domremy Outlet&#x27; (ドンレミーアウトレット): venden los BORDES/recortes de tartas y SOBRAS de elaboraciones (tartaletas, pudding, roll cake, etc.) a precios MUY BAJOS. Ganga para golosos. CADENA con varias sucursales en Tokio (p.ej. zona Oshiage/Kinshicho, Tabata...). Coordenadas OSM de una sucursal: 千住三丁目.</description><styleUrl>#s_tienda</styleUrl><Point><coordinates>139.80303,35.75129,0</coordinates></Point></Placemark>
+<Placemark><name>Animate Ikebukuro (tienda insignia)</name><description>Ciudad: Ikebukuro
+Zona: Higashi-Ikebukuro (Otome Road)
+Estacion: Ikebukuro
+La tienda de anime/manga MAS GRANDE del mundo (Animate), ~10 plantas: manga, figuras, merchandising, papeleria, eventos. Nucleo de la zona otaku de Ikebukuro. Coordenadas OSM.</description><styleUrl>#s_tienda</styleUrl><Point><coordinates>139.71525,35.73034,0</coordinates></Point></Placemark>
+<Placemark><name>Pokemon Center Mega Tokyo + Pikachu Sweets</name><description>Ciudad: Ikebukuro
+Zona: Sunshine City (World Import Mart 2F)
+Estacion: Ikebukuro
+Uno de los Pokemon Center mas grandes, dentro de Sunshine City; al lado el cafe Pikachu Sweets. Ideal para los ninos. Coordenadas OSM.</description><styleUrl>#s_tienda</styleUrl><Point><coordinates>139.71918,35.72889,0</coordinates></Point></Placemark>
+<Placemark><name>Mandarake Ikebukuro</name><description>Ciudad: Ikebukuro
+Zona: Higashi-Ikebukuro (Otome Road)
+Estacion: Ikebukuro
+Sucursal de Mandarake (manga, doujinshi y coleccionismo de segunda mano) en plena Otome Road. Coordenadas OSM.</description><styleUrl>#s_tienda</styleUrl><Point><coordinates>139.71804,35.73078,0</coordinates></Point></Placemark>
+<Placemark><name>Mandarake Complex Akihabara</name><description>Ciudad: Tokio
+Zona: Akihabara
+Estacion: Akihabara
+8 plantas de manga, figuras, doujinshi y coleccionismo de segunda mano. Una visita en si mismo. Coordenadas APROX (ancladas a la estacion de Akihabara); pasar enlace para fijar.</description><styleUrl>#s_tienda</styleUrl><Point><coordinates>139.7731,35.6984,0</coordinates></Point></Placemark>
+<Placemark><name>Super Potato (videojuegos retro)</name><description>Ciudad: Tokio
+Zona: Akihabara
+Estacion: Akihabara
+Templo del videojuego retro (Famicom, Super Famicom, cartuchos, consolas antiguas) con una pequena recreativa retro arriba. Muy divertido con ninos/nostalgia. Coordenadas APROX (ancladas a la estacion de Akihabara); pasar enlace para fijar.</description><styleUrl>#s_tienda</styleUrl><Point><coordinates>139.7731,35.6984,0</coordinates></Point></Placemark>
+<Placemark><name>Yodobashi Camera Akiba</name><description>Ciudad: Tokio
+Zona: Akihabara
+Estacion: Akihabara
+Centro gigante de electronica (varias plantas) con enorme seccion de juguetes, figuras, gachapon y videojuegos. Bueno para el calor (cubierto) y para los ninos. Coordenadas APROX (ancladas a la estacion de Akihabara); pasar enlace para fijar.</description><styleUrl>#s_tienda</styleUrl><Point><coordinates>139.7731,35.6984,0</coordinates></Point></Placemark>
+<Placemark><name>Akihabara Radio Kaikan (edificio de figuras)</name><description>Ciudad: Tokio
+Zona: Akihabara
+Estacion: Akihabara
+Edificio emblematico lleno de tiendas de figuras, trading cards, Kotobukiya, etc. Justo al lado de la estacion. Coordenadas OSM.</description><styleUrl>#s_tienda</styleUrl><Point><coordinates>139.77195,35.69788,0</coordinates></Point></Placemark>
+<Placemark><name>Animate Akihabara</name><description>Ciudad: Tokio
+Zona: Akihabara
+Estacion: Akihabara
+Sucursal de Animate (anime/manga/merchandising) en Akihabara. Coordenadas APROX (ancladas a la estacion de Akihabara); pasar enlace para fijar.</description><styleUrl>#s_tienda</styleUrl><Point><coordinates>139.7731,35.6984,0</coordinates></Point></Placemark>
 </Folder>
-<Folder><name>actividad (29)</name>
+<Folder><name>actividad (40)</name>
 <Placemark><name>Torneo de sumo de Nagoya (Nagoya Basho)</name><description>Ciudad: Nagoya
 Estacion: Shiyakusho (linea Meijo, metro de Nagoya), zona IG Arena/castillo -- verificar sede del ano
 Horario: Del dom 11 al dom 25 jul 2027 (15 dias). Puertas ~08:30; combates inferiores desde la manana y division maxima (Makuuchi) ~15:30-18:00. Entradas a la venta general ~mediados de mayo 2027; se agotan muy rapido.
@@ -575,8 +670,55 @@ Horario: Julio — fechas/horas de 2026 (referencia); CONSULTAR programa 2027
 Zona: Tokyo Dome City (LaQua), Bunkyo-ku
 Estacion: Suidobashi (JR) / Korakuen (metro)
 Gran parque infantil CUBIERTO (indoor) en Tokyo Dome City: piscina de bolas gigante, zonas de juego por edades, toboganes, area para bebes... Plan PERFECTO para DIA DE LLUVIA o para escapar del calor (AC) con ninos. Se paga entrada (por tramos de tiempo). En Tokyo Dome City (al lado del parque de atracciones y el spa LaQua), zona Suidobashi/Korakuen. Coordenadas aprox (Tokyo Dome City).</description><styleUrl>#s_actividad</styleUrl><Point><coordinates>139.7519,35.7056,0</coordinates></Point></Placemark>
+<Placemark><name>Sunshine City (Namja Town, tiendas)</name><description>Ciudad: Ikebukuro
+Zona: Higashi-Ikebukuro
+Estacion: Ikebukuro
+Gran complejo CUBIERTO (❄️, bueno para calor/lluvia): Namja Town (parque de interior de gyoza/postres), Pokemon Center, Sanrio, tiendas, restaurantes. (El acuario tiene animales en cautividad: omitido a proposito.) Coordenadas OSM.</description><styleUrl>#s_actividad</styleUrl><Point><coordinates>139.71955,35.72885,0</coordinates></Point></Placemark>
+<Placemark><name>Akihabara Gachapon Kaikan (capsulas)</name><description>Ciudad: Tokio
+Zona: Akihabara
+Estacion: Akihabara
+Salon con cientos de maquinas de gachapon (capsulas de juguete). Baratito y un exito seguro con los ninos. Coordenadas OSM.</description><styleUrl>#s_actividad</styleUrl><Point><coordinates>139.77125,35.70186,0</coordinates></Point></Placemark>
+<Placemark><name>Tennoji Park / Tenshiba (césped y juegos)</name><description>Ciudad: Osaka
+Zona: Tennoji (Tenshiba), junto a Shinsekai
+Estacion: Tennoji / Dobutsuen-mae
+Explanada de CÉSPED enorme (Tenshiba) justo al lado de vuestra base (Shinsekai/Ebisucho): zona de juegos infantil, cafes y espacio para correr. Hay un area de juego cubierta de pago (Bokun no Yume). (El zoo de Tennoji tiene animales en cautividad: omitido.) Coordenadas APROX; pasar enlace para fijar.</description><styleUrl>#s_actividad</styleUrl><Point><coordinates>135.51,34.6505,0</coordinates></Point></Placemark>
+<Placemark><name>Expo &#x27;70 Commemorative Park (juegos gigantes)</name><description>Ciudad: Osaka
+Zona: Suita (norte de Osaka, linea Osaka Monorail)
+Estacion: Banpaku-kinen-koen
+Parque enorme del norte de Osaka: praderas inmensas, bosque y una gran zona de juegos atleticos (toboganes, tirolinas) y plaza de agua en verano. Cae de camino a la zona Minoo/Ikeda (Cup Noodles) que ya tienes. Coordenadas OSM.</description><styleUrl>#s_actividad</styleUrl><Point><coordinates>135.53019,34.81202,0</coordinates></Point></Placemark>
+<Placemark><name>Umekoji Park (césped + agua + juegos)</name><description>Ciudad: Kioto
+Zona: Junto a Kyoto Station (Shimogyo-ku)
+Estacion: Umekoji-Kyotonishi / Kyoto Station
+Gran parque al lado de la estacion de Kioto: pradera (Shibafu Hiroba), jardin Suzaku y una ZONA DE JUEGOS infantil con chorros de AGUA en verano. Perfecto para soltar a los ninos cerca de la estacion (y del Hashi Lab). Coordenadas OSM.</description><styleUrl>#s_actividad</styleUrl><Point><coordinates>135.7445,34.98745,0</coordinates></Point></Placemark>
+<Placemark><name>Hisaya Odori Park (césped y juegos, Sakae)</name><description>Ciudad: Nagoya
+Zona: Sakae (junto a vuestro hotel The b Nagoya)
+Estacion: Hisaya-odori / Sakae
+Parque lineal renovado en pleno Sakae, a un paso de vuestro hotel: cesped, zonas de juego, fuentes y tiendas (RAYARD). Ideal para un rato de desahogo el dia de Nagoya. Coordenadas OSM.</description><styleUrl>#s_actividad</styleUrl><Point><coordinates>136.90883,35.16737,0</coordinates></Point></Placemark>
+<Placemark><name>Showa Kinen Park (Rainbow Pool + toboganes)</name><description>Ciudad: Tokio
+Zona: Tachikawa (oeste, linea JR Chuo)
+Estacion: Nishi-Tachikawa / Tachikawa
+PARQUE ESTRELLA para ninos: en verano abre la Rainbow Pool (gran complejo de PISCINAS con toboganes), y todo el ano tiene el Bosque de los Ninos (tobogan-cama elastica &#x27;nube&#x27; fuwafuwa, arenero del dragon, montanas para trepar) y praderas inmensas. Esta lejos (Tachikawa, linea Chuo) -&gt; da para un dia entero de parque. Coordenadas OSM.</description><styleUrl>#s_actividad</styleUrl><Point><coordinates>139.39432,35.71226,0</coordinates></Point></Placemark>
+<Placemark><name>Higashi-Shirahige Park (agua infantil, cerca de la base)</name><description>Ciudad: Tokio
+Zona: Sumida-ku (junto al rio, zona NE)
+Estacion: Higashi-Mukojima / Keisei-Hikifune
+Parque junto al rio Sumida en el NE (cerca de vuestra base de Iriya): juegos infantiles y zona de AGUA (jabu-jabu) en verano para los peques. Opcion rapida para refrescarse sin cruzar la ciudad. Coordenadas OSM.</description><styleUrl>#s_actividad</styleUrl><Point><coordinates>139.81418,35.73297,0</coordinates></Point></Placemark>
+<Placemark><name>Spa World (piscinas + onsen)</name><description>Ciudad: Osaka
+Zona: Shinsekai (junto a vuestra base)
+Estacion: Dobutsuen-mae / Shin-Imamiya
+Horario: ~10:00-22:45 (zona de piscinas en temporada; confirmar)
+Gran complejo de banos termales con ZONA DE PISCINAS (water park) abierta en verano: toboganes y piscinas para ninos, ademas de onsen por plantas tematicas (Europa/Asia). Justo al lado de vuestro alojamiento en Shinsekai/Ebisucho: buena opcion de agua/refresco a mediodia sin desplazarse. OJO: normas sobre tatuajes y horarios de la zona de piscinas (confirmar). Coordenadas OSM.</description><styleUrl>#s_actividad</styleUrl><Point><coordinates>135.50557,34.65017,0</coordinates></Point></Placemark>
+<Placemark><name>Kyoto Samurai &amp; Ninja Museum (con experiencia)</name><description>Ciudad: Kioto
+Zona: Centro (Nakagyo, Teramachi)
+Estacion: Sanjo / Kyoto-Shiyakusho-mae
+Museo con EXPERIENCIAS: vestir armadura, clase de espada/katana, lanzar shuriken... Bajo techo (bueno para el calor) y muy entretenido para ninos. En el centro. Coordenadas OSM.</description><styleUrl>#s_actividad</styleUrl><Point><coordinates>135.76679,35.00484,0</coordinates></Point></Placemark>
+<Placemark><name>Kurama Onsen (baño al aire libre)</name><description>Ciudad: Kioto
+Zona: Kurama (norte, montañas, línea Eizan)
+Estacion: Kurama (Eizan)
+Horario: bano exterior ~10:00-21:00 (confirmar)
+Onsen de montana con rotenburo (bano al aire libre) y vistas al bosque, al final del sendero Kibune-&gt;Kurama (o un paseo corto desde la estacion de Kurama, con bus lanzadera). Combina perfecto con la excursion de Kibune: nagashi somen/kawadoko a mediodia sobre el rio y bano relajante despues. Zona de montana = bastante mas fresca que la ciudad. Confirmar horarios y precio del bano exterior. Coordenadas OSM.
+https://kurama-spa.com/spa/</description><styleUrl>#s_actividad</styleUrl><Point><coordinates>135.77654,35.11924,0</coordinates></Point></Placemark>
 </Folder>
-<Folder><name>restaurante (29)</name>
+<Folder><name>restaurante (31)</name>
 <Placemark><name>Itamae Sushi Shinbashi</name><description>Ciudad: Tokio
 Zona: Shinbashi, Minato-ku
 Estacion: Shinbashi (JR y lineas Ginza/Asakusa, metro + Yurikamome)
@@ -696,6 +838,15 @@ Restaurante &#x27;Yamashita Honki Udon&#x27; (山下本気うどん) para probar
 Zona: Koenji-minami 3-69-1, Suginami-ku, 166-0003
 Estacion: Koenji (linea JR Chuo)
 Bar de GYOZAS &#x27;Gyoza Dokoro Tachibana&#x27; en Koenji: te ponen GYOZAS GRATIS al pedir bebida (tipo tapa con la consumicion). Ambiente local y economico. En Koenji-minami, cerca de la estacion de Koenji (JR Chuo); combina con el Koenji Hikawa/Kishojin. Coordenadas OSM de la direccion.</description><styleUrl>#s_restaurante</styleUrl><Point><coordinates>139.64623,35.70148,0</coordinates></Point></Placemark>
+<Placemark><name>Kibune Kawadoko (comida sobre el río)</name><description>Ciudad: Kioto
+Zona: Kibune (norte, Eizan)
+Estacion: Kibune-guchi (Eizan)
+Experiencia de verano: comer en plataformas (kawadoko) suspendidas SOBRE EL RIO en Kibune, con el agua corriendo debajo (muy fresco). Reservar; suele ser a mediodia. Encaja con el dia de Kibune. Coordenadas ancladas a Kibune (el geocodificador habia devuelto por error un lugar de Kagawa); pasar enlace para fijar el restaurante concreto.</description><styleUrl>#s_restaurante</styleUrl><Point><coordinates>135.7625,35.121,0</coordinates></Point></Placemark>
+<Placemark><name>Hirobun (nagashi sōmen sobre el río) - Kibune</name><description>Ciudad: Kioto
+Zona: Kibune (norte, línea Eizan)
+Estacion: Kibune-guchi (Eizan) + bus/paseo
+Horario: Nagashi somen ~11:00-16:00 (temporada de verano; coger numero, sin reserva)
+El sitio clasico de Kibune para el NAGASHI SOMEN: fideos frios que bajan por una cana de BAMBU con agua del rio y hay que pescarlos con los palillos (divertidisimo para los ninos). Tambien tiene kawadoko (plataformas sobre el rio). El nagashi somen es solo a mediodia y NO acepta reservas (se coge numero por la manana y suele haber cola); el kawadoko si se reserva. Combina con Kibune + Kurama Onsen. Coordenadas OSM.</description><styleUrl>#s_restaurante</styleUrl><Point><coordinates>135.76393,35.1249,0</coordinates></Point></Placemark>
 </Folder>
 <Folder><name>transporte (2)</name>
 <Placemark><name>Kyo-train Garaku (tren tematico Hankyu)</name><description>Ciudad: Osaka

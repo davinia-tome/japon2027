@@ -7,30 +7,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          139.5531,
-          35.6133
-        ]
-      },
-      "properties": {
-        "name": "Nihon Minka-en (museo al aire libre)",
-        "category": "museo",
-        "city": "Tokio",
-        "area": "Ikuta Ryokuchi, Tama-ku, Kawasaki",
-        "station": "Mukogaoka-Yuen (linea Odakyu Odawara)",
-        "notes": "Museo al aire libre de casas tradicionales japonesas (minka) dentro del parque Ikuta Ryokuchi. Direccion: 7-1-1 Masugata, Tama Ward, Kawasaki, Kanagawa 214-0032. Estacion mas cercana: Mukogaoka-Yuen (linea Odakyu desde Shinjuku). Pertenece a Kawasaki (area metropolitana de Tokio), al SO de Shinjuku.",
-        "hours": "09:30-17:00 (ultima entrada 16:30). Cierra lunes (o martes si el lunes es festivo).",
-        "url": "https://www.nihonminkaen.jp/",
-        "priority": "media",
-        "day": null,
-        "marker-color": "#f1c40f",
-        "marker-symbol": "museum"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           null,
           null
         ]
@@ -2208,30 +2184,6 @@
         "day": null,
         "marker-color": "#1abc9c",
         "marker-symbol": "religious-buddhist"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          133.9178,
-          34.6668
-        ]
-      },
-      "properties": {
-        "name": "Okayama City Museum",
-        "category": "museo",
-        "city": "Okayama",
-        "area": "Cerca de la estacion de Okayama (salida oeste)",
-        "station": "Okayama (JR y Shinkansen Sanyo), salida oeste",
-        "notes": "Museo de historia y cultura de la ciudad de Okayama, a pocos minutos a pie de la estacion de Okayama (salida oeste). QUE VER (a VERIFICAR contenidos/exposicion temporal y horarios en la web oficial): recorrido por la historia local desde la arqueologia y la epoca de la ciudad-castillo (joka-machi) hasta la era moderna, con maquetas y objetos; suele incluir una seccion sobre el bombardeo aereo de Okayama en la II GM. Tiene ademas salas de exposiciones temporales. Encaja como complemento cultural el mismo dia que el Castillo de Okayama y el jardin Koraku-en, y de paso hacia Kurashiki. Coordenadas APROXIMADAS (zona estacion); pasar enlace de Google Maps para fijar el local.",
-        "hours": "10:00-18:00 (ultima entrada 17:30). Cierra lunes y durante cambios de exposicion.",
-        "url": null,
-        "priority": "media",
-        "day": null,
-        "marker-color": "#f1c40f",
-        "marker-symbol": "museum"
       }
     },
     {
