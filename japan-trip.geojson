@@ -4889,7 +4889,7 @@
         "city": "Kioto",
         "area": "Junto a Kyoto Station (Shimogyo-ku)",
         "station": "Umekoji-Kyotonishi / Kyoto Station",
-        "notes": "Gran parque al lado de la estacion de Kioto: pradera (Shibafu Hiroba), jardin Suzaku y una ZONA DE JUEGOS infantil con chorros de AGUA en verano. Perfecto para soltar a los ninos cerca de la estacion (y del Hashi Lab). Coordenadas OSM.",
+        "notes": "Gran parque al lado de la estacion de Kioto: pradera (Shibafu Hiroba), jardin Suzaku y una ZONA DE JUEGOS infantil con chorros de AGUA en verano. Perfecto para soltar a los ninos cerca de la estacion (y del Hashi Lab). Coordenadas OSM. Agua: arroyo artificial poco profundo (Kawara) para mojarse los pies gratis, y en verano instala una zona temporal de piscinas e hinchables acuaticos.",
         "hours": null,
         "url": null,
         "priority": "alta",
@@ -5904,6 +5904,150 @@
         "day": null,
         "marker-color": "#e67e22",
         "marker-symbol": "star"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          135.49346,
+          34.70431
+        ]
+      },
+      "properties": {
+        "name": "Grand Green Osaka (fuentes/agua, Umekita)",
+        "category": "actividad",
+        "city": "Osaka",
+        "area": "Umekita, junto a la estación de Osaka",
+        "station": "Osaka / Umeda",
+        "notes": "Parque urbano nuevo en Umekita (junto a la estacion de Osaka): fuentes interactivas y laminas de agua poco profundas donde los ninos corren descalzos y se refrescan entre visitas. Gratis, en pleno centro. Coordenadas OSM.",
+        "hours": null,
+        "url": null,
+        "priority": "alta",
+        "day": null,
+        "marker-color": "#27ae60",
+        "marker-symbol": "park"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          135.49474,
+          34.70396
+        ]
+      },
+      "properties": {
+        "name": "Grand Front Osaka (plaza de agua)",
+        "category": "actividad",
+        "city": "Osaka",
+        "area": "Junto a la estación de Osaka",
+        "station": "Osaka / Umeda",
+        "notes": "Complejo junto a la estacion de Osaka con plazas modernas, laminas de agua y surtidores para que los ninos se mojen. Tiendas y restaurantes (refugio del calor). Gratis el agua exterior. Coordenadas OSM.",
+        "hours": null,
+        "url": null,
+        "priority": "alta",
+        "day": null,
+        "marker-color": "#27ae60",
+        "marker-symbol": "park"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          135.48192,
+          34.55863
+        ]
+      },
+      "properties": {
+        "name": "Parque Daisen (Jabujabu Hiroba)",
+        "category": "actividad",
+        "city": "Osaka",
+        "area": "Sakai (sur)",
+        "station": "Mozu / Sakai",
+        "notes": "Gran parque publico en Sakai con 'Jabujabu Hiroba': zona GRATUITA de chorros de agua y fuentes para que los ninos jueguen en julio-agosto. Junto a los kofun (tumulos) de Mozu. Coordenadas OSM.",
+        "hours": null,
+        "url": null,
+        "priority": "alta",
+        "day": null,
+        "marker-color": "#27ae60",
+        "marker-symbol": "park"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          135.5281,
+          34.56573
+        ]
+      },
+      "properties": {
+        "name": "Parque Oizumi Ryokuchi (Jabujabu Hiroba)",
+        "category": "actividad",
+        "city": "Osaka",
+        "area": "Sakai (sur)",
+        "station": "Shin-Kanaoka",
+        "notes": "Gran parque de Sakai con 'Jabujabu Hiroba': chorros y fuentes de agua GRATIS para ninos en verano, ademas de amplios cespedes y zonas de juego. Coordenadas OSM.",
+        "hours": null,
+        "url": null,
+        "priority": "alta",
+        "day": null,
+        "marker-color": "#27ae60",
+        "marker-symbol": "park"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          135.77174,
+          35.03012
+        ]
+      },
+      "properties": {
+        "name": "Río Kamo - Delta de Demachiyanagi (piedras-tortuga)",
+        "category": "actividad",
+        "city": "Kioto",
+        "area": "Centro-norte (Demachiyanagi/Sanjo)",
+        "station": "Demachiyanagi",
+        "notes": "La orilla del rio Kamo (a la altura del Delta de Demachiyanagi o del puente Sanjo): baja y segura, con bloques de piedra en forma de TORTUGA para cruzar saltando y mojarse los pies en agua corriente. Favorito de las familias locales al atardecer. Gratis. Coordenadas OSM.",
+        "hours": null,
+        "url": null,
+        "priority": "alta",
+        "day": null,
+        "marker-color": "#27ae60",
+        "marker-symbol": "park"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          135.788,
+          35.056
+        ]
+      },
+      "properties": {
+        "name": "Kodomo-no-Rakuen (parque infantil + zona de agua)",
+        "category": "actividad",
+        "city": "Kioto",
+        "area": "Norte (Takaragaike)",
+        "station": "Takaragaike (Eizan/metro)",
+        "notes": "Uno de los mejores parques infantiles GRATIS de Kioto (en Takaragaike): columpios y juegos y, en verano, zona de agua 'Shinsui Kukan' con piscinas de chapoteo de 10-30 cm rodeadas de arboles y SOMBRA. Ideal para los peques y el calor. Coordenadas APROX; pasar enlace para fijar.",
+        "hours": null,
+        "url": null,
+        "priority": "alta",
+        "day": null,
+        "marker-color": "#27ae60",
+        "marker-symbol": "park"
       }
     }
   ]
