@@ -6049,6 +6049,78 @@
         "marker-color": "#27ae60",
         "marker-symbol": "park"
       }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          135.50915,
+          34.70416
+        ]
+      },
+      "properties": {
+        "name": "Parque Ogimachi (juegos + arroyo de verano)",
+        "category": "actividad",
+        "city": "Osaka",
+        "area": "Kita-ku (junto a Kids Plaza Osaka)",
+        "station": "Ogimachi / Tenma",
+        "notes": "Parque del centro de Osaka con gran zona de juegos infantiles y un arroyo poco profundo en verano para chapotear. Justo AL LADO del museo interactivo Kids Plaza Osaka (aire acondicionado para las horas de calor). Combina con el Castillo de Osaka (pocas paradas de metro). Coordenadas OSM.",
+        "hours": null,
+        "url": null,
+        "priority": "media",
+        "day": null,
+        "marker-color": "#27ae60",
+        "marker-symbol": "park"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          135.4303,
+          34.65597
+        ]
+      },
+      "properties": {
+        "name": "Tempozan Marketplace (plaza con chorros de agua)",
+        "category": "actividad",
+        "city": "Osaka",
+        "area": "Tempozan (bahía), Minato-ku",
+        "station": "Osakako",
+        "notes": "Centro comercial de la bahia; en su plaza exterior suelen instalar pequenos CHORROS de agua en el pavimento en julio-agosto para refrescarse frente al mar. Punto de salida del barco Santa Maria. (Nota: el acuario Kaiyukan esta al lado, pero es de animales en cautividad y se omite salvo que lo pidas.) Coordenadas OSM.",
+        "hours": null,
+        "url": null,
+        "priority": "media",
+        "day": null,
+        "marker-color": "#27ae60",
+        "marker-symbol": "park"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          135.42829,
+          34.65505
+        ]
+      },
+      "properties": {
+        "name": "Barco Santa María (crucero por la bahía)",
+        "category": "actividad",
+        "city": "Osaka",
+        "area": "Tempozan (puerto), Minato-ku",
+        "station": "Osakako",
+        "notes": "Crucero turistico en una replica de la nao Santa Maria por la bahia de Osaka (unos 45 min). Vistas del puerto y la noria; divertido para los ninos y con brisa marina. Sale junto al Tempozan Marketplace. Coordenadas OSM.",
+        "hours": null,
+        "url": null,
+        "priority": "media",
+        "day": null,
+        "marker-color": "#e67e22",
+        "marker-symbol": "star"
+      }
     }
   ]
 }
