@@ -84,6 +84,7 @@
           <a href="#itinerario" class="text-slate-600 hover:text-rose-600 transition-colors">Itinerario</a>
           <a href="#lugares" class="text-slate-600 hover:text-rose-600 transition-colors">Lugares</a>
           <a href="#gastos" class="text-slate-600 hover:text-rose-600 transition-colors">Gastos</a>
+          <a href="#tramites" class="text-slate-600 hover:text-rose-600 transition-colors">Trámites</a>
           <a href="#info" class="text-slate-600 hover:text-rose-600 transition-colors">Info</a>
         </div>
       </div>
@@ -173,6 +174,18 @@
           Pendientes de añadir: alojamiento de Nagoya e Izu, vuelos, entradas (Universal Studios Japan,
           sumo, teamLab, Shibuya Sky, Doraemon) y transporte interior.
         </p>
+      </div>
+    </section>
+
+    <!-- Trámites -->
+    <section id="tramites" class="py-10 max-w-6xl mx-auto px-6">
+      <div class="section-card p-6 md:p-8">
+        <h2 class="text-lg font-black text-slate-800 uppercase italic mb-2 flex items-center gap-2">
+          <span>✅</span> Trámites y preparativos
+        </h2>
+        <p id="tramites-nota" class="text-xs text-slate-500 mb-2"></p>
+        <div id="tramites-progress" class="mb-5"></div>
+        <div id="tramites-list"></div>
       </div>
     </section>
 
@@ -334,6 +347,72 @@
         Object.values(layers).forEach(l => l.addTo(map));
         if (bounds.length) map.fitBounds(bounds, { padding: [40, 40] });
       }
+
+      function renderTramites(data) {
+        const nota = document.getElementById('tramites-nota');
+        if (nota) nota.textContent = data.nota || '';
+        const el = document.getElementById('tramites-list');
+        if (!el) return;
+        const KEY = id => 'tramite-' + id;
+        const isDone = it => {
+          const v = localStorage.getItem(KEY(it.id));
+          return v === null ? !!it.hecho : v === '1';
+        };
+        const allItems = (data.grupos || []).flatMap(g => g.items);
+        function updateProgress() {
+          const done = allItems.filter(isDone).length;
+          const total = allItems.length;
+          const pct = total ? Math.round(done / total * 100) : 0;
+          const p = document.getElementById('tramites-progress');
+          if (p) p.innerHTML = `
+            <div class="flex items-center justify-between text-xs font-bold text-slate-600 mb-1">
+              <span>${done} / ${total} completados</span><span>${pct}%</span>
+            </div>
+            <div style="background:#e2e8f0;border-radius:9999px;height:8px;overflow:hidden">
+              <div style="background:#e11d48;height:8px;width:${pct}%;transition:width .2s"></div>
+            </div>`;
+        }
+        el.innerHTML = (data.grupos || []).map(g => `
+          <div class="mb-5">
+            <h4 class="text-xs font-black uppercase tracking-widest text-slate-400 mb-2">${g.titulo}</h4>
+            <ul class="space-y-1.5">
+              ${g.items.map(it => `
+                <li>
+                  <label style="display:flex;gap:9px;align-items:flex-start;cursor:pointer" class="group">
+                    <input type="checkbox" data-id="${it.id}" ${isDone(it) ? 'checked' : ''}
+                      style="margin-top:3px;width:16px;height:16px;accent-color:#e11d48;flex:0 0 auto">
+                    <span class="text-sm text-slate-700">
+                      <span class="tramite-txt" data-id="${it.id}">${it.t}</span>
+                      ${it.nota ? `<span class="block text-[11px] text-slate-400">${it.nota}</span>` : ''}
+                    </span>
+                  </label>
+                </li>`).join('')}
+            </ul>
+          </div>`).join('');
+        function paint(id, done) {
+          document.querySelectorAll(`.tramite-txt[data-id="${id}"]`).forEach(s => {
+            s.style.textDecoration = done ? 'line-through' : 'none';
+            s.style.color = done ? '#94a3b8' : '';
+          });
+        }
+        el.querySelectorAll('input[type=checkbox]').forEach(cb => {
+          paint(cb.dataset.id, cb.checked);
+          cb.addEventListener('change', () => {
+            localStorage.setItem(KEY(cb.dataset.id), cb.checked ? '1' : '0');
+            paint(cb.dataset.id, cb.checked);
+            updateProgress();
+          });
+        });
+        updateProgress();
+      }
+
+      fetch('tramites.json')
+        .then(r => r.json())
+        .then(renderTramites)
+        .catch(e => {
+          const el = document.getElementById('tramites-list');
+          if (el) el.innerHTML = `<p class="text-slate-400 text-sm">Trámites no disponibles: ${e}</p>`;
+        });
 
       function renderItinerary(data) {
         const meta = document.getElementById('itin-meta');
