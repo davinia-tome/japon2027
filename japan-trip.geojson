@@ -3905,7 +3905,7 @@
         "city": "Tokio",
         "area": "Kichijoji / Mitaka, Musashino",
         "station": "Kichijoji (JR Chuo / Keio Inokashira) ~5 min a pie; Inokashira-koen (Keio)",
-        "notes": "Gran parque con un estanque central (barcas de remo y de cisne), muy verde y agradable, ambiente relajado; buen respiro del calor a la sombra de los arboles. En Kichijoji, zona de cafes y tiendas con encanto. En un extremo del parque (lado Mitaka) esta el MUSEO GHIBLI de Mitaka (requiere entrada con fecha/hora comprada por adelantado). Al lado de Shiro-Hige's (Totoro) y Petit Mura: dia perfecto en Kichijoji. Coordenadas OSM.",
+        "notes": "Gran parque con un estanque central (barcas de remo y de cisne), muy verde y agradable, ambiente relajado; buen respiro del calor a la sombra de los arboles. En Kichijoji, zona de cafes y tiendas con encanto. En un extremo del parque (lado Mitaka) esta el MUSEO GHIBLI de Mitaka (requiere entrada con fecha/hora comprada por adelantado). Al lado de Shiro-Hige's (Totoro) y Petit Mura: dia perfecto en Kichijoji. Coordenadas OSM. Agua: barcas cisne (con techo) en el estanque y, dentro del parque, el arroyo arbolado de Gotenyama para pasear descalzos por la orilla. Junto al Museo Ghibli.",
         "hours": null,
         "url": null,
         "priority": "media",
@@ -6288,6 +6288,390 @@
         "day": null,
         "marker-color": "#bc1a1a",
         "marker-symbol": "religious-shinto"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          139.57045,
+          35.69625
+        ]
+      },
+      "properties": {
+        "name": "Museo Ghibli (Mitaka)",
+        "category": "visita",
+        "city": "Tokio",
+        "area": "Mitaka (junto a Inokashira)",
+        "station": "Mitaka / Kichijoji",
+        "notes": "Museo del Studio Ghibli: salas interiores CLIMATIZADAS, azotea con jardin y el gato-bus. OJO: entradas por sorteo/anticipadas con MUCHA antelacion y hora fija. Junto al Parque Inokashira (combina con el dia de Kichijoji). Coordenadas OSM.",
+        "hours": null,
+        "url": null,
+        "priority": "media",
+        "day": null,
+        "marker-color": "#bc1a1a",
+        "marker-symbol": "star"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          139.7905,
+          35.6486
+        ]
+      },
+      "properties": {
+        "name": "teamLab Planets (Toyosu)",
+        "category": "actividad",
+        "city": "Tokio",
+        "area": "Toyosu (bahía)",
+        "station": "Shin-Toyosu (Yurikamome)",
+        "notes": "Museo de arte digital donde se recorre DESCALZO con AGUA hasta las rodillas y jardines inmersivos: refresca y encanta a los ninos. Distinto del teamLab Borderless (Azabudai). Reservar franja. CUBIERTO. Coordenadas APROX; pasar enlace para fijar.",
+        "hours": null,
+        "url": null,
+        "priority": "media",
+        "day": null,
+        "marker-color": "#e67e22",
+        "marker-symbol": "star"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          139.77735,
+          35.63108
+        ]
+      },
+      "properties": {
+        "name": "Odaiba Marine Park (playa urbana)",
+        "category": "actividad",
+        "city": "Tokio",
+        "area": "Odaiba (bahía)",
+        "station": "Odaiba-kaihinkoen (Yurikamome)",
+        "notes": "Playa artificial frente al Rainbow Bridge y la replica de la Estatua de la Libertad: no se nada en profundidad, pero los ninos se mojan los pies en la orilla de arena con brisa marina. Cerca de Miraikan/teamLab Planets. Coordenadas OSM.",
+        "hours": null,
+        "url": null,
+        "priority": "media",
+        "day": null,
+        "marker-color": "#27ae60",
+        "marker-symbol": "park"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          139.69963,
+          35.67484
+        ]
+      },
+      "properties": {
+        "name": "Santuario Meiji (Meiji Jingu)",
+        "category": "visita",
+        "city": "Tokio",
+        "area": "Harajuku/Yoyogi",
+        "station": "Harajuku / Meiji-jingumae",
+        "notes": "Gran santuario dentro de un BOSQUE frondoso que baja varios grados la sensacion termica; paseo de grava a la sombra. Pegado al Parque Yoyogi y a la calle Takeshita (Harajuku). Coordenadas OSM.",
+        "hours": null,
+        "url": null,
+        "priority": "media",
+        "day": null,
+        "marker-color": "#bc1a1a",
+        "marker-symbol": "star"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          139.80314,
+          35.71551
+        ]
+      },
+      "properties": {
+        "name": "Parque Sumida (Shinsui Terrace, chorros + Skytree)",
+        "category": "actividad",
+        "city": "Tokio",
+        "area": "Asakusa (orilla del Sumida)",
+        "station": "Asakusa",
+        "notes": "Parque a orillas del rio Sumida, a 5 min de Senso-ji: zona de CHORROS de agua en el suelo (Shinsui Terrace) con vistas directas a la Tokyo Skytree. Tambien es la zona del Hanabi. Coordenadas OSM.",
+        "hours": null,
+        "url": null,
+        "priority": "media",
+        "day": null,
+        "marker-color": "#27ae60",
+        "marker-symbol": "park"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          139.77669,
+          35.7159
+        ]
+      },
+      "properties": {
+        "name": "Museo Nacional de Naturaleza y Ciencia (Ueno)",
+        "category": "museo",
+        "city": "Tokio",
+        "area": "Ueno Park",
+        "station": "Ueno",
+        "notes": "Museo de ciencias naturales CLIMATIZADO en el parque de Ueno: dinosaurios, ballena a tamano real, exhibiciones interactivas. Gran refugio ❄️ a mediodia; encanta a los ninos. Coordenadas OSM.",
+        "hours": null,
+        "url": null,
+        "priority": "media",
+        "day": null,
+        "marker-color": "#0fc3f1",
+        "marker-symbol": "museum"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          139.73263,
+          35.66683
+        ]
+      },
+      "properties": {
+        "name": "Hinokicho Park / Ashimizu (Tokyo Midtown)",
+        "category": "actividad",
+        "city": "Tokio",
+        "area": "Roppongi (junto a Azabudai)",
+        "station": "Roppongi",
+        "notes": "Jardin exterior de Tokyo Midtown; en julio-agosto habilitan el arroyo urbano 'Ashimizu' para sentarse en el borde y remojar los pies a la sombra. Cerca de Azabudai Hills (teamLab Borderless). Coordenadas OSM.",
+        "hours": null,
+        "url": null,
+        "priority": "media",
+        "day": null,
+        "marker-color": "#27ae60",
+        "marker-symbol": "park"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          139.70901,
+          35.73017
+        ]
+      },
+      "properties": {
+        "name": "Parque Ikebukuro Nishiguchi (Global Ring, fuente)",
+        "category": "actividad",
+        "city": "Tokio",
+        "area": "Ikebukuro (oeste)",
+        "station": "Ikebukuro",
+        "notes": "Plaza del Global Ring con gran FUENTE de chorros a ras de suelo que refresca la plaza. Cerca, el Parque Minami-Ikebukuro (cesped y terrazas a la sombra) y Sunshine City (Pokemon Center) para el calor. Coordenadas OSM.",
+        "hours": null,
+        "url": null,
+        "priority": "media",
+        "day": null,
+        "marker-color": "#27ae60",
+        "marker-symbol": "park"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          139.68927,
+          35.69038
+        ]
+      },
+      "properties": {
+        "name": "Parque Shinjuku Chuo (Jabujabu-ike)",
+        "category": "actividad",
+        "city": "Tokio",
+        "area": "Shinjuku (tras el Tōchō)",
+        "station": "Tochomae / Shinjuku",
+        "notes": "Parque detras de los rascacielos del Gobierno Metropolitano; en verano abre 'Jabujabu-ike', zona GRATIS con cascadas suaves y piscinas poco profundas para ninos de primaria. Coordenadas OSM.",
+        "hours": null,
+        "url": null,
+        "priority": "media",
+        "day": null,
+        "marker-color": "#27ae60",
+        "marker-symbol": "park"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          139.70193,
+          35.66196
+        ]
+      },
+      "properties": {
+        "name": "Miyashita Park (azotea, niebla)",
+        "category": "actividad",
+        "city": "Tokio",
+        "area": "entre Shibuya y Harajuku",
+        "station": "Shibuya",
+        "notes": "Parque en AZOTEA entre Shibuya y Harajuku con cesped y fuentes de NIEBLA pulverizada (mist) para bajar la temperatura. Al lado, el paseo Shibuya Stream junto a un canal con terrazas a la sombra. Coordenadas OSM.",
+        "hours": null,
+        "url": null,
+        "priority": "media",
+        "day": null,
+        "marker-color": "#27ae60",
+        "marker-symbol": "park"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          139.76945,
+          35.69772
+        ]
+      },
+      "properties": {
+        "name": "Parque Sakuma + mAAch ecute (Akihabara/río)",
+        "category": "visita",
+        "city": "Tokio",
+        "area": "Akihabara (junto al río Kanda)",
+        "station": "Akihabara / Ochanomizu",
+        "notes": "Refresco cerca de Akihabara: el pequeno Parque Sakuma (sombra de barrio) y el complejo mAAch ecute Kanda Manseibashi, antiguo viaducto de ladrillo junto al rio Kanda con TERRAZAS frescas sobre el agua. Coordenadas OSM.",
+        "hours": null,
+        "url": null,
+        "priority": "media",
+        "day": null,
+        "marker-color": "#27ae60",
+        "marker-symbol": "park"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          139.88298,
+          35.75923
+        ]
+      },
+      "properties": {
+        "name": "Yagiri no Watashi + Parque Shibamata (río Edo)",
+        "category": "actividad",
+        "city": "Tokio",
+        "area": "Shibamata (orilla del río Edo)",
+        "station": "Shibamata",
+        "notes": "Parque de Shibamata pegado al rio Edo: alli sale el 'Yagiri no Watashi', la ultima BARCA de remos tradicional que cruza el rio Edo, paseo corto y muy fresco con ninos. Combina con el dia de Shibamata. Coordenadas OSM.",
+        "hours": null,
+        "url": null,
+        "priority": "media",
+        "day": null,
+        "marker-color": "#27ae60",
+        "marker-symbol": "park"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          139.86942,
+          35.78784
+        ]
+      },
+      "properties": {
+        "name": "Parque Mizumoto (canales y arroyos)",
+        "category": "actividad",
+        "city": "Tokio",
+        "area": "Katsushika (NE, ribera)",
+        "station": "bus desde Shibamata/Kanamachi",
+        "notes": "El mayor parque ribereno de Tokio: canales sombreados, pasarelas de madera sobre el agua y arroyos donde los ninos locales juegan con redes buscando pececillos y cangrejos en julio. A pocos min en bus de Shibamata. Coordenadas OSM. (Las zonas de chapoteo con chorros se llaman 'jabujabu-ike'.)",
+        "hours": null,
+        "url": null,
+        "priority": "media",
+        "day": null,
+        "marker-color": "#27ae60",
+        "marker-symbol": "park"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          139.66203,
+          35.71654
+        ]
+      },
+      "properties": {
+        "name": "Parque Heiwa-no-Mori (zona acuática, Nakano)",
+        "category": "actividad",
+        "city": "Tokio",
+        "area": "Nakano (10 min de Nakano Broadway)",
+        "station": "Nakano / Numabukuro",
+        "notes": "Parque a 10 min a pie de Nakano Broadway; en julio abre su zona acuatica GRATIS ('jabujabu-ike') con laminas de agua limpia y un circuito de obstaculos de madera. Buen contrapunto al dia otaku de interior. Coordenadas OSM.",
+        "hours": null,
+        "url": null,
+        "priority": "media",
+        "day": null,
+        "marker-color": "#27ae60",
+        "marker-symbol": "park"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          139.45036,
+          35.91325
+        ]
+      },
+      "properties": {
+        "name": "Kawagoe Aquatic Park (parque acuático)",
+        "category": "actividad",
+        "city": "Tokio",
+        "area": "Kawagoe (afueras)",
+        "station": "Kawagoe",
+        "notes": "Gran parque acuatico municipal en las afueras de Kawagoe: piscinas de OLAS, rio lento y TOBOGANES a precio economico. Abre a mediados de julio. Opcion de tarde del dia de Kawagoe. Coordenadas OSM.",
+        "hours": null,
+        "url": null,
+        "priority": "media",
+        "day": null,
+        "marker-color": "#27ae60",
+        "marker-symbol": "park"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          139.7314,
+          35.5317
+        ]
+      },
+      "properties": {
+        "name": "Parque Kawasaki Daishi (juegos de agua)",
+        "category": "actividad",
+        "city": "Tokio",
+        "area": "Kawasaki-ku (junto al templo Kawasaki Daishi)",
+        "station": "Kawasakidaishi",
+        "notes": "Parque junto al templo Kawasaki Daishi con gran zona de JUEGOS DE AGUA ('jabujabu-ike') y arroyos poco profundos, muy popular entre las familias en verano. NOTA: esta en Kawasaki-ku (este), lejos del Museo Doraemon (Tama-ku); seria otra zona de Kawasaki. Coordenadas OSM.",
+        "hours": null,
+        "url": null,
+        "priority": "media",
+        "day": null,
+        "marker-color": "#27ae60",
+        "marker-symbol": "park"
       }
     }
   ]
