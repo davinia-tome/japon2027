@@ -363,63 +363,68 @@
     {
       "d": 9,
       "fecha": "lun 19 jul",
-      "ciudad": "Kioto → Iga",
-      "titulo": "Kioto → Iga: casa ninja y noche en Iga",
-      "alojamiento": "Route Inn Grantia Wakuranoyado Iga-Ueno-jō-mae (113 €)",
+      "ciudad": "Kioto → Nagoya",
+      "titulo": "Kioto → Nagoya (directo) + base en Nagoya",
+      "alojamiento": "The b Nagoya — Sakae (19–23 jul · AMPLIAR a 4 noches)",
       "items": [
         {
-          "n": "Check-out en Kioto + 🚄 Kioto → Iga (~2 h, Kintetsu)",
+          "n": "Check-out en Kioto + 🚄 Kioto → Nagoya (~40 min, shinkansen)",
           "h": "mañana"
         },
         {
-          "n": "Iga-ryū Ninja Museum (casa ninja, show de armas, lanzar shuriken)",
-          "a": "Ueno Park, Iga",
-          "h": "confirmar horario de shows",
+          "n": "Tarde en Nagoya: Hisaya Odori Park (Sakae) o Kinjōfuto (SCMaglev & Railway Park / Legoland, ❄️)",
+          "a": "Nagoya",
           "kids": true
-        },
-        {
-          "n": "Noche en Iga (Route Inn Grantia Iga-Ueno)",
-          "a": "Iga"
         }
       ],
-      "mediodia": "Viaje Kioto→Iga a mediodía (tren con AC); la casa ninja y los shows son bajo techo, buen refugio del calor por la tarde.",
+      "mediodia": "Trayecto corto en shinkansen con AC; por la tarde, plan a cubierto/parque en Nagoya (SCMaglev Railway Park o Science Museum si aprieta el calor).",
       "pts": [
         {
-          "n": "Iga-ryu Ninja Museum",
-          "lat": 34.77161,
-          "lng": 136.12919
+          "n": "Hisaya Odori Park (césped y juegos, Sakae)",
+          "lat": 35.16737,
+          "lng": 136.90883
         },
         {
-          "n": "Route Inn Grantia Wakuranoyado Iga-Ueno-jo-mae (RESERVADO)",
-          "lat": 34.76706,
-          "lng": 136.12436
+          "n": "Nagoya City Science Museum",
+          "lat": 35.16524,
+          "lng": 136.8986
+        },
+        {
+          "n": "The b Nagoya (RESERVADO)",
+          "lat": 35.16681,
+          "lng": 136.90987
         }
       ]
     },
     {
       "d": 10,
       "fecha": "mar 20 jul",
-      "ciudad": "Iga → Nagoya",
-      "titulo": "🏯 Sumo de Nagoya",
-      "alojamiento": "The b Nagoya — Sakae (57 €)",
+      "ciudad": "Nagoya",
+      "titulo": "🏯 Sumo de Nagoya (excursión 1)",
+      "alojamiento": "The b Nagoya — Sakae (19–23 jul · AMPLIAR a 4 noches)",
       "items": [
         {
-          "n": "Mañana: castillo de Iga-Ueno (paseo corto) + 🚄 a Nagoya",
-          "h": "mañana"
+          "n": "Mañana: SCMaglev & Railway Park (Kinjōfuto) o Nagoya City Science Museum (planetario, ❄️)",
+          "a": "Nagoya",
+          "kids": true
         },
         {
-          "n": "Sumo de Nagoya (entrada anticipada: sumo.pia.jp)",
+          "n": "Sumo de Nagoya — Makuuchi ~15:30–18:00 (entradas desde 15 may, sumo.pia.jp)",
           "a": "IG Arena",
-          "h": "Makuuchi ~15:30–18:00",
           "kids": true
         }
       ],
-      "mediodia": "Tren Iga→Nagoya con AC; el sumo (desde 15:30) es en pabellón con AC: plan ideal para la tarde.",
+      "mediodia": "Museos cubiertos (❄️) por la mañana; el sumo es en pabellón con AC por la tarde: plan ideal para el calor.",
       "pts": [
         {
           "n": "Torneo de sumo de Nagoya (Nagoya Basho)",
           "lat": 35.1844,
           "lng": 136.8967
+        },
+        {
+          "n": "Nagoya City Science Museum",
+          "lat": 35.16524,
+          "lng": 136.8986
         },
         {
           "n": "The b Nagoya (RESERVADO)",
@@ -431,22 +436,29 @@
     {
       "d": 11,
       "fecha": "mié 21 jul",
-      "ciudad": "Nagoya → onsen",
-      "titulo": "Kinjōfuto + traslado onsen",
-      "alojamiento": "Onsen — POR CONFIRMAR (Izu/Gero)",
+      "ciudad": "Nagoya",
+      "titulo": "💦 Nagashima: parque acuático (excursión 2)",
+      "alojamiento": "The b Nagoya — Sakae (19–23 jul · AMPLIAR a 4 noches)",
       "items": [
         {
-          "n": "Kinjōfuto: SCMaglev & Railway Park y/o Legoland (❄️)",
-          "a": "Kinjōfuto (Aonami)",
+          "n": "Excursión a Nagashima (~30 min en bus): Jumbo Seawater Park + Nagashima Spa Land (atracciones) y onsen",
+          "a": "Kuwana (Mie)",
+          "h": "día completo",
           "kids": true
-        },
-        {
-          "n": "🚄 Traslado a la parada de onsen (por confirmar)",
-          "h": "tarde"
         }
       ],
-      "mediodia": "SCMaglev & Railway Park (museo cubierto ❄️) a mediodía; después, traslado en tren.",
+      "mediodia": "Día de agua: el parque acuático (Jumbo Seawater Park) es el refugio del calor; hidratación y crema de sol.",
       "pts": [
+        {
+          "n": "Jumbo Seawater Park (parque acuático gigante)",
+          "lat": 35.02921,
+          "lng": 136.72823
+        },
+        {
+          "n": "Nagashima Onsen / Nagashima Spa Land",
+          "lat": 35.03067,
+          "lng": 136.73334
+        },
         {
           "n": "The b Nagoya (RESERVADO)",
           "lat": 35.16681,
@@ -457,16 +469,37 @@
     {
       "d": 12,
       "fecha": "jue 22 jul",
-      "ciudad": "Onsen (por confirmar)",
-      "titulo": "Día de onsen y naturaleza",
-      "alojamiento": "Onsen — POR CONFIRMAR",
+      "ciudad": "Nagoya",
+      "titulo": "🥷 Iga: los ninjas (excursión 3)",
+      "alojamiento": "The b Nagoya — Sakae (19–23 jul · AMPLIAR a 4 noches)",
       "items": [
         {
-          "n": "Descanso / onsen / naturaleza (alivio del calor a mitad de viaje)"
+          "n": "🚄 Nagoya → Iga (~1,5 h, Kintetsu)",
+          "h": "mañana"
+        },
+        {
+          "n": "Iga-ryū Ninja Museum (casa ninja, show de armas, lanzar shuriken) + castillo de Iga-Ueno",
+          "a": "Ueno Park, Iga",
+          "kids": true
+        },
+        {
+          "n": "Vuelta a Nagoya por la tarde-noche",
+          "h": "tarde"
         }
       ],
-      "mediodia": "Día de onsen y naturaleza (zona de montaña, más fresca): baño y descanso en el ryokan.",
-      "pts": []
+      "mediodia": "Trenes con AC; la casa ninja y los shows son bajo techo (buen refugio a mediodía).",
+      "pts": [
+        {
+          "n": "Iga-ryu Ninja Museum",
+          "lat": 34.77161,
+          "lng": 136.12919
+        },
+        {
+          "n": "The b Nagoya (RESERVADO)",
+          "lat": 35.16681,
+          "lng": 136.90987
+        }
+      ]
     },
     {
       "d": 13,
@@ -476,7 +509,7 @@
       "alojamiento": "Louis Stage Iriya — Iriya, Taitō-ku (1.262 €)",
       "items": [
         {
-          "n": "Mañana de onsen + 🚄 a Tokio",
+          "n": "Mañana en Nagoya + 🚄 Nagoya → Tokio (~1h40, shinkansen)",
           "h": "mediodía"
         },
         {
