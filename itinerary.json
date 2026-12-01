@@ -91,17 +91,17 @@
       "d": 3,
       "fecha": "mar 13 jul",
       "ciudad": "Osaka",
-      "titulo": "Universal Studios Japan 🎢",
+      "titulo": "Universal Studios Japan 🎢 (día 1)",
       "alojamiento": "Sanmi Tsutenkaku 502",
       "items": [
         {
-          "n": "USJ — día completo (entrada con fecha)",
+          "n": "USJ — día 1 (Super Nintendo World, Harry Potter, Minions...)",
           "a": "Universal-City (JR Yumesaki)",
           "h": "~08:30/09:00–21:00/22:00",
           "kids": true
         }
       ],
-      "mediodia": "USJ: a las horas punta de calor, atracciones y shows BAJO TECHO, comer en restaurante con AC e hidratar bien.",
+      "mediodia": "USJ: a las horas de más calor, atracciones y shows BAJO TECHO, comer en restaurante con AC e hidratar bien. Entrada con fecha + Express Pass si queréis evitar colas.",
       "pts": [
         {
           "n": "Universal Studios Japan (USJ)",
@@ -114,21 +114,44 @@
       "d": 4,
       "fecha": "mié 14 jul",
       "ciudad": "Osaka",
-      "titulo": "Nara (excursión) + tarde floja",
+      "titulo": "Universal Studios Japan 🎢 (día 2)",
       "alojamiento": "Sanmi Tsutenkaku 502",
       "items": [
         {
-          "n": "Nara muy temprano: ciervos + Tōdai-ji + Kasuga Taisha",
-          "a": "Nara (~45 min, Kintetsu/JR)",
-          "kids": true
-        },
-        {
-          "n": "Vuelta a mediodía — descanso en el hotel (con AC). Opción de agua: Spa World (piscinas), al lado de la base",
-          "h": "tarde",
+          "n": "USJ — día 2 (repetir favoritos y lo que quedó pendiente)",
+          "a": "Universal-City (JR Yumesaki)",
+          "h": "~08:30/09:00–21:00/22:00",
           "kids": true
         }
       ],
-      "mediodia": "Vuelta a Osaka a descansar en el hotel (con AC) — el hotel NO tiene piscina; si queréis agua, Spa World (zona de piscinas) está junto a la base en Shinsekai. Nara se hace a primera hora.",
+      "mediodia": "Segundo día de USJ: aprovechad para lo que faltó; a mediodía, zonas cubiertas/espectáculos con AC e hidratación. Por la noche, vuelta a Shinsekai.",
+      "pts": [
+        {
+          "n": "Universal Studios Japan (USJ)",
+          "lat": 34.6654,
+          "lng": 135.4323
+        }
+      ]
+    },
+    {
+      "d": 5,
+      "fecha": "jue 15 jul",
+      "ciudad": "Osaka → Kioto",
+      "titulo": "Nara (ciervos) + traslado a Kioto",
+      "alojamiento": "Kioto — Mibu-Amagaike 35-53 (Nakagyō-ku)",
+      "items": [
+        {
+          "n": "Nara muy temprano: ciervos + Tōdai-ji (Gran Buda) + Kasuga Taisha",
+          "a": "Nara",
+          "h": "ir a primera hora",
+          "kids": true
+        },
+        {
+          "n": "🚄 Nara → Kioto por la tarde (Kintetsu). Maletas por consigna/envío (takkyubin) Osaka→Kioto para ir ligeros",
+          "h": "tarde"
+        }
+      ],
+      "mediodia": "Nara a primera hora (sombra del parque con los ciervos); a mediodía, de camino/tren con AC hacia Kioto. (El Cup Noodles Museum y Minoo quedan como comodín en el mapa.)",
       "pts": [
         {
           "n": "Nara (Parque de Nara)",
@@ -144,48 +167,6 @@
           "n": "Naramachi (barrio antiguo)",
           "lat": 34.678,
           "lng": 135.829
-        },
-        {
-          "n": "Spa World (parque acuático cubierto + onsen)",
-          "lat": 34.65017,
-          "lng": 135.50557
-        }
-      ]
-    },
-    {
-      "d": 5,
-      "fecha": "jue 15 jul",
-      "ciudad": "Osaka → Kioto",
-      "titulo": "Norte de Osaka + traslado",
-      "alojamiento": "Kioto — Mibu-Amagaike 35-53 (Nakagyō-ku)",
-      "items": [
-        {
-          "n": "Cup Noodles Museum Ikeda (haz tu cup noodle) o Minoo (Katsuo-ji + cascada)",
-          "a": "norte de Osaka (Hankyu)",
-          "h": "Ikeda 09:30–16:30 (cierra martes)",
-          "kids": true
-        },
-        {
-          "n": "🚄 Traslado a Kioto (opción: Kyo-train Garaku si circula)",
-          "h": "mediodía"
-        }
-      ],
-      "mediodia": "Valle de Minoo (sombra y agua, más fresco) y Cup Noodles Museum (cubierto); traslado a Kioto en tren con AC.",
-      "pts": [
-        {
-          "n": "Templo Katsuo-ji (templo de los darumas)",
-          "lat": 34.8614,
-          "lng": 135.5035
-        },
-        {
-          "n": "Cup Noodles Museum Osaka Ikeda (haz tu cup noodle)",
-          "lat": 34.8211,
-          "lng": 135.4288
-        },
-        {
-          "n": "Cascada de Minoo (Minoo Falls)",
-          "lat": 34.8538,
-          "lng": 135.4718
         },
         {
           "n": "Alojamiento Kioto (Mibu, Nakagyo-ku - RESERVA cancelable)",
