@@ -823,7 +823,7 @@
           "a": "Yotsugi/Shin-Koiwa (Katsushika)"
         },
         {
-          "n": "Shibamata: Taishakuten, Yamamoto-tei, museo Tora-san, calle de dulces",
+          "n": "Shibamata: Taishakuten, Yamamoto-tei, calle de dulces",
           "a": "Shibamata"
         }
       ],
@@ -853,11 +853,6 @@
           "n": "Yamamoto-tei (casa de te y jardin)",
           "lat": 35.7585,
           "lng": 139.8808
-        },
-        {
-          "n": "Museo Tora-san (Katsushika Shibamata)",
-          "lat": 35.7591,
-          "lng": 139.8799
         },
         {
           "n": "Yotsugi (ruta de estatuas de Oliver y Benji / Captain Tsubasa)",
@@ -915,17 +910,27 @@
       "d": 19,
       "fecha": "jue 29 jul",
       "ciudad": "Tokio",
-      "titulo": "🚃 Kawasaki: Museo de Doraemon",
+      "titulo": "🚃 Excursión a Kawasaki (museos)",
       "alojamiento": "Louis Stage Iriya — Iriya, Taitō-ku (1.262 €)",
       "items": [
         {
           "n": "Museo Fujiko F. Fujio (Doraemon, reserva de hora)",
           "a": "Mukōgaoka-Yūen",
           "h": "10:00–18:00 (cierra martes)"
+        },
+        {
+          "n": "Nihon Minka-en (casas tradicionales al aire libre)",
+          "a": "Ikuta Ryokuchi",
+          "h": "09:30–17:00 (cierra lunes)"
         }
       ],
-      "mediodia": "Reservar la franja del Museo Fujiko F. Fujio (Doraemon, cubierto ❄️) para el mediodía; es un día más corto, buena tarde para volver a descansar.",
+      "mediodia": "Reservar la franja del Museo Fujiko F. Fujio (Doraemon, cubierto ❄️) para el mediodía; el Minka-en (aire libre), por la mañana.",
       "pts": [
+        {
+          "n": "Nihon Minka-en (museo al aire libre)",
+          "lat": 35.6133,
+          "lng": 139.5531
+        },
         {
           "n": "Museo Fujiko F. Fujio (Doraemon)",
           "lat": 35.609,

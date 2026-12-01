@@ -16,11 +16,11 @@ Estacion: Mukogaoka-Yuen (linea Odakyu Odawara) + lanzadera/paseo
 Horario: 10:00-18:00 (ultima entrada 17:00). Cierra martes, salvo 20 jul-3 sep (abre a diario). Requiere reserva previa con hora.
 Museo dedicado al autor de Doraemon. Direccion: 2-8-1 Nagao, Tama-ku, Kawasaki, Kanagawa 214-0023. REQUIERE entrada con fecha y hora compradas por adelantado (venta en Lawson). Muy cerca de Nihon Minka-en / Ikuta Ryokuchi: candidatos a combinar el mismo dia. Lanzadera desde estacion Mukogaoka-Yuen (Odakyu). Coordenadas aproximadas derivadas de la direccion.
 https://fujiko-museum.com/</description><styleUrl>#s_museo</styleUrl><Point><coordinates>139.5622,35.609,0</coordinates></Point></Placemark>
-<Placemark><name>Museo Tora-san (Katsushika Shibamata)</name><description>Ciudad: Tokio
-Zona: Shibamata, Katsushika-ku
-Estacion: Shibamata (linea Keisei Kanamachi)
-Horario: 09:00-17:00 (ultima entrada 16:30). Cierra el 3er martes del mes (20 jul 2027).
-Museo dedicado a la saga de cine &#x27;Otoko wa Tsurai yo&#x27; (Tora-san), con sets recreados. Junto al rio Edogawa, al lado de Yamamoto-tei (y del Museo Yamada Yoji). Cierra el recorrido de Shibamata. Coordenadas aproximadas.</description><styleUrl>#s_museo</styleUrl><Point><coordinates>139.8799,35.7591,0</coordinates></Point></Placemark>
+<Placemark><name>Nihon Minka-en (museo al aire libre)</name><description>Ciudad: Tokio
+Zona: Ikuta Ryokuchi (Kawasaki)
+Estacion: Mukogaoka-Yuen (Odakyu)
+Horario: 09:30-17:00 (ultima entrada 16:30); cierra lunes
+Museo al aire libre de casas tradicionales japonesas (minka) reubicadas de todo el pais, dentro del parque Ikuta Ryokuchi. Granjas con techo de paja, casas de pueblo y talleres; a veces hay demostraciones de oficios. Combina con el Museo de Doraemon (al lado). Coordenadas OSM.</description><styleUrl>#s_museo</styleUrl><Point><coordinates>139.5531,35.6133,0</coordinates></Point></Placemark>
 </Folder>
 <Folder><name>visita (88)</name>
 <Placemark><name>Barrio de Shibamata</name><description>Ciudad: Tokio

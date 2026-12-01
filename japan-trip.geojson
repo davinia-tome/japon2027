@@ -175,30 +175,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          139.8799,
-          35.7591
-        ]
-      },
-      "properties": {
-        "name": "Museo Tora-san (Katsushika Shibamata)",
-        "category": "museo",
-        "city": "Tokio",
-        "area": "Shibamata, Katsushika-ku",
-        "station": "Shibamata (linea Keisei Kanamachi)",
-        "notes": "Museo dedicado a la saga de cine 'Otoko wa Tsurai yo' (Tora-san), con sets recreados. Junto al rio Edogawa, al lado de Yamamoto-tei (y del Museo Yamada Yoji). Cierra el recorrido de Shibamata. Coordenadas aproximadas.",
-        "hours": "09:00-17:00 (ultima entrada 16:30). Cierra el 3er martes del mes (20 jul 2027).",
-        "url": null,
-        "priority": "media",
-        "day": null,
-        "marker-color": "#f1c40f",
-        "marker-symbol": "museum"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           139.7967,
           35.7148
         ]
@@ -5520,6 +5496,30 @@
         "day": null,
         "marker-color": "#e74c3c",
         "marker-symbol": "restaurant"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          139.5531,
+          35.6133
+        ]
+      },
+      "properties": {
+        "name": "Nihon Minka-en (museo al aire libre)",
+        "category": "museo",
+        "city": "Tokio",
+        "area": "Ikuta Ryokuchi (Kawasaki)",
+        "station": "Mukogaoka-Yuen (Odakyu)",
+        "notes": "Museo al aire libre de casas tradicionales japonesas (minka) reubicadas de todo el pais, dentro del parque Ikuta Ryokuchi. Granjas con techo de paja, casas de pueblo y talleres; a veces hay demostraciones de oficios. Combina con el Museo de Doraemon (al lado). Coordenadas OSM.",
+        "hours": "09:30-17:00 (ultima entrada 16:30); cierra lunes",
+        "url": null,
+        "priority": "media",
+        "day": null,
+        "marker-color": "#0fc3f1",
+        "marker-symbol": "museum"
       }
     }
   ]
