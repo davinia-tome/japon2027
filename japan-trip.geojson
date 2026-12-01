@@ -5191,8 +5191,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          133.90206,
-          34.24112
+          135.7625,
+          35.121
         ]
       },
       "properties": {
@@ -5201,7 +5201,7 @@
         "city": "Kioto",
         "area": "Kibune (norte, Eizan)",
         "station": "Kibune-guchi (Eizan)",
-        "notes": "Experiencia de verano: comer en plataformas (kawadoko) suspendidas SOBRE EL RIO en Kibune, con el agua corriendo debajo (muy fresco). Reservar; suele ser a mediodia. Encaja con el dia de Kibune. Coordenadas OSM.",
+        "notes": "Experiencia de verano: comer en plataformas (kawadoko) suspendidas SOBRE EL RIO en Kibune, con el agua corriendo debajo (muy fresco). Reservar; suele ser a mediodia. Encaja con el dia de Kibune. Coordenadas ancladas a Kibune (el geocodificador habia devuelto por error un lugar de Kagawa); pasar enlace para fijar el restaurante concreto.",
         "hours": null,
         "url": null,
         "priority": "media",
