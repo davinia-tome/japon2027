@@ -364,7 +364,7 @@
       "d": 9,
       "fecha": "lun 19 jul",
       "ciudad": "Kioto → Nagoya",
-      "titulo": "Kioto → Nagoya (directo) + base en Nagoya",
+      "titulo": "Kioto → Nagoya + 🏯 Sumo (tarde)",
       "alojamiento": "The b Nagoya — Sakae (19–23 jul · AMPLIAR a 4 noches)",
       "items": [
         {
@@ -372,44 +372,12 @@
           "h": "mañana"
         },
         {
-          "n": "Tarde en Nagoya: Hisaya Odori Park (Sakae) o Legoland (Kinjōfuto)",
-          "a": "Nagoya",
-          "kids": true
-        }
-      ],
-      "mediodia": "Trayecto corto en shinkansen con AC; por la tarde, parque (Hisaya Odori) o Legoland en Kinjōfuto.",
-      "pts": [
-        {
-          "n": "Hisaya Odori Park (césped y juegos, Sakae)",
-          "lat": 35.16737,
-          "lng": 136.90883
-        },
-        {
-          "n": "The b Nagoya (RESERVADO)",
-          "lat": 35.16681,
-          "lng": 136.90987
-        }
-      ]
-    },
-    {
-      "d": 10,
-      "fecha": "mar 20 jul",
-      "ciudad": "Nagoya",
-      "titulo": "🏯 Sumo de Nagoya (excursión 1)",
-      "alojamiento": "The b Nagoya — Sakae (19–23 jul · AMPLIAR a 4 noches)",
-      "items": [
-        {
-          "n": "Mañana: Legoland (Kinjōfuto) o paseo por Sakae / Hisaya Odori Park",
-          "a": "Nagoya",
-          "kids": true
-        },
-        {
           "n": "Sumo de Nagoya — Makuuchi ~15:30–18:00 (entradas desde 15 may, sumo.pia.jp)",
           "a": "IG Arena",
           "kids": true
         }
       ],
-      "mediodia": "Mañana en Nagoya (Legoland/parque); el sumo es en pabellón con AC por la tarde: plan ideal para el calor.",
+      "mediodia": "Trayecto corto en shinkansen con AC a mediodía; el sumo es en pabellón con AC por la tarde: plan ideal para el calor del primer día en Nagoya.",
       "pts": [
         {
           "n": "Torneo de sumo de Nagoya (Nagoya Basho)",
@@ -424,10 +392,10 @@
       ]
     },
     {
-      "d": 11,
-      "fecha": "mié 21 jul",
+      "d": 10,
+      "fecha": "mar 20 jul",
       "ciudad": "Nagoya",
-      "titulo": "💦 Nagashima: parque acuático (excursión 2)",
+      "titulo": "💦 Nagashima: parque acuático (excursión)",
       "alojamiento": "The b Nagoya — Sakae (19–23 jul · AMPLIAR a 4 noches)",
       "items": [
         {
@@ -457,10 +425,10 @@
       ]
     },
     {
-      "d": 12,
-      "fecha": "jue 22 jul",
+      "d": 11,
+      "fecha": "mié 21 jul",
       "ciudad": "Nagoya",
-      "titulo": "🥷 Iga: los ninjas (excursión 3)",
+      "titulo": "🥷 Iga: los ninjas (excursión)",
       "alojamiento": "The b Nagoya — Sakae (19–23 jul · AMPLIAR a 4 noches)",
       "items": [
         {
@@ -483,6 +451,33 @@
           "n": "Iga-ryu Ninja Museum",
           "lat": 34.77161,
           "lng": 136.12919
+        },
+        {
+          "n": "The b Nagoya (RESERVADO)",
+          "lat": 35.16681,
+          "lng": 136.90987
+        }
+      ]
+    },
+    {
+      "d": 12,
+      "fecha": "jue 22 jul",
+      "ciudad": "Nagoya",
+      "titulo": "Día libre en Nagoya (flexible)",
+      "alojamiento": "The b Nagoya — Sakae (19–23 jul · AMPLIAR a 4 noches)",
+      "items": [
+        {
+          "n": "Día a elegir: descanso, repetir Nagashima, o Nagoya ciudad (Hisaya Odori Park / Legoland / Sakae)",
+          "a": "Nagoya",
+          "kids": true
+        }
+      ],
+      "mediodia": "Día colchón antes de Tokio: piscina/parque o descanso; si hace mucho calor, Legoland o volver a Nagashima.",
+      "pts": [
+        {
+          "n": "Hisaya Odori Park (césped y juegos, Sakae)",
+          "lat": 35.16737,
+          "lng": 136.90883
         },
         {
           "n": "The b Nagoya (RESERVADO)",
