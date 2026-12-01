@@ -471,10 +471,10 @@
       document.getElementById('g-reset').addEventListener('click', () => {
         if (confirm('¿Restaurar los gastos iniciales? Se perderán tus cambios.')) {
           localStorage.removeItem(GKEY);
-          fetch('gastos.json').then(r => r.json()).then(initGastos);
+          fetch('gastos.json?v=' + Date.now()).then(r => r.json()).then(initGastos);
         }
       });
-      fetch('gastos.json').then(r => r.json()).then(initGastos)
+      fetch('gastos.json?v=' + Date.now()).then(r => r.json()).then(initGastos)
         .catch(e => { const t = document.getElementById('gastos-tabla'); if (t) t.innerHTML = `<p class="text-slate-400 text-sm">No se pudieron cargar los gastos: ${e}</p>`; });
 
       function renderTramites(data) {
@@ -535,7 +535,7 @@
         updateProgress();
       }
 
-      fetch('tramites.json')
+      fetch('tramites.json?v=' + Date.now())
         .then(r => r.json())
         .then(renderTramites)
         .catch(e => {
@@ -668,7 +668,7 @@
         });
       }
 
-      fetch('itinerary.json')
+      fetch('itinerary.json?v=' + Date.now())
         .then(r => r.json())
         .then(data => { renderItinerary(data); renderCalendario(data); })
         .catch(e => {
@@ -676,7 +676,7 @@
           if (el) el.innerHTML = `<p class="text-slate-400 text-sm">Itinerario no disponible: ${e}</p>`;
         });
 
-      fetch('japan-trip.geojson')
+      fetch('japan-trip.geojson?v=' + Date.now())
         .then(r => r.json())
         .then(data => {
           const feats = data.features || [];
