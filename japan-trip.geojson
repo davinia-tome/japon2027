@@ -6121,6 +6121,174 @@
         "marker-color": "#e67e22",
         "marker-symbol": "star"
       }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          135.67776,
+          35.01287
+        ]
+      },
+      "properties": {
+        "name": "Río Katsura - orilla del Togetsukyo (pies al agua + barcas)",
+        "category": "actividad",
+        "city": "Kioto",
+        "area": "Arashiyama (oeste)",
+        "station": "Arashiyama (Randen/Hankyu/JR)",
+        "notes": "Orilla amplia y poco profunda del rio Katsura junto al puente Togetsukyo: quitarse los zapatos y mojar los pies en agua limpia, o alquilar una barca de remos a la sombra. Refugio de agua de la zona de Arashiyama/Sagano (ir a primera hora). Coordenadas OSM.",
+        "hours": null,
+        "url": null,
+        "priority": "media",
+        "day": null,
+        "marker-color": "#27ae60",
+        "marker-symbol": "park"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          135.71506,
+          35.01024
+        ]
+      },
+      "properties": {
+        "name": "Ashiyu estación Randen Arashiyama (baño de pies)",
+        "category": "actividad",
+        "city": "Kioto",
+        "area": "Arashiyama (andén Randen)",
+        "station": "Arashiyama (Randen)",
+        "notes": "Bano de pies TERMAL (ashiyu) en el propio anden de la estacion Randen de Arashiyama: para descansar los pies antes de volver. Economico (pequena tarifa). Coordenadas OSM.",
+        "hours": null,
+        "url": null,
+        "priority": "media",
+        "day": null,
+        "marker-color": "#27ae60",
+        "marker-symbol": "park"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          135.74121,
+          34.98175
+        ]
+      },
+      "properties": {
+        "name": "Tō-ji (pagoda de 5 pisos)",
+        "category": "visita",
+        "city": "Kioto",
+        "area": "Sur (cerca de Kyoto Station)",
+        "station": "Toji (Kintetsu) / Kyoto Station",
+        "notes": "Templo con la PAGODA de madera de cinco pisos mas alta de Japon (55 m), Patrimonio de la Humanidad. Cerca de la estacion de Kioto. Mercadillo el dia 21 de cada mes. Coordenadas OSM.",
+        "hours": null,
+        "url": null,
+        "priority": "media",
+        "day": null,
+        "marker-color": "#bc1a1a",
+        "marker-symbol": "religious-shinto"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          135.7427,
+          34.98649
+        ]
+      },
+      "properties": {
+        "name": "Museo del Ferrocarril de Kioto",
+        "category": "museo",
+        "city": "Kioto",
+        "area": "Sur (junto a Umekoji)",
+        "station": "Umekoji-Kyotonishi / Kyoto Station",
+        "notes": "Museo del tren (vapor, shinkansen, simuladores, mesa gigante de maquetas) CUBIERTO: encanta a los ninos y buen refugio del calor. Pegado al Parque Umekoji. De pago. Coordenadas OSM.",
+        "hours": null,
+        "url": null,
+        "priority": "media",
+        "day": null,
+        "marker-color": "#0fc3f1",
+        "marker-symbol": "museum"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          135.76557,
+          35.00502
+        ]
+      },
+      "properties": {
+        "name": "Mercado Nishiki (Nishiki Ichiba)",
+        "category": "visita",
+        "city": "Kioto",
+        "area": "Centro (Nakagyo)",
+        "station": "Shijo / Karasuma",
+        "notes": "'La cocina de Kioto': calle de mercado cubierta con puestos de comida callejera, dulces y snacks para picar. Entretenido y a la sombra; en el centro, junto a Teramachi/Shijo. Coordenadas OSM.",
+        "hours": null,
+        "url": null,
+        "priority": "media",
+        "day": null,
+        "marker-color": "#bc1a1a",
+        "marker-symbol": "religious-shinto"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          135.77172,
+          35.00904
+        ]
+      },
+      "properties": {
+        "name": "Río Kamo - orillas de Sanjo/Shijo (refresco al atardecer)",
+        "category": "actividad",
+        "city": "Kioto",
+        "area": "Centro (junto a Pontocho/Gion)",
+        "station": "Sanjo / Gion-Shijo",
+        "notes": "El rio Kamo a la altura de los puentes Sanjo/Shijo: paseo de cesped en la orilla, agua cristalina hasta los tobillos, punto de encuentro de familias locales al ATARDECER para refrescarse con la brisa. Junto a Pontocho y Gion. Coordenadas OSM.",
+        "hours": null,
+        "url": null,
+        "priority": "media",
+        "day": null,
+        "marker-color": "#27ae60",
+        "marker-symbol": "park"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          135.77245,
+          35.03699
+        ]
+      },
+      "properties": {
+        "name": "Santuario Shimogamo (Tadasu no Mori)",
+        "category": "visita",
+        "city": "Kioto",
+        "area": "Norte (bosque Tadasu no Mori)",
+        "station": "Demachiyanagi",
+        "notes": "Santuario Patrimonio de la Humanidad dentro del bosque Tadasu no Mori: paseo arbolado varios grados MAS FRESCO que la ciudad. Al salir al sur se llega al Delta de Demachiyanagi (piedras-tortuga). Dentro esta el Kawai-jinja. Coordenadas OSM.",
+        "hours": null,
+        "url": null,
+        "priority": "media",
+        "day": null,
+        "marker-color": "#bc1a1a",
+        "marker-symbol": "religious-shinto"
+      }
     }
   ]
 }
