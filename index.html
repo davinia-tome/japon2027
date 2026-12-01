@@ -83,6 +83,7 @@
           <a href="#mapa" class="text-slate-600 hover:text-rose-600 transition-colors">Mapa</a>
           <a href="#itinerario" class="text-slate-600 hover:text-rose-600 transition-colors">Itinerario</a>
           <a href="#lugares" class="text-slate-600 hover:text-rose-600 transition-colors">Lugares</a>
+          <a href="#comer" class="text-slate-600 hover:text-rose-600 transition-colors">Comer</a>
           <a href="#gastos" class="text-slate-600 hover:text-rose-600 transition-colors">Gastos</a>
           <a href="#tramites" class="text-slate-600 hover:text-rose-600 transition-colors">Trámites</a>
           <a href="#info" class="text-slate-600 hover:text-rose-600 transition-colors">Info</a>
@@ -127,6 +128,17 @@
         <span>📍</span> Lugares por ciudad
       </h2>
       <div id="places"></div>
+    </section>
+
+    <!-- Gastronomía -->
+    <section id="comer" class="py-10 max-w-6xl mx-auto px-6">
+      <div class="section-card p-6 md:p-8">
+        <h2 class="text-lg font-black text-slate-800 uppercase italic mb-2 flex items-center gap-2">
+          <span>🍜</span> Gastronomía (por plato)
+        </h2>
+        <p class="text-xs text-slate-500 mb-4">Despliega cada plato para ver dónde probarlo y en qué ciudad.</p>
+        <div id="gastro"></div>
+      </div>
     </section>
 
     <!-- Gastos -->
@@ -284,19 +296,10 @@
           </div>`).join('');
       }
 
-      function renderPlaces(feats) {
-        const el = document.getElementById('places');
-        const byCity = {};
-        feats.forEach(f => { const c = f.properties.city || 'Sin ciudad'; (byCity[c] ||= []).push(f); });
-        const cities = Object.keys(byCity).sort((a,b) => {
-          const ia = CITY_ORDER.indexOf(a), ib = CITY_ORDER.indexOf(b);
-          return (ia<0?99:ia) - (ib<0?99:ib);
-        });
-        el.innerHTML = cities.map(city => {
-          const cards = byCity[city].map(f => {
-            const p = f.properties, c = catOf(p.category);
-            const pend = !(f.geometry.coordinates && f.geometry.coordinates[0] != null);
-            return `
+      function placeCard(f) {
+        const p = f.properties, c = catOf(p.category);
+        const pend = !(f.geometry.coordinates && f.geometry.coordinates[0] != null);
+        return `
             <div class="place-card section-card p-5" data-cat="${p.category}">
               <div class="flex items-start justify-between gap-2 mb-2">
                 <h4 class="font-bold text-slate-800 leading-snug">${p.name}</h4>
@@ -309,15 +312,68 @@
               <a href="${mapsLink(f)}" target="_blank" rel="noopener"
                  class="inline-block mt-3 text-xs font-bold text-rose-600 hover:underline">Ver en Google Maps →</a>
             </div>`;
+      }
+
+      function renderPlaces(feats) {
+        const el = document.getElementById('places');
+        const byCity = {};
+        feats.forEach(f => { const c = f.properties.city || 'Sin ciudad'; (byCity[c] ||= []).push(f); });
+        const cities = Object.keys(byCity).sort((a,b) => {
+          const ia = CITY_ORDER.indexOf(a), ib = CITY_ORDER.indexOf(b);
+          return (ia<0?99:ia) - (ib<0?99:ib);
+        });
+        const catOrder = Object.keys(CATS);
+        el.innerHTML = cities.map(city => {
+          const items = byCity[city];
+          const byCat = {};
+          items.forEach(f => { (byCat[f.properties.category] ||= []).push(f); });
+          const cats = catOrder.filter(c => byCat[c]).concat(Object.keys(byCat).filter(c => !catOrder.includes(c)));
+          const groups = cats.map(cat => {
+            const c = catOf(cat);
+            const cards = byCat[cat].map(placeCard).join('');
+            return `
+              <details class="section-card" style="padding:0;margin-bottom:10px">
+                <summary style="cursor:pointer;padding:12px 16px;font-weight:700;color:#334155;display:flex;align-items:center;gap:8px">
+                  <span class="text-white text-xs font-bold px-2 py-1 rounded-full" style="background:${c.color}">${c.emoji}</span>
+                  ${c.label} <span class="text-slate-400 font-normal">(${byCat[cat].length})</span>
+                </summary>
+                <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4" style="padding:0 16px 16px">${cards}</div>
+              </details>`;
           }).join('');
           return `
-            <div class="mb-10">
-              <h3 class="text-xl font-black text-slate-800 italic mb-4 flex items-center gap-2">
+            <div class="mb-8">
+              <h3 class="text-xl font-black text-slate-800 italic mb-3 flex items-center gap-2">
                 <span class="text-rose-500">◆</span> ${city}
-                <span class="text-sm font-normal text-slate-400">(${byCity[city].length})</span>
+                <span class="text-sm font-normal text-slate-400">(${items.length})</span>
               </h3>
-              <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4">${cards}</div>
+              ${groups}
             </div>`;
+        }).join('');
+      }
+
+      function renderGastronomia(feats) {
+        const el = document.getElementById('gastro');
+        if (!el) return;
+        const rest = feats.filter(f => f.properties.category === 'restaurante');
+        const byDish = {};
+        rest.forEach(f => { const d = f.properties.plato || 'Otros'; (byDish[d] ||= []).push(f); });
+        const dishes = Object.keys(byDish).sort((a,b) => byDish[b].length - byDish[a].length || a.localeCompare(b));
+        el.innerHTML = dishes.map(dish => {
+          const rows = byDish[dish].slice().sort((a,b) => (a.properties.city||'zz').localeCompare(b.properties.city||'zz')).map(f => {
+            const p = f.properties;
+            return `
+              <li style="display:flex;gap:10px;justify-content:space-between;align-items:baseline;padding:6px 0;border-top:1px solid #f1f5f9">
+                <span class="text-sm text-slate-700"><a href="${mapsLink(f)}" target="_blank" rel="noopener" class="font-semibold text-slate-800 hover:text-rose-600 hover:underline">${p.name}</a>${p.area ? ` <span class="text-slate-400 text-xs">· ${p.area}</span>` : ''}</span>
+                <span class="shrink-0 text-xs font-bold px-2 py-0.5 rounded-full text-white" style="background:#64748b">${p.city || '—'}</span>
+              </li>`;
+          }).join('');
+          return `
+            <details class="section-card" style="padding:0;margin-bottom:10px">
+              <summary style="cursor:pointer;padding:12px 16px;font-weight:800;color:#334155;display:flex;align-items:center;gap:8px">
+                🍽️ ${dish} <span class="text-slate-400 font-normal">(${byDish[dish].length})</span>
+              </summary>
+              <ul style="padding:0 16px 14px">${rows}</ul>
+            </details>`;
         }).join('');
       }
 
@@ -493,6 +549,7 @@
           renderLegend();
           initMap(feats);
           renderPlaces(feats);
+          renderGastronomia(feats);
         })
         .catch(e => {
           document.getElementById('places').innerHTML =

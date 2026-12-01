@@ -23,7 +23,8 @@
         "priority": "media",
         "day": null,
         "marker-color": "#e74c3c",
-        "marker-symbol": "restaurant"
+        "marker-symbol": "restaurant",
+        "plato": "Sushi (kaiten/barato)"
       }
     },
     {
@@ -263,7 +264,8 @@
         "priority": "media",
         "day": null,
         "marker-color": "#e74c3c",
-        "marker-symbol": "restaurant"
+        "marker-symbol": "restaurant",
+        "plato": "Ramen"
       }
     },
     {
@@ -479,7 +481,8 @@
         "priority": "media",
         "day": null,
         "marker-color": "#e74c3c",
-        "marker-symbol": "restaurant"
+        "marker-symbol": "restaurant",
+        "plato": "Tonkatsu"
       }
     },
     {
@@ -527,7 +530,8 @@
         "priority": "media",
         "day": null,
         "marker-color": "#e74c3c",
-        "marker-symbol": "restaurant"
+        "marker-symbol": "restaurant",
+        "plato": "Sushi"
       }
     },
     {
@@ -1031,7 +1035,8 @@
         "priority": "media",
         "day": null,
         "marker-color": "#e74c3c",
-        "marker-symbol": "restaurant"
+        "marker-symbol": "restaurant",
+        "plato": "Ramen"
       }
     },
     {
@@ -1175,7 +1180,8 @@
         "priority": "media",
         "day": null,
         "marker-color": "#e74c3c",
-        "marker-symbol": "restaurant"
+        "marker-symbol": "restaurant",
+        "plato": "Dulces / postres"
       }
     },
     {
@@ -1199,7 +1205,8 @@
         "priority": "media",
         "day": null,
         "marker-color": "#e74c3c",
-        "marker-symbol": "restaurant"
+        "marker-symbol": "restaurant",
+        "plato": "Ramen"
       }
     },
     {
@@ -1223,7 +1230,8 @@
         "priority": "media",
         "day": null,
         "marker-color": "#e74c3c",
-        "marker-symbol": "restaurant"
+        "marker-symbol": "restaurant",
+        "plato": "Ramen"
       }
     },
     {
@@ -1247,7 +1255,8 @@
         "priority": "media",
         "day": null,
         "marker-color": "#e74c3c",
-        "marker-symbol": "restaurant"
+        "marker-symbol": "restaurant",
+        "plato": "Tempura / tendon"
       }
     },
     {
@@ -1271,7 +1280,8 @@
         "priority": "media",
         "day": null,
         "marker-color": "#e74c3c",
-        "marker-symbol": "restaurant"
+        "marker-symbol": "restaurant",
+        "plato": "Udon"
       }
     },
     {
@@ -1295,7 +1305,8 @@
         "priority": "media",
         "day": null,
         "marker-color": "#e74c3c",
-        "marker-symbol": "restaurant"
+        "marker-symbol": "restaurant",
+        "plato": "Udon"
       }
     },
     {
@@ -1367,7 +1378,8 @@
         "priority": "media",
         "day": null,
         "marker-color": "#e74c3c",
-        "marker-symbol": "restaurant"
+        "marker-symbol": "restaurant",
+        "plato": "Tonkatsu"
       }
     },
     {
@@ -1727,7 +1739,8 @@
         "priority": "media",
         "day": null,
         "marker-color": "#e74c3c",
-        "marker-symbol": "restaurant"
+        "marker-symbol": "restaurant",
+        "plato": "Gyoza"
       }
     },
     {
@@ -1775,7 +1788,8 @@
         "priority": "media",
         "day": null,
         "marker-color": "#e74c3c",
-        "marker-symbol": "restaurant"
+        "marker-symbol": "restaurant",
+        "plato": "Butaman (bollo de cerdo)"
       }
     },
     {
@@ -1823,7 +1837,8 @@
         "priority": "media",
         "day": null,
         "marker-color": "#e74c3c",
-        "marker-symbol": "restaurant"
+        "marker-symbol": "restaurant",
+        "plato": "Tonkatsu"
       }
     },
     {
@@ -1847,7 +1862,8 @@
         "priority": "media",
         "day": null,
         "marker-color": "#e74c3c",
-        "marker-symbol": "restaurant"
+        "marker-symbol": "restaurant",
+        "plato": "Konbini"
       }
     },
     {
@@ -1871,7 +1887,8 @@
         "priority": "media",
         "day": null,
         "marker-color": "#e74c3c",
-        "marker-symbol": "restaurant"
+        "marker-symbol": "restaurant",
+        "plato": "Butaman (bollo de cerdo)"
       }
     },
     {
@@ -1895,7 +1912,8 @@
         "priority": "media",
         "day": null,
         "marker-color": "#e74c3c",
-        "marker-symbol": "restaurant"
+        "marker-symbol": "restaurant",
+        "plato": "Tonkatsu"
       }
     },
     {
@@ -1919,7 +1937,8 @@
         "priority": "media",
         "day": null,
         "marker-color": "#e74c3c",
-        "marker-symbol": "restaurant"
+        "marker-symbol": "restaurant",
+        "plato": "Tonkatsu"
       }
     },
     {
@@ -1943,7 +1962,8 @@
         "priority": "media",
         "day": null,
         "marker-color": "#e74c3c",
-        "marker-symbol": "restaurant"
+        "marker-symbol": "restaurant",
+        "plato": "Tonkatsu"
       }
     },
     {
@@ -1967,7 +1987,8 @@
         "priority": "media",
         "day": null,
         "marker-color": "#e74c3c",
-        "marker-symbol": "restaurant"
+        "marker-symbol": "restaurant",
+        "plato": "Tortitas / pancakes"
       }
     },
     {
@@ -2159,7 +2180,8 @@
         "priority": "media",
         "day": null,
         "marker-color": "#e74c3c",
-        "marker-symbol": "restaurant"
+        "marker-symbol": "restaurant",
+        "plato": "Dulces / postres"
       }
     },
     {
@@ -2183,7 +2205,8 @@
         "priority": "media",
         "day": null,
         "marker-color": "#e74c3c",
-        "marker-symbol": "restaurant"
+        "marker-symbol": "restaurant",
+        "plato": "Sushi (kaiten/barato)"
       }
     },
     {
@@ -2471,7 +2494,8 @@
         "priority": "media",
         "day": null,
         "marker-color": "#e74c3c",
-        "marker-symbol": "restaurant"
+        "marker-symbol": "restaurant",
+        "plato": "Melon pan"
       }
     },
     {
@@ -2495,7 +2519,8 @@
         "priority": "media",
         "day": null,
         "marker-color": "#e74c3c",
-        "marker-symbol": "restaurant"
+        "marker-symbol": "restaurant",
+        "plato": "Sushi"
       }
     },
     {
@@ -2615,7 +2640,8 @@
         "priority": "media",
         "day": null,
         "marker-color": "#e74c3c",
-        "marker-symbol": "restaurant"
+        "marker-symbol": "restaurant",
+        "plato": "Konbini"
       }
     },
     {
@@ -2639,7 +2665,8 @@
         "priority": "media",
         "day": null,
         "marker-color": "#e74c3c",
-        "marker-symbol": "restaurant"
+        "marker-symbol": "restaurant",
+        "plato": "Konbini"
       }
     },
     {
@@ -2663,7 +2690,8 @@
         "priority": "media",
         "day": null,
         "marker-color": "#e74c3c",
-        "marker-symbol": "restaurant"
+        "marker-symbol": "restaurant",
+        "plato": "Konbini"
       }
     },
     {
@@ -2687,7 +2715,8 @@
         "priority": "media",
         "day": null,
         "marker-color": "#e74c3c",
-        "marker-symbol": "restaurant"
+        "marker-symbol": "restaurant",
+        "plato": "Mercado"
       }
     },
     {
@@ -2951,7 +2980,8 @@
         "priority": "media",
         "day": null,
         "marker-color": "#e74c3c",
-        "marker-symbol": "restaurant"
+        "marker-symbol": "restaurant",
+        "plato": "Menchi-katsu"
       }
     },
     {
@@ -3047,7 +3077,8 @@
         "priority": "media",
         "day": null,
         "marker-color": "#e74c3c",
-        "marker-symbol": "restaurant"
+        "marker-symbol": "restaurant",
+        "plato": "Sushi"
       }
     },
     {
@@ -3191,7 +3222,8 @@
         "priority": "media",
         "day": null,
         "marker-color": "#e74c3c",
-        "marker-symbol": "restaurant"
+        "marker-symbol": "restaurant",
+        "plato": "Konbini"
       }
     },
     {
@@ -3215,7 +3247,8 @@
         "priority": "media",
         "day": null,
         "marker-color": "#e74c3c",
-        "marker-symbol": "restaurant"
+        "marker-symbol": "restaurant",
+        "plato": "Konbini"
       }
     },
     {
@@ -3239,7 +3272,8 @@
         "priority": "media",
         "day": null,
         "marker-color": "#e74c3c",
-        "marker-symbol": "restaurant"
+        "marker-symbol": "restaurant",
+        "plato": "Konbini"
       }
     },
     {
@@ -3263,7 +3297,8 @@
         "priority": "media",
         "day": null,
         "marker-color": "#e74c3c",
-        "marker-symbol": "restaurant"
+        "marker-symbol": "restaurant",
+        "plato": "Konbini"
       }
     },
     {
@@ -3287,7 +3322,8 @@
         "priority": "media",
         "day": null,
         "marker-color": "#e74c3c",
-        "marker-symbol": "restaurant"
+        "marker-symbol": "restaurant",
+        "plato": "Konbini"
       }
     },
     {
@@ -3335,7 +3371,8 @@
         "priority": "media",
         "day": null,
         "marker-color": "#e74c3c",
-        "marker-symbol": "restaurant"
+        "marker-symbol": "restaurant",
+        "plato": "Tonkatsu"
       }
     },
     {
@@ -3383,7 +3420,8 @@
         "priority": "media",
         "day": null,
         "marker-color": "#e74c3c",
-        "marker-symbol": "restaurant"
+        "marker-symbol": "restaurant",
+        "plato": "Sushi (kaiten/barato)"
       }
     },
     {
@@ -3407,7 +3445,8 @@
         "priority": "media",
         "day": null,
         "marker-color": "#e74c3c",
-        "marker-symbol": "restaurant"
+        "marker-symbol": "restaurant",
+        "plato": "Dulces / postres"
       }
     },
     {
@@ -3575,7 +3614,8 @@
         "priority": "media",
         "day": null,
         "marker-color": "#e74c3c",
-        "marker-symbol": "restaurant"
+        "marker-symbol": "restaurant",
+        "plato": "Ramen (tsukemen)"
       }
     },
     {
@@ -3719,7 +3759,8 @@
         "priority": "media",
         "day": null,
         "marker-color": "#e74c3c",
-        "marker-symbol": "restaurant"
+        "marker-symbol": "restaurant",
+        "plato": "Ramen"
       }
     },
     {
@@ -3743,7 +3784,8 @@
         "priority": "media",
         "day": null,
         "marker-color": "#e74c3c",
-        "marker-symbol": "restaurant"
+        "marker-symbol": "restaurant",
+        "plato": "Ramen"
       }
     },
     {
@@ -3767,7 +3809,8 @@
         "priority": "media",
         "day": null,
         "marker-color": "#e74c3c",
-        "marker-symbol": "restaurant"
+        "marker-symbol": "restaurant",
+        "plato": "Ramen"
       }
     },
     {
@@ -3935,7 +3978,8 @@
         "priority": "media",
         "day": null,
         "marker-color": "#e74c3c",
-        "marker-symbol": "restaurant"
+        "marker-symbol": "restaurant",
+        "plato": "Menchi-katsu"
       }
     },
     {
@@ -3959,7 +4003,8 @@
         "priority": "media",
         "day": null,
         "marker-color": "#e74c3c",
-        "marker-symbol": "restaurant"
+        "marker-symbol": "restaurant",
+        "plato": "Kakigori (hielo raspado)"
       }
     },
     {
@@ -3983,7 +4028,8 @@
         "priority": "media",
         "day": null,
         "marker-color": "#e74c3c",
-        "marker-symbol": "restaurant"
+        "marker-symbol": "restaurant",
+        "plato": "Dulces / postres"
       }
     },
     {
@@ -4055,7 +4101,8 @@
         "priority": "media",
         "day": null,
         "marker-color": "#e74c3c",
-        "marker-symbol": "restaurant"
+        "marker-symbol": "restaurant",
+        "plato": "Kushikatsu / fritos"
       }
     },
     {
@@ -4199,7 +4246,8 @@
         "priority": "media",
         "day": null,
         "marker-color": "#e74c3c",
-        "marker-symbol": "restaurant"
+        "marker-symbol": "restaurant",
+        "plato": "Café / lounge"
       }
     },
     {
@@ -4295,7 +4343,8 @@
         "priority": "media",
         "day": null,
         "marker-color": "#e74c3c",
-        "marker-symbol": "restaurant"
+        "marker-symbol": "restaurant",
+        "plato": "Sushi (kaiten/barato)"
       }
     },
     {
@@ -4319,7 +4368,8 @@
         "priority": "media",
         "day": null,
         "marker-color": "#e74c3c",
-        "marker-symbol": "restaurant"
+        "marker-symbol": "restaurant",
+        "plato": "Dulces / postres"
       }
     },
     {
@@ -4343,7 +4393,8 @@
         "priority": "media",
         "day": null,
         "marker-color": "#e74c3c",
-        "marker-symbol": "restaurant"
+        "marker-symbol": "restaurant",
+        "plato": "Teishoku (comida casera)"
       }
     },
     {
@@ -4367,7 +4418,8 @@
         "priority": "media",
         "day": null,
         "marker-color": "#e74c3c",
-        "marker-symbol": "restaurant"
+        "marker-symbol": "restaurant",
+        "plato": "Tempura / tendon"
       }
     },
     {
@@ -4391,7 +4443,8 @@
         "priority": "media",
         "day": null,
         "marker-color": "#e74c3c",
-        "marker-symbol": "restaurant"
+        "marker-symbol": "restaurant",
+        "plato": "Ramen"
       }
     },
     {
@@ -4415,7 +4468,8 @@
         "priority": "media",
         "day": null,
         "marker-color": "#e74c3c",
-        "marker-symbol": "restaurant"
+        "marker-symbol": "restaurant",
+        "plato": "Okonomiyaki"
       }
     },
     {
@@ -4439,7 +4493,8 @@
         "priority": "media",
         "day": null,
         "marker-color": "#e74c3c",
-        "marker-symbol": "restaurant"
+        "marker-symbol": "restaurant",
+        "plato": "Udon"
       }
     },
     {
@@ -4463,7 +4518,8 @@
         "priority": "media",
         "day": null,
         "marker-color": "#e74c3c",
-        "marker-symbol": "restaurant"
+        "marker-symbol": "restaurant",
+        "plato": "Tonkatsu"
       }
     },
     {
@@ -4511,7 +4567,8 @@
         "priority": "media",
         "day": null,
         "marker-color": "#e74c3c",
-        "marker-symbol": "restaurant"
+        "marker-symbol": "restaurant",
+        "plato": "Gyoza"
       }
     },
     {
@@ -5111,7 +5168,8 @@
         "priority": "media",
         "day": null,
         "marker-color": "#e74c3c",
-        "marker-symbol": "restaurant"
+        "marker-symbol": "restaurant",
+        "plato": "Kawadoko (comida sobre el río)"
       }
     },
     {
@@ -5471,7 +5529,8 @@
         "priority": "alta",
         "day": null,
         "marker-color": "#e74c3c",
-        "marker-symbol": "restaurant"
+        "marker-symbol": "restaurant",
+        "plato": "Nagashi sōmen (fideos fríos)"
       }
     },
     {
@@ -5567,7 +5626,8 @@
         "priority": "media",
         "day": null,
         "marker-color": "#e74c3c",
-        "marker-symbol": "restaurant"
+        "marker-symbol": "restaurant",
+        "plato": "Takoyaki"
       }
     },
     {
@@ -5591,7 +5651,8 @@
         "priority": "media",
         "day": null,
         "marker-color": "#e74c3c",
-        "marker-symbol": "restaurant"
+        "marker-symbol": "restaurant",
+        "plato": "Okonomiyaki"
       }
     },
     {
@@ -5615,7 +5676,8 @@
         "priority": "media",
         "day": null,
         "marker-color": "#e74c3c",
-        "marker-symbol": "restaurant"
+        "marker-symbol": "restaurant",
+        "plato": "Kushikatsu / fritos"
       }
     },
     {
@@ -5639,7 +5701,8 @@
         "priority": "media",
         "day": null,
         "marker-color": "#e74c3c",
-        "marker-symbol": "restaurant"
+        "marker-symbol": "restaurant",
+        "plato": "Udon"
       }
     },
     {
@@ -5663,7 +5726,8 @@
         "priority": "baja",
         "day": null,
         "marker-color": "#e74c3c",
-        "marker-symbol": "restaurant"
+        "marker-symbol": "restaurant",
+        "plato": "Cadenas (plan B niños)"
       }
     },
     {
