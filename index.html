@@ -144,48 +144,41 @@
     <!-- Gastos -->
     <section id="gastos" class="py-10 max-w-6xl mx-auto px-6">
       <div class="section-card p-6 md:p-8">
-        <h2 class="text-lg font-black text-slate-800 uppercase italic mb-4 flex items-center gap-2">
+        <h2 class="text-lg font-black text-slate-800 uppercase italic mb-2 flex items-center gap-2">
           <span>💴</span> Gastos del viaje
         </h2>
+        <p class="text-xs text-slate-500 mb-4">Añade, edita o borra gastos. Se guardan en tu navegador.</p>
 
-        <h3 class="text-sm font-black uppercase tracking-widest text-slate-500 mb-3">Alojamientos reservados</h3>
-        <div class="overflow-x-auto">
-          <table class="w-full text-sm">
-            <thead>
-              <tr class="text-left text-slate-500 border-b border-slate-200">
-                <th class="py-2 pr-4 font-bold">Ciudad</th>
-                <th class="py-2 pr-4 font-bold">Alojamiento</th>
-                <th class="py-2 pr-4 font-bold">Fechas</th>
-                <th class="py-2 pr-4 font-bold text-right">Precio</th>
-              </tr>
-            </thead>
-            <tbody class="divide-y divide-slate-100">
-              <tr><td class="py-2 pr-4">Osaka</td><td class="py-2 pr-4">Sanmi Tsutenkaku 502 (Ebisuchō)</td><td class="py-2 pr-4">11–15 jul · 4 noches</td><td class="py-2 pr-4 text-right font-semibold">171 €</td></tr>
-              <tr><td class="py-2 pr-4">Kioto</td><td class="py-2 pr-4">Mibu, Nakagyō-ku</td><td class="py-2 pr-4">15–19 jul · 4 noches</td><td class="py-2 pr-4 text-right font-semibold">371 €</td></tr>
-              <tr><td class="py-2 pr-4">Iga</td><td class="py-2 pr-4">Route Inn Grantia Iga-Ueno</td><td class="py-2 pr-4">19–20 jul · 1 noche</td><td class="py-2 pr-4 text-right font-semibold">113 €</td></tr>
-              <tr><td class="py-2 pr-4">Nagoya</td><td class="py-2 pr-4">The b Nagoya</td><td class="py-2 pr-4">20–21 jul · 1 noche</td><td class="py-2 pr-4 text-right font-semibold">57 €</td></tr>
-              <tr><td class="py-2 pr-4">Tokio</td><td class="py-2 pr-4">Louis Stage Iriya</td><td class="py-2 pr-4">23 jul–1 ago · 9 noches</td><td class="py-2 pr-4 text-right font-semibold">1.262 €</td></tr>
-              <tr class="text-slate-400"><td class="py-2 pr-4">Izu (onsen)</td><td class="py-2 pr-4">— pendiente (ryokan)</td><td class="py-2 pr-4">21–23 jul · 2 noches</td><td class="py-2 pr-4 text-right">—</td></tr>
-            </tbody>
-            <tfoot>
-              <tr class="border-t-2 border-slate-300 font-black text-slate-800">
-                <td class="py-2 pr-4" colspan="3">Subtotal alojamiento reservado</td>
-                <td class="py-2 pr-4 text-right text-rose-600">1.974 €</td>
-              </tr>
-            </tfoot>
-          </table>
-        </div>
+        <div id="gastos-tabla" class="overflow-x-auto"></div>
 
-        <h3 class="text-sm font-black uppercase tracking-widest text-slate-500 mt-6 mb-3">Vuelos</h3>
-        <p class="text-sm text-slate-600">
-          Opción óptima: <b>Air China</b>, Madrid→Osaka / Haneda→Madrid, 10 jul – 1 ago
-          (2 adultos + 2 niños). <span class="text-amber-600 font-semibold">Precio por confirmar al reservar.</span>
-        </p>
+        <div id="gastos-totales" class="mt-4"></div>
 
-        <p class="text-xs text-slate-500 mt-5">
-          Pendientes de añadir: alojamiento de Nagoya e Izu, vuelos, entradas (Universal Studios Japan,
-          sumo, teamLab, Shibuya Sky, Doraemon) y transporte interior.
-        </p>
+        <form id="gastos-form" class="mt-6 grid grid-cols-1 md:grid-cols-5 gap-2 items-end">
+          <div class="md:col-span-1">
+            <label class="block text-[11px] font-bold text-slate-500 mb-1">Categoría</label>
+            <select id="g-cat" class="w-full border border-slate-300 rounded-lg px-2 py-2 text-sm">
+              <option>Alojamiento</option><option>Vuelos</option><option>Transporte</option>
+              <option>Comida</option><option>Entradas/Actividades</option><option>Compras</option><option>Otros</option>
+            </select>
+          </div>
+          <div class="md:col-span-2">
+            <label class="block text-[11px] font-bold text-slate-500 mb-1">Concepto</label>
+            <input id="g-concepto" type="text" placeholder="p. ej. Entradas USJ" class="w-full border border-slate-300 rounded-lg px-2 py-2 text-sm">
+          </div>
+          <div>
+            <label class="block text-[11px] font-bold text-slate-500 mb-1">Importe (€)</label>
+            <input id="g-importe" type="text" inputmode="decimal" placeholder="0,00" class="w-full border border-slate-300 rounded-lg px-2 py-2 text-sm">
+          </div>
+          <div>
+            <label class="block text-[11px] font-bold text-slate-500 mb-1">Pagó</label>
+            <input id="g-pagado" type="text" list="g-pagadores" placeholder="Davinia / Samuel" class="w-full border border-slate-300 rounded-lg px-2 py-2 text-sm">
+            <datalist id="g-pagadores"><option>Davinia</option><option>Samuel</option></datalist>
+          </div>
+          <div class="md:col-span-5">
+            <button type="submit" class="bg-rose-600 hover:bg-rose-700 text-white text-sm font-bold rounded-lg px-4 py-2">+ Añadir gasto</button>
+            <button type="button" id="g-reset" class="ml-2 text-xs text-slate-400 hover:text-slate-600 underline">restaurar iniciales</button>
+          </div>
+        </form>
       </div>
     </section>
 
@@ -403,6 +396,71 @@
         Object.values(layers).forEach(l => l.addTo(map));
         if (bounds.length) map.fitBounds(bounds, { padding: [40, 40] });
       }
+
+      // ---------- Gastos (editable) ----------
+      const GKEY = 'gastos_v1';
+      let gastos = [];
+      const fmtEur = n => new Intl.NumberFormat('es-ES', { style: 'currency', currency: 'EUR' }).format(n || 0);
+      const saveGastos = () => localStorage.setItem(GKEY, JSON.stringify(gastos));
+      function renderGastos() {
+        const t = document.getElementById('gastos-tabla');
+        if (!t) return;
+        if (!gastos.length) { t.innerHTML = '<p class="text-slate-400 text-sm">Sin gastos. Añade el primero abajo.</p>'; document.getElementById('gastos-totales').innerHTML = ''; return; }
+        t.innerHTML = `
+          <table class="w-full text-sm">
+            <thead><tr class="text-left text-slate-500 border-b border-slate-200">
+              <th class="py-2 pr-3 font-bold">Categoría</th><th class="py-2 pr-3 font-bold">Concepto</th>
+              <th class="py-2 pr-3 font-bold">Pagó</th><th class="py-2 pr-3 font-bold text-right">Importe</th><th></th>
+            </tr></thead>
+            <tbody class="divide-y divide-slate-100">
+              ${gastos.map(g => `
+                <tr>
+                  <td class="py-2 pr-3"><span class="text-xs font-bold px-2 py-0.5 rounded-full bg-slate-100 text-slate-600">${g.categoria}</span></td>
+                  <td class="py-2 pr-3 text-slate-700">${g.concepto}</td>
+                  <td class="py-2 pr-3 text-slate-600">${g.pagado || '—'}</td>
+                  <td class="py-2 pr-3 text-right font-semibold">${fmtEur(g.importe)}</td>
+                  <td class="py-2 text-right"><button data-del="${g.id}" title="Borrar" class="text-slate-300 hover:text-rose-600 font-bold">✕</button></td>
+                </tr>`).join('')}
+            </tbody>
+          </table>`;
+        // totales
+        const total = gastos.reduce((s, g) => s + (+g.importe || 0), 0);
+        const byPayer = {}; gastos.forEach(g => { const p = g.pagado || '—'; byPayer[p] = (byPayer[p] || 0) + (+g.importe || 0); });
+        const byCat = {}; gastos.forEach(g => { byCat[g.categoria] = (byCat[g.categoria] || 0) + (+g.importe || 0); });
+        document.getElementById('gastos-totales').innerHTML = `
+          <div class="flex flex-wrap gap-x-6 gap-y-1 items-baseline border-t-2 border-slate-300 pt-3">
+            <span class="text-lg font-black text-rose-600">Total: ${fmtEur(total)}</span>
+            ${Object.entries(byPayer).map(([p, v]) => `<span class="text-sm text-slate-600">${p}: <b>${fmtEur(v)}</b></span>`).join('')}
+          </div>
+          <div class="text-[11px] text-slate-400 mt-1">Por categoría: ${Object.entries(byCat).map(([c, v]) => `${c} ${fmtEur(v)}`).join(' · ')}</div>`;
+        t.querySelectorAll('button[data-del]').forEach(b => b.addEventListener('click', () => {
+          gastos = gastos.filter(g => g.id !== b.dataset.del); saveGastos(); renderGastos();
+        }));
+      }
+      function initGastos(seed) {
+        const stored = localStorage.getItem(GKEY);
+        gastos = stored ? JSON.parse(stored) : (seed.gastos || []);
+        if (!stored) saveGastos();
+        renderGastos();
+      }
+      document.getElementById('gastos-form').addEventListener('submit', e => {
+        e.preventDefault();
+        const imp = parseFloat((document.getElementById('g-importe').value || '').replace(',', '.').replace(/[^0-9.]/g, ''));
+        const concepto = document.getElementById('g-concepto').value.trim();
+        if (!concepto || isNaN(imp)) { alert('Pon al menos un concepto y un importe válido.'); return; }
+        gastos.push({ id: 'g' + Date.now(), categoria: document.getElementById('g-cat').value,
+          concepto, importe: imp, pagado: document.getElementById('g-pagado').value.trim() || '—' });
+        saveGastos(); renderGastos();
+        e.target.reset();
+      });
+      document.getElementById('g-reset').addEventListener('click', () => {
+        if (confirm('¿Restaurar los gastos iniciales? Se perderán tus cambios.')) {
+          localStorage.removeItem(GKEY);
+          fetch('gastos.json').then(r => r.json()).then(initGastos);
+        }
+      });
+      fetch('gastos.json').then(r => r.json()).then(initGastos)
+        .catch(e => { const t = document.getElementById('gastos-tabla'); if (t) t.innerHTML = `<p class="text-slate-400 text-sm">No se pudieron cargar los gastos: ${e}</p>`; });
 
       function renderTramites(data) {
         const nota = document.getElementById('tramites-nota');
