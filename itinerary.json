@@ -410,7 +410,7 @@
       "alojamiento": "The b Nagoya — Sakae (57 €)",
       "items": [
         {
-          "n": "Mañana: Iga (museo/castillo) + 🚄 a Nagoya (~1,5 h)",
+          "n": "Mañana: castillo de Iga-Ueno (paseo corto) + 🚄 a Nagoya",
           "h": "mañana"
         },
         {
@@ -426,11 +426,6 @@
           "n": "Torneo de sumo de Nagoya (Nagoya Basho)",
           "lat": 35.1844,
           "lng": 136.8967
-        },
-        {
-          "n": "Iga-ryu Ninja Museum",
-          "lat": 34.77161,
-          "lng": 136.12919
         },
         {
           "n": "The b Nagoya (RESERVADO)",
