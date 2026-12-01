@@ -6319,54 +6319,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          139.7905,
-          35.6486
-        ]
-      },
-      "properties": {
-        "name": "teamLab Planets (Toyosu)",
-        "category": "actividad",
-        "city": "Tokio",
-        "area": "Toyosu (bahía)",
-        "station": "Shin-Toyosu (Yurikamome)",
-        "notes": "Museo de arte digital donde se recorre DESCALZO con AGUA hasta las rodillas y jardines inmersivos: refresca y encanta a los ninos. Distinto del teamLab Borderless (Azabudai). Reservar franja. CUBIERTO. Coordenadas APROX; pasar enlace para fijar.",
-        "hours": null,
-        "url": null,
-        "priority": "media",
-        "day": null,
-        "marker-color": "#e67e22",
-        "marker-symbol": "star"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          139.77735,
-          35.63108
-        ]
-      },
-      "properties": {
-        "name": "Odaiba Marine Park (playa urbana)",
-        "category": "actividad",
-        "city": "Tokio",
-        "area": "Odaiba (bahía)",
-        "station": "Odaiba-kaihinkoen (Yurikamome)",
-        "notes": "Playa artificial frente al Rainbow Bridge y la replica de la Estatua de la Libertad: no se nada en profundidad, pero los ninos se mojan los pies en la orilla de arena con brisa marina. Cerca de Miraikan/teamLab Planets. Coordenadas OSM.",
-        "hours": null,
-        "url": null,
-        "priority": "media",
-        "day": null,
-        "marker-color": "#27ae60",
-        "marker-symbol": "park"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           139.69963,
           35.67484
         ]

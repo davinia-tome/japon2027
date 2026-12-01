@@ -9,7 +9,7 @@
 <Style id="s_actividad"><IconStyle><color>ff22a6e6</color><Icon><href>http://maps.google.com/mapfiles/kml/shapes/star.png</href></Icon></IconStyle></Style>
 <Style id="s_transporte"><IconStyle><color>ff2ecc71</color><Icon><href>http://maps.google.com/mapfiles/kml/shapes/rail.png</href></Icon></IconStyle></Style>
 <Style id="s_visita"><IconStyle><color>ffbc1a1a</color><Icon><href>http://maps.google.com/mapfiles/kml/shapes/camera.png</href></Icon></IconStyle></Style>
-<Folder><name>museo (2)</name>
+<Folder><name>museo (7)</name>
 <Placemark><name>Museo Fujiko F. Fujio (Doraemon)</name><description>Ciudad: Tokio
 Zona: Tama-ku, Kawasaki
 Estacion: Mukogaoka-Yuen (linea Odakyu Odawara) + lanzadera/paseo
@@ -21,8 +21,25 @@ Zona: Ikuta Ryokuchi (Kawasaki)
 Estacion: Mukogaoka-Yuen (Odakyu)
 Horario: 09:30-17:00 (ultima entrada 16:30); cierra lunes
 Museo al aire libre de casas tradicionales japonesas (minka) reubicadas de todo el pais, dentro del parque Ikuta Ryokuchi. Granjas con techo de paja, casas de pueblo y talleres; a veces hay demostraciones de oficios. Combina con el Museo de Doraemon (al lado). Coordenadas OSM.</description><styleUrl>#s_museo</styleUrl><Point><coordinates>139.5531,35.6133,0</coordinates></Point></Placemark>
+<Placemark><name>Miraikan (Museo de Ciencia Emergente)</name><description>Ciudad: Tokio
+Zona: Odaiba
+Museo nacional de ciencia e innovacion: exhibiciones muy interactivas, globo terraqueo Geo-Cosmos, robots. CUBIERTO. Edades 4+ · ~¥210 nino (algunos sabados gratis para menores; confirmar) · sin reserva · 2-3 h. Coordenadas OSM.</description><styleUrl>#s_museo</styleUrl><Point><coordinates>139.77667,35.61924,0</coordinates></Point></Placemark>
+<Placemark><name>Nagoya City Science Museum</name><description>Ciudad: Nagoya
+Zona: Sakae (Shirakawa Park)
+Museo de ciencia con uno de los PLANETARIOS mas grandes del mundo (cupula gigante) y salas de tornado/descargas electricas/frio polar. CUBIERTO. Edades 4+ · sin reserva · 2-3 h. NOTA: el usuario lo indico como gratis, pero suele ser DE PAGO (planetario aparte); confirmar. Coordenadas OSM.</description><styleUrl>#s_museo</styleUrl><Point><coordinates>136.8986,35.16524,0</coordinates></Point></Placemark>
+<Placemark><name>Museo de la Ciencia de Tokio (Kagaku Gijutsukan)</name><description>Ciudad: Tokio
+Zona: Kitanomaru Park (Chiyoda)
+Museo de la Ciencia y la Tecnologia en el parque Kitanomaru (junto al Palacio Imperial): muchas exhibiciones para TOCAR y experimentar. CUBIERTO. Edades 4+ · ~¥500 nino · sin reserva · 2-3 h. Coordenadas OSM.</description><styleUrl>#s_museo</styleUrl><Point><coordinates>139.75311,35.6916,0</coordinates></Point></Placemark>
+<Placemark><name>Museo del Ferrocarril de Kioto</name><description>Ciudad: Kioto
+Zona: Sur (junto a Umekoji)
+Estacion: Umekoji-Kyotonishi / Kyoto Station
+Museo del tren (vapor, shinkansen, simuladores, mesa gigante de maquetas) CUBIERTO: encanta a los ninos y buen refugio del calor. Pegado al Parque Umekoji. De pago. Coordenadas OSM.</description><styleUrl>#s_museo</styleUrl><Point><coordinates>135.7427,34.98649,0</coordinates></Point></Placemark>
+<Placemark><name>Museo Nacional de Naturaleza y Ciencia (Ueno)</name><description>Ciudad: Tokio
+Zona: Ueno Park
+Estacion: Ueno
+Museo de ciencias naturales CLIMATIZADO en el parque de Ueno: dinosaurios, ballena a tamano real, exhibiciones interactivas. Gran refugio ❄️ a mediodia; encanta a los ninos. Coordenadas OSM.</description><styleUrl>#s_museo</styleUrl><Point><coordinates>139.77669,35.7159,0</coordinates></Point></Placemark>
 </Folder>
-<Folder><name>visita (87)</name>
+<Folder><name>visita (93)</name>
 <Placemark><name>Barrio de Shibamata</name><description>Ciudad: Tokio
 Zona: Katsushika-ku
 Estacion: Shibamata (linea Keisei Kanamachi)
@@ -307,7 +324,7 @@ Centro de informacion turistica de Asakusa (edificio de Kengo Kuma), justo enfre
 <Placemark><name>Inokashira Park (parque)</name><description>Ciudad: Tokio
 Zona: Kichijoji / Mitaka, Musashino
 Estacion: Kichijoji (JR Chuo / Keio Inokashira) ~5 min a pie; Inokashira-koen (Keio)
-Gran parque con un estanque central (barcas de remo y de cisne), muy verde y agradable, ambiente relajado; buen respiro del calor a la sombra de los arboles. En Kichijoji, zona de cafes y tiendas con encanto. En un extremo del parque (lado Mitaka) esta el MUSEO GHIBLI de Mitaka (requiere entrada con fecha/hora comprada por adelantado). Al lado de Shiro-Hige&#x27;s (Totoro) y Petit Mura: dia perfecto en Kichijoji. Coordenadas OSM.</description><styleUrl>#s_visita</styleUrl><Point><coordinates>139.57149,35.69626,0</coordinates></Point></Placemark>
+Gran parque con un estanque central (barcas de remo y de cisne), muy verde y agradable, ambiente relajado; buen respiro del calor a la sombra de los arboles. En Kichijoji, zona de cafes y tiendas con encanto. En un extremo del parque (lado Mitaka) esta el MUSEO GHIBLI de Mitaka (requiere entrada con fecha/hora comprada por adelantado). Al lado de Shiro-Hige&#x27;s (Totoro) y Petit Mura: dia perfecto en Kichijoji. Coordenadas OSM. Agua: barcas cisne (con techo) en el estanque y, dentro del parque, el arroyo arbolado de Gotenyama para pasear descalzos por la orilla. Junto al Museo Ghibli.</description><styleUrl>#s_visita</styleUrl><Point><coordinates>139.57149,35.69626,0</coordinates></Point></Placemark>
 <Placemark><name>Nezu Shrine (Nezu-jinja)</name><description>Ciudad: Tokio
 Zona: Nezu, Bunkyo-ku (zona Ueno/Yanesen)
 Estacion: Nezu (linea Chiyoda, metro); cerca de Ueno/Yanaka
@@ -414,6 +431,30 @@ Zona: Higashiyama (recinto de Nanzen-ji)
 Estacion: Keage (Tozai)
 Horario: 09:00-17:00 (ultima entrada ~16:45); confirmar
 Subtemplo de Nanzen-ji con dos jardines preciosos (un jardin seco karesansui y un jardin de estanque con arces y musgo), mucho mas tranquilo que el recinto principal. De pago aparte. Combina con Nanzen-ji, el acueducto y la Keage Incline. Coordenadas APROX (Nanzen-ji); pasar enlace para fijar.</description><styleUrl>#s_visita</styleUrl><Point><coordinates>135.7935,35.0108,0</coordinates></Point></Placemark>
+<Placemark><name>Tō-ji (pagoda de 5 pisos)</name><description>Ciudad: Kioto
+Zona: Sur (cerca de Kyoto Station)
+Estacion: Toji (Kintetsu) / Kyoto Station
+Templo con la PAGODA de madera de cinco pisos mas alta de Japon (55 m), Patrimonio de la Humanidad. Cerca de la estacion de Kioto. Mercadillo el dia 21 de cada mes. Coordenadas OSM.</description><styleUrl>#s_visita</styleUrl><Point><coordinates>135.74121,34.98175,0</coordinates></Point></Placemark>
+<Placemark><name>Mercado Nishiki (Nishiki Ichiba)</name><description>Ciudad: Kioto
+Zona: Centro (Nakagyo)
+Estacion: Shijo / Karasuma
+&#x27;La cocina de Kioto&#x27;: calle de mercado cubierta con puestos de comida callejera, dulces y snacks para picar. Entretenido y a la sombra; en el centro, junto a Teramachi/Shijo. Coordenadas OSM.</description><styleUrl>#s_visita</styleUrl><Point><coordinates>135.76557,35.00502,0</coordinates></Point></Placemark>
+<Placemark><name>Santuario Shimogamo (Tadasu no Mori)</name><description>Ciudad: Kioto
+Zona: Norte (bosque Tadasu no Mori)
+Estacion: Demachiyanagi
+Santuario Patrimonio de la Humanidad dentro del bosque Tadasu no Mori: paseo arbolado varios grados MAS FRESCO que la ciudad. Al salir al sur se llega al Delta de Demachiyanagi (piedras-tortuga). Dentro esta el Kawai-jinja. Coordenadas OSM.</description><styleUrl>#s_visita</styleUrl><Point><coordinates>135.77245,35.03699,0</coordinates></Point></Placemark>
+<Placemark><name>Museo Ghibli (Mitaka)</name><description>Ciudad: Tokio
+Zona: Mitaka (junto a Inokashira)
+Estacion: Mitaka / Kichijoji
+Museo del Studio Ghibli: salas interiores CLIMATIZADAS, azotea con jardin y el gato-bus. OJO: entradas por sorteo/anticipadas con MUCHA antelacion y hora fija. Junto al Parque Inokashira (combina con el dia de Kichijoji). Coordenadas OSM.</description><styleUrl>#s_visita</styleUrl><Point><coordinates>139.57045,35.69625,0</coordinates></Point></Placemark>
+<Placemark><name>Santuario Meiji (Meiji Jingu)</name><description>Ciudad: Tokio
+Zona: Harajuku/Yoyogi
+Estacion: Harajuku / Meiji-jingumae
+Gran santuario dentro de un BOSQUE frondoso que baja varios grados la sensacion termica; paseo de grava a la sombra. Pegado al Parque Yoyogi y a la calle Takeshita (Harajuku). Coordenadas OSM.</description><styleUrl>#s_visita</styleUrl><Point><coordinates>139.69963,35.67484,0</coordinates></Point></Placemark>
+<Placemark><name>Parque Sakuma + mAAch ecute (Akihabara/río)</name><description>Ciudad: Tokio
+Zona: Akihabara (junto al río Kanda)
+Estacion: Akihabara / Ochanomizu
+Refresco cerca de Akihabara: el pequeno Parque Sakuma (sombra de barrio) y el complejo mAAch ecute Kanda Manseibashi, antiguo viaducto de ladrillo junto al rio Kanda con TERRAZAS frescas sobre el agua. Coordenadas OSM.</description><styleUrl>#s_visita</styleUrl><Point><coordinates>139.76945,35.69772,0</coordinates></Point></Placemark>
 </Folder>
 <Folder><name>tienda (27)</name>
 <Placemark><name>Taishakuten Sando (calle de tiendas)</name><description>Ciudad: Tokio
@@ -523,7 +564,7 @@ Zona: Akihabara
 Estacion: Akihabara
 Sucursal de Animate (anime/manga/merchandising) en Akihabara. Coordenadas APROX (ancladas a la estacion de Akihabara); pasar enlace para fijar.</description><styleUrl>#s_tienda</styleUrl><Point><coordinates>139.7731,35.6984,0</coordinates></Point></Placemark>
 </Folder>
-<Folder><name>actividad (42)</name>
+<Folder><name>actividad (70)</name>
 <Placemark><name>Torneo de sumo de Nagoya (Nagoya Basho)</name><description>Ciudad: Nagoya
 Estacion: Shiyakusho (linea Meijo, metro de Nagoya), zona IG Arena/castillo -- verificar sede del ano
 Horario: Del dom 11 al dom 25 jul 2027 (15 dias). Puertas ~08:30; combates inferiores desde la manana y division maxima (Makuuchi) ~15:30-18:00. Entradas a la venta general ~mediados de mayo 2027; se agotan muy rapido.
@@ -664,7 +705,7 @@ Horario: Julio — fechas/horas de 2026 (referencia); CONSULTAR programa 2027
 <Placemark><name>Asobono (parque de bolas cubierto)</name><description>Ciudad: Tokio
 Zona: Tokyo Dome City (LaQua), Bunkyo-ku
 Estacion: Suidobashi (JR) / Korakuen (metro)
-Gran parque infantil CUBIERTO (indoor) en Tokyo Dome City: piscina de bolas gigante, zonas de juego por edades, toboganes, area para bebes... Plan PERFECTO para DIA DE LLUVIA o para escapar del calor (AC) con ninos. Se paga entrada (por tramos de tiempo). En Tokyo Dome City (al lado del parque de atracciones y el spa LaQua), zona Suidobashi/Korakuen. Coordenadas aprox (Tokyo Dome City).</description><styleUrl>#s_actividad</styleUrl><Point><coordinates>139.7519,35.7056,0</coordinates></Point></Placemark>
+Gran parque infantil CUBIERTO (indoor) en Tokyo Dome City: piscina de bolas gigante, zonas de juego por edades, toboganes, area para bebes... Plan PERFECTO para DIA DE LLUVIA o para escapar del calor (AC) con ninos. Se paga entrada (por tramos de tiempo). En Tokyo Dome City (al lado del parque de atracciones y el spa LaQua), zona Suidobashi/Korakuen. Coordenadas aprox (Tokyo Dome City). Datos: edades 0-12 · ~¥950-1.300/hora · sin reserva · 1-3 h.</description><styleUrl>#s_actividad</styleUrl><Point><coordinates>139.7519,35.7056,0</coordinates></Point></Placemark>
 <Placemark><name>Sunshine City (Namja Town, tiendas)</name><description>Ciudad: Ikebukuro
 Zona: Higashi-Ikebukuro
 Estacion: Ikebukuro
@@ -684,7 +725,7 @@ Parque enorme del norte de Osaka: praderas inmensas, bosque y una gran zona de j
 <Placemark><name>Umekoji Park (césped + agua + juegos)</name><description>Ciudad: Kioto
 Zona: Junto a Kyoto Station (Shimogyo-ku)
 Estacion: Umekoji-Kyotonishi / Kyoto Station
-Gran parque al lado de la estacion de Kioto: pradera (Shibafu Hiroba), jardin Suzaku y una ZONA DE JUEGOS infantil con chorros de AGUA en verano. Perfecto para soltar a los ninos cerca de la estacion (y del Hashi Lab). Coordenadas OSM.</description><styleUrl>#s_actividad</styleUrl><Point><coordinates>135.7445,34.98745,0</coordinates></Point></Placemark>
+Gran parque al lado de la estacion de Kioto: pradera (Shibafu Hiroba), jardin Suzaku y una ZONA DE JUEGOS infantil con chorros de AGUA en verano. Perfecto para soltar a los ninos cerca de la estacion (y del Hashi Lab). Coordenadas OSM. Agua: arroyo artificial poco profundo (Kawara) para mojarse los pies gratis, y en verano instala una zona temporal de piscinas e hinchables acuaticos.</description><styleUrl>#s_actividad</styleUrl><Point><coordinates>135.7445,34.98745,0</coordinates></Point></Placemark>
 <Placemark><name>Hisaya Odori Park (césped y juegos, Sakae)</name><description>Ciudad: Nagoya
 Zona: Sakae (junto a vuestro hotel The b Nagoya)
 Estacion: Hisaya-odori / Sakae
@@ -697,11 +738,12 @@ PARQUE ESTRELLA para ninos: en verano abre la Rainbow Pool (gran complejo de PIS
 Zona: Sumida-ku (junto al rio, zona NE)
 Estacion: Higashi-Mukojima / Keisei-Hikifune
 Parque junto al rio Sumida en el NE (cerca de vuestra base de Iriya): juegos infantiles y zona de AGUA (jabu-jabu) en verano para los peques. Opcion rapida para refrescarse sin cruzar la ciudad. Coordenadas OSM.</description><styleUrl>#s_actividad</styleUrl><Point><coordinates>139.81418,35.73297,0</coordinates></Point></Placemark>
-<Placemark><name>Spa World (piscinas + onsen)</name><description>Ciudad: Osaka
+<Placemark><name>Spa World (parque acuático cubierto + onsen)</name><description>Ciudad: Osaka
 Zona: Shinsekai (junto a vuestra base)
 Estacion: Dobutsuen-mae / Shin-Imamiya
-Horario: ~10:00-22:45 (zona de piscinas en temporada; confirmar)
-Gran complejo de banos termales con ZONA DE PISCINAS (water park) abierta en verano: toboganes y piscinas para ninos, ademas de onsen por plantas tematicas (Europa/Asia). Justo al lado de vuestro alojamiento en Shinsekai/Ebisucho: buena opcion de agua/refresco a mediodia sin desplazarse. OJO: normas sobre tatuajes y horarios de la zona de piscinas (confirmar). Coordenadas OSM.</description><styleUrl>#s_actividad</styleUrl><Point><coordinates>135.50557,34.65017,0</coordinates></Point></Placemark>
+Horario: Complejo ~10:00-22:45 (zona de piscinas/toboganes puede tener horario propio; confirmar)
+Gran complejo de ocio acuatico JUNTO A VUESTRA BASE (Shinsekai/Ebisucho). Tiene tres partes: 1) PARQUE ACUATICO CUBIERTO con TOBOGANES y piscinas (zona &#x27;Spa Pool&#x27;, bajo techo y climatizada -&gt; sirve con cualquier tiempo y es refugio del calor; en algunas piscinas se puede ir con BANADOR, apto para ninos); 2) ONSEN y banos termales por plantas tematicas (zona Europa y zona Asia, que se alternan por sexos segun el mes; aqui se entra sin banador, desnudo y separado por sexos, como en todo onsen); 3) saunas y zona de descanso. Abierto todo el ano (no depende del verano, al ser cubierto). OJO: normas sobre TATUAJES (pueden impedir el acceso a la zona de onsen) y tarifas distintas para piscinas vs onsen; confirmar horarios de cada zona. Coordenadas OSM.
+https://www.spaworld.co.jp/</description><styleUrl>#s_actividad</styleUrl><Point><coordinates>135.50557,34.65017,0</coordinates></Point></Placemark>
 <Placemark><name>Kyoto Samurai &amp; Ninja Museum (con experiencia)</name><description>Ciudad: Kioto
 Zona: Centro (Nakagyo, Teramachi)
 Estacion: Sanjo / Kyoto-Shiyakusho-mae
@@ -720,8 +762,114 @@ Gran complejo de ocio cerca de Nagoya (en Kuwana, Mie): parque de atracciones Na
 Zona: Kuwana, Mie (dentro de Nagashima Spa Land)
 Estacion: Kuwana / bus desde Nagoya
 Uno de los parques acuaticos mas grandes de Japon (dentro de Nagashima Spa Land): multiples piscinas y toboganes gigantes, abierto en VERANO. Ideal para los ninos y para el calor de julio. Confirmar fechas de apertura de temporada. Coordenadas OSM.</description><styleUrl>#s_actividad</styleUrl><Point><coordinates>136.72823,35.02921,0</coordinates></Point></Placemark>
+<Placemark><name>KidZania Tokyo</name><description>Ciudad: Tokio
+Zona: Toyosu (LaLaport)
+Ciudad tematica donde los ninos hacen de profesiones (bomberos, policia, panaderia...). CUBIERTO. Edades 3-15 · ~¥5.000-5.500/nino · reserva mismo dia OK · 5-6 h. Coordenadas OSM.</description><styleUrl>#s_actividad</styleUrl><Point><coordinates>139.79135,35.65631,0</coordinates></Point></Placemark>
+<Placemark><name>LEGOLAND Discovery Center Tokyo</name><description>Ciudad: Tokio
+Zona: Odaiba (Decks)
+Centro de ocio LEGO CUBIERTO (distinto del parque grande de Nagoya): zonas de construccion, atracciones suaves, 4D. Edades 3-8 · desde ~¥2.350 · reservar online · 2-3 h. Coordenadas OSM.</description><styleUrl>#s_actividad</styleUrl><Point><coordinates>139.77567,35.62882,0</coordinates></Point></Placemark>
+<Placemark><name>LEGOLAND Discovery Center Osaka</name><description>Ciudad: Osaka
+Zona: Tempozan (puerto)
+Centro de ocio LEGO CUBIERTO (distinto del parque grande de Nagoya). Edades 3-8 · desde ~¥2.350 · reservar online · 2-3 h. Coordenadas OSM.</description><styleUrl>#s_actividad</styleUrl><Point><coordinates>135.43045,34.65616,0</coordinates></Point></Placemark>
+<Placemark><name>Tokyo Joypolis</name><description>Ciudad: Tokio
+Zona: Odaiba (Decks)
+Parque de atracciones CUBIERTO de Sega: simuladores, realidad virtual, montana rusa indoor. Edades 7+ (mejor el de 11) · entrada ~¥1.200 (atracciones con pase/aparte) · sin reserva · 2-5 h. Coordenadas OSM.</description><styleUrl>#s_actividad</styleUrl><Point><coordinates>139.7753,35.62872,0</coordinates></Point></Placemark>
+<Placemark><name>NOBOLT</name><description>Ciudad: Fukuoka
+Zona: Fukuoka (fuera de vuestra ruta actual)
+Parque de retos fisicos/escalada y atracciones de actividad CUBIERTO. Edades 4+ · ~¥1.000-3.000 · reservar online · 2-3 h. OJO: esta en Fukuoka, que NO esta en vuestra ruta actual. Coordenadas OSM.</description><styleUrl>#s_actividad</styleUrl><Point><coordinates>130.32121,33.59647,0</coordinates></Point></Placemark>
+<Placemark><name>Kids Plaza Osaka</name><description>Ciudad: Osaka
+Zona: Ogimachi (junto a Ogimachi Park)
+Museo INTERACTIVO para ninos: experimentos, juego de roles y una estructura gigante trepable (de Niki de Saint Phalle). CUBIERTO. Edades 0-12 · ~¥500-800 · sin reserva · 2-4 h. Coordenadas OSM.</description><styleUrl>#s_actividad</styleUrl><Point><coordinates>135.51027,34.70453,0</coordinates></Point></Placemark>
+<Placemark><name>Grand Green Osaka (fuentes/agua, Umekita)</name><description>Ciudad: Osaka
+Zona: Umekita, junto a la estación de Osaka
+Estacion: Osaka / Umeda
+Parque urbano nuevo en Umekita (junto a la estacion de Osaka): fuentes interactivas y laminas de agua poco profundas donde los ninos corren descalzos y se refrescan entre visitas. Gratis, en pleno centro. Coordenadas OSM.</description><styleUrl>#s_actividad</styleUrl><Point><coordinates>135.49346,34.70431,0</coordinates></Point></Placemark>
+<Placemark><name>Grand Front Osaka (plaza de agua)</name><description>Ciudad: Osaka
+Zona: Junto a la estación de Osaka
+Estacion: Osaka / Umeda
+Complejo junto a la estacion de Osaka con plazas modernas, laminas de agua y surtidores para que los ninos se mojen. Tiendas y restaurantes (refugio del calor). Gratis el agua exterior. Coordenadas OSM.</description><styleUrl>#s_actividad</styleUrl><Point><coordinates>135.49474,34.70396,0</coordinates></Point></Placemark>
+<Placemark><name>Parque Daisen (Jabujabu Hiroba)</name><description>Ciudad: Osaka
+Zona: Sakai (sur)
+Estacion: Mozu / Sakai
+Gran parque publico en Sakai con &#x27;Jabujabu Hiroba&#x27;: zona GRATUITA de chorros de agua y fuentes para que los ninos jueguen en julio-agosto. Junto a los kofun (tumulos) de Mozu. Coordenadas OSM.</description><styleUrl>#s_actividad</styleUrl><Point><coordinates>135.48192,34.55863,0</coordinates></Point></Placemark>
+<Placemark><name>Parque Oizumi Ryokuchi (Jabujabu Hiroba)</name><description>Ciudad: Osaka
+Zona: Sakai (sur)
+Estacion: Shin-Kanaoka
+Gran parque de Sakai con &#x27;Jabujabu Hiroba&#x27;: chorros y fuentes de agua GRATIS para ninos en verano, ademas de amplios cespedes y zonas de juego. Coordenadas OSM.</description><styleUrl>#s_actividad</styleUrl><Point><coordinates>135.5281,34.56573,0</coordinates></Point></Placemark>
+<Placemark><name>Río Kamo - Delta de Demachiyanagi (piedras-tortuga)</name><description>Ciudad: Kioto
+Zona: Centro-norte (Demachiyanagi/Sanjo)
+Estacion: Demachiyanagi
+La orilla del rio Kamo (a la altura del Delta de Demachiyanagi o del puente Sanjo): baja y segura, con bloques de piedra en forma de TORTUGA para cruzar saltando y mojarse los pies en agua corriente. Favorito de las familias locales al atardecer. Gratis. Coordenadas OSM.</description><styleUrl>#s_actividad</styleUrl><Point><coordinates>135.77174,35.03012,0</coordinates></Point></Placemark>
+<Placemark><name>Kodomo-no-Rakuen (parque infantil + zona de agua)</name><description>Ciudad: Kioto
+Zona: Norte (Takaragaike)
+Estacion: Takaragaike (Eizan/metro)
+Uno de los mejores parques infantiles GRATIS de Kioto (en Takaragaike): columpios y juegos y, en verano, zona de agua &#x27;Shinsui Kukan&#x27; con piscinas de chapoteo de 10-30 cm rodeadas de arboles y SOMBRA. Ideal para los peques y el calor. Coordenadas APROX; pasar enlace para fijar.</description><styleUrl>#s_actividad</styleUrl><Point><coordinates>135.788,35.056,0</coordinates></Point></Placemark>
+<Placemark><name>Parque Ogimachi (juegos + arroyo de verano)</name><description>Ciudad: Osaka
+Zona: Kita-ku (junto a Kids Plaza Osaka)
+Estacion: Ogimachi / Tenma
+Parque del centro de Osaka con gran zona de juegos infantiles y un arroyo poco profundo en verano para chapotear. Justo AL LADO del museo interactivo Kids Plaza Osaka (aire acondicionado para las horas de calor). Combina con el Castillo de Osaka (pocas paradas de metro). Coordenadas OSM.</description><styleUrl>#s_actividad</styleUrl><Point><coordinates>135.50915,34.70416,0</coordinates></Point></Placemark>
+<Placemark><name>Tempozan Marketplace (plaza con chorros de agua)</name><description>Ciudad: Osaka
+Zona: Tempozan (bahía), Minato-ku
+Estacion: Osakako
+Centro comercial de la bahia; en su plaza exterior suelen instalar pequenos CHORROS de agua en el pavimento en julio-agosto para refrescarse frente al mar. Punto de salida del barco Santa Maria. (Nota: el acuario Kaiyukan esta al lado, pero es de animales en cautividad y se omite salvo que lo pidas.) Coordenadas OSM.</description><styleUrl>#s_actividad</styleUrl><Point><coordinates>135.4303,34.65597,0</coordinates></Point></Placemark>
+<Placemark><name>Barco Santa María (crucero por la bahía)</name><description>Ciudad: Osaka
+Zona: Tempozan (puerto), Minato-ku
+Estacion: Osakako
+Crucero turistico en una replica de la nao Santa Maria por la bahia de Osaka (unos 45 min). Vistas del puerto y la noria; divertido para los ninos y con brisa marina. Sale junto al Tempozan Marketplace. Coordenadas OSM.</description><styleUrl>#s_actividad</styleUrl><Point><coordinates>135.42829,34.65505,0</coordinates></Point></Placemark>
+<Placemark><name>Río Katsura - orilla del Togetsukyo (pies al agua + barcas)</name><description>Ciudad: Kioto
+Zona: Arashiyama (oeste)
+Estacion: Arashiyama (Randen/Hankyu/JR)
+Orilla amplia y poco profunda del rio Katsura junto al puente Togetsukyo: quitarse los zapatos y mojar los pies en agua limpia, o alquilar una barca de remos a la sombra. Refugio de agua de la zona de Arashiyama/Sagano (ir a primera hora). Coordenadas OSM.</description><styleUrl>#s_actividad</styleUrl><Point><coordinates>135.67776,35.01287,0</coordinates></Point></Placemark>
+<Placemark><name>Ashiyu estación Randen Arashiyama (baño de pies)</name><description>Ciudad: Kioto
+Zona: Arashiyama (andén Randen)
+Estacion: Arashiyama (Randen)
+Bano de pies TERMAL (ashiyu) en el propio anden de la estacion Randen de Arashiyama: para descansar los pies antes de volver. Economico (pequena tarifa). Coordenadas ancladas al terminal Randen Arashiyama (el geocodificador habia devuelto otra estacion Randen).</description><styleUrl>#s_actividad</styleUrl><Point><coordinates>135.67785,35.00985,0</coordinates></Point></Placemark>
+<Placemark><name>Río Kamo - orillas de Sanjo/Shijo (refresco al atardecer)</name><description>Ciudad: Kioto
+Zona: Centro (junto a Pontocho/Gion)
+Estacion: Sanjo / Gion-Shijo
+El rio Kamo a la altura de los puentes Sanjo/Shijo: paseo de cesped en la orilla, agua cristalina hasta los tobillos, punto de encuentro de familias locales al ATARDECER para refrescarse con la brisa. Junto a Pontocho y Gion. Coordenadas OSM.</description><styleUrl>#s_actividad</styleUrl><Point><coordinates>135.77172,35.00904,0</coordinates></Point></Placemark>
+<Placemark><name>Parque Sumida (Shinsui Terrace, chorros + Skytree)</name><description>Ciudad: Tokio
+Zona: Asakusa (orilla del Sumida)
+Estacion: Asakusa
+Parque a orillas del rio Sumida, a 5 min de Senso-ji: zona de CHORROS de agua en el suelo (Shinsui Terrace) con vistas directas a la Tokyo Skytree. Tambien es la zona del Hanabi. Coordenadas OSM.</description><styleUrl>#s_actividad</styleUrl><Point><coordinates>139.80314,35.71551,0</coordinates></Point></Placemark>
+<Placemark><name>Hinokicho Park / Ashimizu (Tokyo Midtown)</name><description>Ciudad: Tokio
+Zona: Roppongi (junto a Azabudai)
+Estacion: Roppongi
+Jardin exterior de Tokyo Midtown; en julio-agosto habilitan el arroyo urbano &#x27;Ashimizu&#x27; para sentarse en el borde y remojar los pies a la sombra. Cerca de Azabudai Hills (teamLab Borderless). Coordenadas OSM.</description><styleUrl>#s_actividad</styleUrl><Point><coordinates>139.73263,35.66683,0</coordinates></Point></Placemark>
+<Placemark><name>Parque Ikebukuro Nishiguchi (Global Ring, fuente)</name><description>Ciudad: Tokio
+Zona: Ikebukuro (oeste)
+Estacion: Ikebukuro
+Plaza del Global Ring con gran FUENTE de chorros a ras de suelo que refresca la plaza. Cerca, el Parque Minami-Ikebukuro (cesped y terrazas a la sombra) y Sunshine City (Pokemon Center) para el calor. Coordenadas OSM.</description><styleUrl>#s_actividad</styleUrl><Point><coordinates>139.70901,35.73017,0</coordinates></Point></Placemark>
+<Placemark><name>Parque Shinjuku Chuo (Jabujabu-ike)</name><description>Ciudad: Tokio
+Zona: Shinjuku (tras el Tōchō)
+Estacion: Tochomae / Shinjuku
+Parque detras de los rascacielos del Gobierno Metropolitano; en verano abre &#x27;Jabujabu-ike&#x27;, zona GRATIS con cascadas suaves y piscinas poco profundas para ninos de primaria. Coordenadas OSM.</description><styleUrl>#s_actividad</styleUrl><Point><coordinates>139.68927,35.69038,0</coordinates></Point></Placemark>
+<Placemark><name>Miyashita Park (azotea, niebla)</name><description>Ciudad: Tokio
+Zona: entre Shibuya y Harajuku
+Estacion: Shibuya
+Parque en AZOTEA entre Shibuya y Harajuku con cesped y fuentes de NIEBLA pulverizada (mist) para bajar la temperatura. Al lado, el paseo Shibuya Stream junto a un canal con terrazas a la sombra. Coordenadas OSM.</description><styleUrl>#s_actividad</styleUrl><Point><coordinates>139.70193,35.66196,0</coordinates></Point></Placemark>
+<Placemark><name>Yagiri no Watashi + Parque Shibamata (río Edo)</name><description>Ciudad: Tokio
+Zona: Shibamata (orilla del río Edo)
+Estacion: Shibamata
+Parque de Shibamata pegado al rio Edo: alli sale el &#x27;Yagiri no Watashi&#x27;, la ultima BARCA de remos tradicional que cruza el rio Edo, paseo corto y muy fresco con ninos. Combina con el dia de Shibamata. Coordenadas OSM.</description><styleUrl>#s_actividad</styleUrl><Point><coordinates>139.88298,35.75923,0</coordinates></Point></Placemark>
+<Placemark><name>Parque Mizumoto (canales y arroyos)</name><description>Ciudad: Tokio
+Zona: Katsushika (NE, ribera)
+Estacion: bus desde Shibamata/Kanamachi
+El mayor parque ribereno de Tokio: canales sombreados, pasarelas de madera sobre el agua y arroyos donde los ninos locales juegan con redes buscando pececillos y cangrejos en julio. A pocos min en bus de Shibamata. Coordenadas OSM. (Las zonas de chapoteo con chorros se llaman &#x27;jabujabu-ike&#x27;.)</description><styleUrl>#s_actividad</styleUrl><Point><coordinates>139.86942,35.78784,0</coordinates></Point></Placemark>
+<Placemark><name>Parque Heiwa-no-Mori (zona acuática, Nakano)</name><description>Ciudad: Tokio
+Zona: Nakano (10 min de Nakano Broadway)
+Estacion: Nakano / Numabukuro
+Parque a 10 min a pie de Nakano Broadway; en julio abre su zona acuatica GRATIS (&#x27;jabujabu-ike&#x27;) con laminas de agua limpia y un circuito de obstaculos de madera. Buen contrapunto al dia otaku de interior. Coordenadas OSM.</description><styleUrl>#s_actividad</styleUrl><Point><coordinates>139.66203,35.71654,0</coordinates></Point></Placemark>
+<Placemark><name>Kawagoe Aquatic Park (parque acuático)</name><description>Ciudad: Tokio
+Zona: Kawagoe (afueras)
+Estacion: Kawagoe
+Gran parque acuatico municipal en las afueras de Kawagoe: piscinas de OLAS, rio lento y TOBOGANES a precio economico. Abre a mediados de julio. Opcion de tarde del dia de Kawagoe. Coordenadas OSM.</description><styleUrl>#s_actividad</styleUrl><Point><coordinates>139.45036,35.91325,0</coordinates></Point></Placemark>
+<Placemark><name>Parque Kawasaki Daishi (juegos de agua)</name><description>Ciudad: Tokio
+Zona: Kawasaki-ku (junto al templo Kawasaki Daishi)
+Estacion: Kawasakidaishi
+Parque junto al templo Kawasaki Daishi con gran zona de JUEGOS DE AGUA (&#x27;jabujabu-ike&#x27;) y arroyos poco profundos, muy popular entre las familias en verano. NOTA: esta en Kawasaki-ku (este), lejos del Museo Doraemon (Tama-ku); seria otra zona de Kawasaki. Coordenadas OSM.</description><styleUrl>#s_actividad</styleUrl><Point><coordinates>139.7314,35.5317,0</coordinates></Point></Placemark>
 </Folder>
-<Folder><name>restaurante (31)</name>
+<Folder><name>restaurante (36)</name>
 <Placemark><name>Itamae Sushi Shinbashi</name><description>Ciudad: Tokio
 Zona: Shinbashi, Minato-ku
 Estacion: Shinbashi (JR y lineas Ginza/Asakusa, metro + Yurikamome)
@@ -741,7 +889,7 @@ Bar de gyoza muy popular en el callejon de Pontocho, junto al rio Kamo. Especial
 <Placemark><name>551 Horai (butaman) - Namba</name><description>Ciudad: Osaka
 Zona: Namba (Nanba) - tienda principal
 Estacion: Namba (lineas Midosuji/Yotsubashi/Sennichimae, metro + Nankai/Kintetsu)
-Institucion de Osaka para butaman (bollo al vapor relleno de cerdo), recien hechos al vapor; tambien venden shumai. Muy popular, suele haber cola. CADENA de Kansai con muchos puntos (estaciones, grandes almacenes); coordenadas puestas en la tienda principal de Namba como referencia, reasignable a la sucursal que caiga en la ruta. Namba queda a ~10 min de vuestro alojamiento en Ebisucho/Shinsekai. Coordenadas APROXIMADAS; pasar enlace de Google Maps para fijar el local.
+Institucion de Osaka para butaman (bollo al vapor relleno de cerdo), recien hechos al vapor; tambien venden shumai. Muy popular, suele haber cola. CADENA de Kansai con muchos puntos (estaciones, grandes almacenes); coordenadas puestas en la tienda principal de Namba como referencia, reasignable a la sucursal que caiga en la ruta. Namba queda a ~10 min de vuestro alojamiento en Ebisucho/Shinsekai. Coordenadas APROXIMADAS; pasar enlace de Google Maps para fijar el local. Para ninos: bollo de cerdo al vapor simple, perfecto para coger y llevar en la mano.
 https://www.551horai.co.jp/</description><styleUrl>#s_restaurante</styleUrl><Point><coordinates>135.5015,34.666,0</coordinates></Point></Placemark>
 <Placemark><name>A Happy Pancake (tortitas souffle) - Osaka</name><description>Ciudad: Osaka
 Zona: Shinsaibashi (referencia)
@@ -850,6 +998,26 @@ Zona: Kibune (norte, línea Eizan)
 Estacion: Kibune-guchi (Eizan) + bus/paseo
 Horario: Nagashi somen ~11:00-16:00 (temporada de verano; coger numero, sin reserva)
 El sitio clasico de Kibune para el NAGASHI SOMEN: fideos frios que bajan por una cana de BAMBU con agua del rio y hay que pescarlos con los palillos (divertidisimo para los ninos). Tambien tiene kawadoko (plataformas sobre el rio). El nagashi somen es solo a mediodia y NO acepta reservas (se coge numero por la manana y suele haber cola); el kawadoko si se reserva. Combina con Kibune + Kurama Onsen. Coordenadas OSM.</description><styleUrl>#s_restaurante</styleUrl><Point><coordinates>135.76393,35.1249,0</coordinates></Point></Placemark>
+<Placemark><name>Hanadako (takoyaki) - Umeda</name><description>Ciudad: Osaka
+Zona: Umeda (barra para comer de pie)
+Estacion: Umeda / Osaka
+TAKOYAKI (bolas de pulpo) de los mejores de Osaka, barra para comer de pie (rapido). Version para ninos: dejar enfriar 2-3 min (van ardiendo por dentro) y pedir con queso o sin pulpo si lo rechazan. Coordenadas APROX; pasar enlace para fijar.</description><styleUrl>#s_restaurante</styleUrl><Point><coordinates>135.4975,34.7025,0</coordinates></Point></Placemark>
+<Placemark><name>Chibo (okonomiyaki) - Dotonbori</name><description>Ciudad: Osaka
+Zona: Dotonbori
+Estacion: Namba / Dotonbori
+OKONOMIYAKI (tortilla-crepe japonesa) con pisos y mesas donde te lo cocinan. Version para ninos: butatama (cerdo + huevo) y compartir uno entre varios. Coordenadas OSM.</description><styleUrl>#s_restaurante</styleUrl><Point><coordinates>135.5039,34.66884,0</coordinates></Point></Placemark>
+<Placemark><name>Kushikatsu Daruma (Shinsekai)</name><description>Ciudad: Osaka
+Zona: Shinsekai (cerca de vuestra base)
+Estacion: Shinsekai / Ebisucho
+KUSHIKATSU (brochetas rebozadas y fritas), crujientes y en bocados. Version para ninos: trozos pequenos; REGLA del local: se moja la salsa UNA sola vez (nada de doble mojado). Ir a mediodia para evitar colas. Esta al lado de vuestro alojamiento. Coordenadas APROX; pasar enlace para fijar.</description><styleUrl>#s_restaurante</styleUrl><Point><coordinates>135.506,34.6522,0</coordinates></Point></Placemark>
+<Placemark><name>Dotonbori Imai (kitsune udon)</name><description>Ciudad: Osaka
+Zona: Dotonbori
+Estacion: Namba / Dotonbori
+UDON clasico y tranquilo con mesas. Version para ninos: KITSUNE UDON (fideos blandos, tofu dulce, caldo suave): facil de comer y nada picante. Coordenadas OSM.</description><styleUrl>#s_restaurante</styleUrl><Point><coordinates>135.50271,34.66856,0</coordinates></Point></Placemark>
+<Placemark><name>Cadenas &#x27;a prueba de niños&#x27; (comodín Osaka)</name><description>Ciudad: Osaka
+Zona: por toda la ciudad (ej. Dotonbori/Namba)
+Estacion: varias
+LA COMIDA DEL RECHAZO (plan B cuando no quieren probar nada): sushi en cinta (Kura Sushi, Sushiro), curry suave (CoCo Ichibanya), pasta/pizza barata (Saizeriya), y onigiri/bocados sencillos de konbini (7-Eleven, Lawson, FamilyMart). Hay sucursales por todas partes; util para asegurar que comen algo.</description><styleUrl>#s_restaurante</styleUrl><Point><coordinates>135.5013,34.6686,0</coordinates></Point></Placemark>
 </Folder>
 <Folder><name>transporte (2)</name>
 <Placemark><name>Kyo-train Garaku (tren tematico Hankyu)</name><description>Ciudad: Osaka
