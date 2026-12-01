@@ -1,10 +1,39 @@
 {
   "gastos": [
-    { "id": "aloja-osaka", "categoria": "Alojamiento", "concepto": "Osaka — Sanmi Tsutenkaku 502 (11–15 jul)", "importe": 171, "pagado": "Davinia" },
-    { "id": "aloja-kioto", "categoria": "Alojamiento", "concepto": "Kioto — Mibu, Nakagyō-ku (15–19 jul)", "importe": 371, "pagado": "Davinia" },
-    { "id": "aloja-iga", "categoria": "Alojamiento", "concepto": "Iga — Route Inn Grantia (19–20 jul)", "importe": 113, "pagado": "Davinia" },
-    { "id": "aloja-nagoya", "categoria": "Alojamiento", "concepto": "Nagoya — The b Nagoya (20–21 jul)", "importe": 57, "pagado": "Davinia" },
-    { "id": "aloja-tokio", "categoria": "Alojamiento", "concepto": "Tokio — Louis Stage Iriya (23 jul–1 ago)", "importe": 1262, "pagado": "Davinia" },
-    { "id": "vuelos", "categoria": "Vuelos", "concepto": "Air China · Madrid→Osaka / Haneda→Madrid (2 adultos + 2 niños)", "importe": 4103.46, "pagado": "Samuel" }
+    {
+      "id": "aloja-osaka",
+      "categoria": "Alojamiento",
+      "concepto": "Osaka — Sanmi Tsutenkaku 502 (11–15 jul)",
+      "importe": 171,
+      "pagado": "Davinia"
+    },
+    {
+      "id": "aloja-kioto",
+      "categoria": "Alojamiento",
+      "concepto": "Kioto — Mibu, Nakagyō-ku (15–19 jul)",
+      "importe": 371,
+      "pagado": "Davinia"
+    },
+    {
+      "id": "aloja-nagoya",
+      "categoria": "Alojamiento",
+      "concepto": "Nagoya — The b Nagoya (20–21 jul)",
+      "importe": 57,
+      "pagado": "Davinia"
+    },
+    {
+      "id": "aloja-tokio",
+      "categoria": "Alojamiento",
+      "concepto": "Tokio — Louis Stage Iriya (23 jul–1 ago)",
+      "importe": 1262,
+      "pagado": "Davinia"
+    },
+    {
+      "id": "vuelos",
+      "categoria": "Vuelos",
+      "concepto": "Air China · Madrid→Osaka / Haneda→Madrid (2 adultos + 2 niños)",
+      "importe": 4103.46,
+      "pagado": "Samuel"
+    }
   ]
 }

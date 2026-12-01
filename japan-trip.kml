@@ -567,7 +567,7 @@ Sucursal de Animate (anime/manga/merchandising) en Akihabara. Coordenadas APROX 
 <Folder><name>actividad (69)</name>
 <Placemark><name>Torneo de sumo de Nagoya (Nagoya Basho)</name><description>Ciudad: Nagoya
 Estacion: Shiyakusho (linea Meijo, metro de Nagoya), zona IG Arena/castillo -- verificar sede del ano
-Horario: Del dom 11 al dom 25 jul 2027 (15 dias). Puertas ~08:30; combates inferiores desde la manana y division maxima (Makuuchi) ~15:30-18:00. Entradas a la venta general ~mediados de mayo 2027; se agotan muy rapido.
+Horario: Torneo 11–25 jul 2027; sesiones ~08:30–18:00 (Makuuchi, la division alta, ~15:30–18:00). Entradas a la venta desde el 15 may 2027.
 Gran torneo de sumo de julio. FECHA FIJA: del 11 al 25 de julio (ancla el itinerario; comprar entradas con antelacion, se agotan). Sede desde 2025: IG Arena (antes Dolphins Arena / Aichi Prefectural Gymnasium) - VERIFICAR sede y coordenadas para el ano del viaje. Coordenadas aproximadas (zona IG Arena, junto al castillo de Nagoya). ENTRADAS: comprar en la web oficial https://sumo.pia.jp/en (salen a la venta con antelacion y se agotan; reservar en cuanto abran).
 https://sumo.pia.jp/en</description><styleUrl>#s_actividad</styleUrl><Point><coordinates>136.8967,35.1844,0</coordinates></Point></Placemark>
 <Placemark><name>Hashi Lab (hacer tus palillos) - Kyoto Station 2nd store</name><description>Ciudad: Kioto
@@ -1027,7 +1027,7 @@ Zona: Shibuya (varias rutas por el distrito)
 Estacion: Shibuya (estacion); paradas por el distrito
 Minibus comunitario del distrito de Shibuya, el &#x27;Hachiko Bus&#x27;: TARIFA PLANA de 100 YEN por trayecto (muy barato). Conecta zonas del distrito como Daikanyama, Ebisu, Harajuku/Jingumae, Sendagaya, etc., a traves de varias rutas de colores. Comodo y economico para moverse entre barrios de Shibuya sin metro. Verificar la ruta/color que os sirva. Coordenadas en la estacion de Shibuya (referencia).</description><styleUrl>#s_transporte</styleUrl><Point><coordinates>139.7016,35.658,0</coordinates></Point></Placemark>
 </Folder>
-<Folder><name>alojamiento (5)</name>
+<Folder><name>alojamiento (4)</name>
 <Placemark><name>Sanmi Tsutenkaku 502 (alojamiento Osaka - RESERVA TEMPORAL)</name><description>Ciudad: Osaka
 Zona: Ebisucho / Shinsekai (junto a Tsutenkaku), Naniwa-ku
 Estacion: Ebisucho (linea Sakaisuji, metro) ~5 min; cerca de Shin-Imamiya (JR Loop/Nankai) y Namba/Dotonbori ~10 min
@@ -1043,14 +1043,10 @@ Zona: Iriya, Taito-ku (NE, cerca de Ueno/Asakusa)
 Estacion: Iriya (linea Hibiya, metro); cerca de Uguisudani (JR Yamanote) y Ueno
 RESERVA (Booking), 2 adultos + 2 ninos. Precio: 1262 EUR. Fechas CONFIRMADAS: 23 jul -&gt; 1 ago (9 noches). En Iriya (Taito-ku), NORESTE de Tokio. UBICACION: EXCELENTE para Asakusa, Ueno/Ameyoko, Yanaka, Kappabashi, Katsushika/Yotsugi y sobre todo el Sumidagawa Hanabi (rio Sumida, al lado); acceso general por Hibiya + Yamanote (Uguisudani/Ueno). Mas lejos del oeste (Shibuya/Harajuku/Setagaya) y de Kawagoe (via Ueno/Ikebukuro). Coordenadas APROXIMADAS (zona Iriya); confirmar direccion exacta. URL: https://www.booking.com/hotel/jp/yi-you-louis-stage-iriya.es.html
 https://www.booking.com/hotel/jp/yi-you-louis-stage-iriya.es.html</description><styleUrl>#s_alojamiento</styleUrl><Point><coordinates>139.78458,35.72071,0</coordinates></Point></Placemark>
-<Placemark><name>Route Inn Grantia Wakuranoyado Iga-Ueno-jo-mae (RESERVADO)</name><description>Ciudad: Iga
-Zona: Iga-Ueno (frente al castillo), Iga (Mie)
-Estacion: Uenoshi (linea Iga Tetsudo)
-RESERVA (Booking) 113 EUR, noche del 19 jul (check-in 19 -&gt; check-out 20). Hotel Route Inn Grantia con banos tipo onsen (&#x27;Wakuranoyado&#x27;), frente al castillo de Iga-Ueno. Base para el Iga-ryu Ninja Museum (al lado, en Ueno Park). Encaja entre Kioto y Nagoya. Coordenadas aprox (Iga-Ueno); confirmar direccion exacta.</description><styleUrl>#s_alojamiento</styleUrl><Point><coordinates>136.12436,34.76706,0</coordinates></Point></Placemark>
 <Placemark><name>The b Nagoya (RESERVADO)</name><description>Ciudad: Nagoya
 Zona: zona Sakae/centro de Nagoya
 Estacion: Sakae / Nagoya Station segun ubicacion (metro)
-RESERVA (Booking) 57 EUR, noche del 20 jul (check-in 20 -&gt; check-out 21). Hotel &#x27;the b nagoya&#x27; en el centro de Nagoya. Base para el sumo (castillo/IG Arena) y para Kinjofuto (Maglev/Legoland) antes de seguir a Izu. Coordenadas aprox; confirmar direccion exacta.</description><styleUrl>#s_alojamiento</styleUrl><Point><coordinates>136.90987,35.16681,0</coordinates></Point></Placemark>
+Hotel base en Nagoya (Sakae), 4 noches 19–23 jul (ampliado). Excursiones desde aqui: sumo, Nagashima (parque acuatico) e Iga (ninjas).</description><styleUrl>#s_alojamiento</styleUrl><Point><coordinates>136.90987,35.16681,0</coordinates></Point></Placemark>
 </Folder>
 </Document>
 </kml>
