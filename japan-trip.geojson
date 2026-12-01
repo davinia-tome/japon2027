@@ -5089,6 +5089,30 @@
         "marker-color": "#bc1a1a",
         "marker-symbol": "religious-shinto"
       }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          135.50557,
+          34.65017
+        ]
+      },
+      "properties": {
+        "name": "Spa World (piscinas + onsen)",
+        "category": "actividad",
+        "city": "Osaka",
+        "area": "Shinsekai (junto a vuestra base)",
+        "station": "Dobutsuen-mae / Shin-Imamiya",
+        "notes": "Gran complejo de banos termales con ZONA DE PISCINAS (water park) abierta en verano: toboganes y piscinas para ninos, ademas de onsen por plantas tematicas (Europa/Asia). Justo al lado de vuestro alojamiento en Shinsekai/Ebisucho: buena opcion de agua/refresco a mediodia sin desplazarse. OJO: normas sobre tatuajes y horarios de la zona de piscinas (confirmar). Coordenadas OSM.",
+        "hours": "~10:00-22:45 (zona de piscinas en temporada; confirmar)",
+        "url": null,
+        "priority": "alta",
+        "day": null,
+        "marker-color": "#27ae60",
+        "marker-symbol": "swimming"
+      }
     }
   ]
 }

@@ -117,11 +117,11 @@
           "a": "Nara (~45 min, Kintetsu/JR)"
         },
         {
-          "n": "Vuelta a mediodía — piscina/descanso",
+          "n": "Vuelta a mediodía — descanso en el hotel (con AC). Opción de agua: Spa World (piscinas), al lado de la base",
           "h": "tarde"
         }
       ],
-      "mediodia": "Vuelta a Osaka a descansar/piscina en el hotel (Nara se hace a primera hora).",
+      "mediodia": "Vuelta a Osaka a descansar en el hotel (con AC) — el hotel NO tiene piscina; si queréis agua, Spa World (zona de piscinas) está junto a la base en Shinsekai. Nara se hace a primera hora.",
       "pts": [
         {
           "n": "Nara (Parque de Nara)",
@@ -137,6 +137,11 @@
           "n": "Naramachi (barrio antiguo)",
           "lat": 34.678,
           "lng": 135.829
+        },
+        {
+          "n": "Spa World (piscinas + onsen)",
+          "lat": 34.65017,
+          "lng": 135.50557
         }
       ]
     },
