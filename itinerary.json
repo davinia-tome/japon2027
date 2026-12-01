@@ -463,24 +463,34 @@
       "d": 12,
       "fecha": "jue 22 jul",
       "ciudad": "Nagoya",
-      "titulo": "Día libre en Nagoya (flexible)",
+      "titulo": "Nagoya: Parque Ghibli (tentativo)",
       "alojamiento": "The b Nagoya — Sakae (19–23 jul · AMPLIAR a 4 noches)",
       "items": [
         {
-          "n": "Día a elegir: descanso, repetir Nagashima, o Nagoya ciudad (Hisaya Odori Park / Legoland / Sakae)",
-          "a": "Nagoya",
+          "n": "Parque Ghibli (Moricoro Park, ~1 h en Linimo) — TENTATIVO: requiere entradas por sorteo con antelación",
+          "a": "Nagakute (Aichi)",
+          "h": "10:00–17:00 aprox",
           "kids": true
-        }
-      ],
-      "mediodia": "Día colchón antes de Tokio: piscina/parque o descanso; si hace mucho calor, Legoland o volver a Nagashima.",
-      "pts": [
-        {
-          "n": "Hisaya Odori Park (césped y juegos, Sakae)",
-          "lat": 35.16737,
-          "lng": 136.90883
         },
         {
-          "n": "The b Nagoya (RESERVADO)",
+          "n": "Si no hay entradas: día libre en Nagoya (Legoland/Hisaya Odori) o repetir Nagashima",
+          "a": "Nagoya"
+        }
+      ],
+      "mediodia": "Si cae el Parque Ghibli: el Grand Warehouse es cubierto (❄️) para el mediodía. Si no, plan de agua/parque o descanso antes de Tokio.",
+      "pts": [
+        {
+          "n": "Parque Ghibli (Ghibli Park)",
+          "lat": 35.17512,
+          "lng": 137.08877
+        },
+        {
+          "n": "Hisaya Odori Park",
+          "lat": 35.171,
+          "lng": 136.908
+        },
+        {
+          "n": "The b Nagoya",
           "lat": 35.16681,
           "lng": 136.90987
         }

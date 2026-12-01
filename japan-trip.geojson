@@ -6617,6 +6617,30 @@
         "marker-color": "#27ae60",
         "marker-symbol": "park"
       }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          137.08877,
+          35.17512
+        ]
+      },
+      "properties": {
+        "name": "Parque Ghibli (Ghibli Park)",
+        "category": "actividad",
+        "city": "Nagoya",
+        "area": "Moricoro Park, Nagakute (Aichi) — ~1 h de Nagoya por el Linimo",
+        "station": "Ai-Chikyuhaku-kinen-koen (Linimo)",
+        "notes": "Parque tematico del Studio Ghibli dentro del Moricoro Park, a ~1 h de Nagoya. Varias areas (Grand Warehouse cubierto, Valle de las Brujas, Colina de la Juventud...). OJO: ENTRADAS con fecha/hora por SORTEO y con mucha antelacion (se agotan); hay que comprar area por area. Plan TENTATIVO para el dia libre. Coordenadas OSM.",
+        "hours": "10:00-17:00 aprox (confirmar; cerrado algunos martes)",
+        "url": "https://ghibli-park.jp/en/",
+        "priority": "media",
+        "day": null,
+        "marker-color": "#e67e22",
+        "marker-symbol": "star"
+      }
     }
   ]
 }
