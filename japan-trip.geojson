@@ -5113,6 +5113,390 @@
         "marker-color": "#27ae60",
         "marker-symbol": "swimming"
       }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          135.80859,
+          35.06345
+        ]
+      },
+      "properties": {
+        "name": "Ruriko-in (瑠璃光院)",
+        "category": "visita",
+        "city": "Kioto",
+        "area": "Yase (NE, montañas de Hiei)",
+        "station": "Yase-Hieizanguchi (Eizan)",
+        "notes": "Templo poco masificado y de apertura limitada (temporadas de primavera/otono): famoso por el REFLEJO del jardin sobre las mesas laqueadas. Confirmar fechas de apertura y si abre en julio. Coordenadas OSM.",
+        "hours": null,
+        "url": null,
+        "priority": "media",
+        "day": null,
+        "marker-color": "#bc1a1a",
+        "marker-symbol": "religious-shinto"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          135.77374,
+          35.00026
+        ]
+      },
+      "properties": {
+        "name": "Kennin-ji (建仁寺)",
+        "category": "visita",
+        "city": "Kioto",
+        "area": "Gion (Higashiyama)",
+        "station": "Gion-Shijo / Kiyomizu-Gojo",
+        "notes": "El templo zen mas antiguo de Kioto, en pleno Gion pero tranquilo: famosos biombos de los dioses del viento y el trueno (reproduccion) y un dragon gemelo en el techo. Jardines serenos. Coordenadas OSM.",
+        "hours": null,
+        "url": null,
+        "priority": "media",
+        "day": null,
+        "marker-color": "#bc1a1a",
+        "marker-symbol": "religious-shinto"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          135.78893,
+          35.01733
+        ]
+      },
+      "properties": {
+        "name": "Okazaki-jinja (岡崎神社, santuario de los conejos)",
+        "category": "visita",
+        "city": "Kioto",
+        "area": "Okazaki (Higashiyama norte)",
+        "station": "Higashiyama (Tozai)",
+        "notes": "Santuario pequeno y poco concurrido dedicado a los conejos (okashira): estatuas y amuletos de conejo. Tranquilo, cerca del Heian-jingu. Coordenadas OSM.",
+        "hours": null,
+        "url": null,
+        "priority": "media",
+        "day": null,
+        "marker-color": "#bc1a1a",
+        "marker-symbol": "religious-shinto"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          133.90206,
+          34.24112
+        ]
+      },
+      "properties": {
+        "name": "Kibune Kawadoko (comida sobre el río)",
+        "category": "restaurante",
+        "city": "Kioto",
+        "area": "Kibune (norte, Eizan)",
+        "station": "Kibune-guchi (Eizan)",
+        "notes": "Experiencia de verano: comer en plataformas (kawadoko) suspendidas SOBRE EL RIO en Kibune, con el agua corriendo debajo (muy fresco). Reservar; suele ser a mediodia. Encaja con el dia de Kibune. Coordenadas OSM.",
+        "hours": null,
+        "url": null,
+        "priority": "media",
+        "day": null,
+        "marker-color": "#e74c3c",
+        "marker-symbol": "restaurant"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          135.76679,
+          35.00484
+        ]
+      },
+      "properties": {
+        "name": "Kyoto Samurai & Ninja Museum (con experiencia)",
+        "category": "actividad",
+        "city": "Kioto",
+        "area": "Centro (Nakagyo, Teramachi)",
+        "station": "Sanjo / Kyoto-Shiyakusho-mae",
+        "notes": "Museo con EXPERIENCIAS: vestir armadura, clase de espada/katana, lanzar shuriken... Bajo techo (bueno para el calor) y muy entretenido para ninos. En el centro. Coordenadas OSM.",
+        "hours": null,
+        "url": null,
+        "priority": "media",
+        "day": null,
+        "marker-color": "#e67e22",
+        "marker-symbol": "star"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          135.78962,
+          35.00944
+        ]
+      },
+      "properties": {
+        "name": "Keage Incline (蹴上インクライン)",
+        "category": "visita",
+        "city": "Kioto",
+        "area": "Higashiyama (junto a Nanzen-ji)",
+        "station": "Keage (Tozai)",
+        "notes": "Antigua rampa de vias de tren en desuso, hoy paseo arbolado por las vias (foto bonita). Al lado de Nanzen-ji y el acueducto. Exterior: mejor temprano o al atardecer. Coordenadas OSM.",
+        "hours": null,
+        "url": null,
+        "priority": "media",
+        "day": null,
+        "marker-color": "#bc1a1a",
+        "marker-symbol": "religious-shinto"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          135.79515,
+          35.02258
+        ]
+      },
+      "properties": {
+        "name": "Honen-in (法然院)",
+        "category": "visita",
+        "city": "Kioto",
+        "area": "Higashiyama (Paseo del Filosofo)",
+        "station": "Jodoji (bus)",
+        "notes": "Templo tranquilo y atmosferico junto al Paseo del Filosofo: puerta de paja con musgo y los tumulos de arena rastrillada. Poco masificado; entrada al recinto gratuita. Coordenadas OSM.",
+        "hours": null,
+        "url": null,
+        "priority": "media",
+        "day": null,
+        "marker-color": "#bc1a1a",
+        "marker-symbol": "religious-shinto"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          135.77194,
+          35.03471
+        ]
+      },
+      "properties": {
+        "name": "Kawai-jinja (河合神社)",
+        "category": "visita",
+        "city": "Kioto",
+        "area": "Shimogamo (Tadasu no Mori)",
+        "station": "Demachiyanagi",
+        "notes": "Santuario dentro del bosque de Tadasu no Mori (recinto de Shimogamo): famoso por los ema con forma de espejo (belleza). Bosque sombreado y fresco, poco concurrido. Coordenadas OSM.",
+        "hours": null,
+        "url": null,
+        "priority": "media",
+        "day": null,
+        "marker-color": "#bc1a1a",
+        "marker-symbol": "religious-shinto"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          135.66463,
+          35.02692
+        ]
+      },
+      "properties": {
+        "name": "Adashino Nenbutsu-ji (化野念仏寺)",
+        "category": "visita",
+        "city": "Kioto",
+        "area": "Sagano (Arashiyama norte)",
+        "station": "Torokko Arashiyama / bus",
+        "notes": "Templo de Sagano con miles de estatuas de piedra (buddhas en memoria de difuntos) y un pequeno bosque de bambu. Zona alta de Sagano, mucho mas tranquila que Arashiyama. Coordenadas OSM.",
+        "hours": null,
+        "url": null,
+        "priority": "media",
+        "day": null,
+        "marker-color": "#bc1a1a",
+        "marker-symbol": "religious-shinto"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          135.66865,
+          35.01969
+        ]
+      },
+      "properties": {
+        "name": "Jojakko-ji (常寂光寺)",
+        "category": "visita",
+        "city": "Kioto",
+        "area": "Sagano (Arashiyama)",
+        "station": "Saga-Arashiyama",
+        "notes": "Templo en ladera con pagoda y mucho verde (y arce en otono), vistas sobre Sagano. Tranquilo, de los mas bonitos de la zona sin aglomeraciones. Coordenadas OSM.",
+        "hours": null,
+        "url": null,
+        "priority": "media",
+        "day": null,
+        "marker-color": "#bc1a1a",
+        "marker-symbol": "religious-shinto"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          135.75226,
+          35.06047
+        ]
+      },
+      "properties": {
+        "name": "Kamigamo-jinja (上賀茂神社)",
+        "category": "visita",
+        "city": "Kioto",
+        "area": "Norte de Kioto",
+        "station": "Kitayama / bus",
+        "notes": "Santuario Patrimonio de la Humanidad, uno de los mas antiguos de Kioto, con conos de arena y un arroyo en el recinto. Amplio y poco masificado, al norte. Coordenadas OSM.",
+        "hours": null,
+        "url": null,
+        "priority": "media",
+        "day": null,
+        "marker-color": "#bc1a1a",
+        "marker-symbol": "religious-shinto"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          135.66959,
+          35.01663
+        ]
+      },
+      "properties": {
+        "name": "Okochi-Sanso (大河内山荘庭園)",
+        "category": "visita",
+        "city": "Kioto",
+        "area": "Arashiyama (junto al bambu)",
+        "station": "Saga-Arashiyama",
+        "notes": "Villa-jardin de un actor de cine mudo, en lo alto del bambu de Arashiyama: jardines y miradores sobre Kioto. Entrada incluye te; mucho mas tranquilo que la arboleda de abajo. Coordenadas OSM.",
+        "hours": null,
+        "url": null,
+        "priority": "media",
+        "day": null,
+        "marker-color": "#bc1a1a",
+        "marker-symbol": "religious-shinto"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          135.66123,
+          35.03116
+        ]
+      },
+      "properties": {
+        "name": "Otagi Nenbutsu-ji (愛宕念仏寺)",
+        "category": "visita",
+        "city": "Kioto",
+        "area": "Sagano (Arashiyama, lo mas alto)",
+        "station": "bus desde Arashiyama",
+        "notes": "Templo apartado en lo alto de Sagano con 1.200 estatuas rakan de piedra talladas con expresiones divertidas (musgosas). Muy poco masificado por lo alejado; encanta a los ninos. Coordenadas OSM.",
+        "hours": null,
+        "url": null,
+        "priority": "media",
+        "day": null,
+        "marker-color": "#bc1a1a",
+        "marker-symbol": "religious-shinto"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          135.73182,
+          35.05484
+        ]
+      },
+      "properties": {
+        "name": "Genko-an (源光庵)",
+        "category": "visita",
+        "city": "Kioto",
+        "area": "Takagamine (noroeste)",
+        "station": "bus",
+        "notes": "Templo zen del noroeste famoso por sus dos ventanas: la 'de la iluminacion' (redonda) y la 'de la confusion' (cuadrada), enmarcando el jardin. Apartado y sereno. Coordenadas OSM.",
+        "hours": null,
+        "url": null,
+        "priority": "media",
+        "day": null,
+        "marker-color": "#bc1a1a",
+        "marker-symbol": "religious-shinto"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          135.677,
+          35.012
+        ]
+      },
+      "properties": {
+        "name": "Horin-ji (法輪寺, Arashiyama)",
+        "category": "visita",
+        "city": "Kioto",
+        "area": "Arashiyama (sur del puente Togetsukyo)",
+        "station": "Arashiyama (Hankyu/Randen)",
+        "notes": "Templo en ladera al sur del puente Togetsukyo, con mirador sobre Arashiyama y el santuario Dendengu (electronica). Bastante tranquilo frente al bullicio del puente. Coordenadas APROX; pasar enlace para fijar.",
+        "hours": null,
+        "url": null,
+        "priority": "media",
+        "day": null,
+        "marker-color": "#bc1a1a",
+        "marker-symbol": "religious-shinto"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          135.7455,
+          35.043
+        ]
+      },
+      "properties": {
+        "name": "Daitoku-ji (大徳寺)",
+        "category": "visita",
+        "city": "Kioto",
+        "area": "Norte de Kioto (Murasakino)",
+        "station": "Kitaoji / bus",
+        "notes": "Gran complejo zen con muchos subtemplos y jardines secos (algunos visitables). Amplio, silencioso y poco turistico; ideal para pasear entre jardines con calma. Coordenadas APROX; pasar enlace para fijar.",
+        "hours": null,
+        "url": null,
+        "priority": "media",
+        "day": null,
+        "marker-color": "#bc1a1a",
+        "marker-symbol": "religious-shinto"
+      }
     }
   ]
 }
