@@ -364,32 +364,26 @@
       "d": 9,
       "fecha": "lun 19 jul",
       "ciudad": "Kioto → Iga",
-      "titulo": "Kioto mañana + ninja",
+      "titulo": "Kioto → Iga: casa ninja y noche en Iga",
       "alojamiento": "Route Inn Grantia Wakuranoyado Iga-Ueno-jō-mae (113 €)",
       "items": [
         {
-          "n": "Mañana: Hashi Lab (hacer palillos, Kyoto Station) o Nishiki + check-out",
-          "a": "Kioto",
-          "kids": true
+          "n": "Check-out en Kioto + 🚄 Kioto → Iga (~2 h, Kintetsu)",
+          "h": "mañana"
         },
         {
-          "n": "🚄 Kioto → Iga (~2 h, Kintetsu)",
-          "h": "mediodía"
-        },
-        {
-          "n": "Iga-ryū Ninja Museum (casa ninja, show, shuriken)",
+          "n": "Iga-ryū Ninja Museum (casa ninja, show de armas, lanzar shuriken)",
           "a": "Ueno Park, Iga",
           "h": "confirmar horario de shows",
           "kids": true
+        },
+        {
+          "n": "Noche en Iga (Route Inn Grantia Iga-Ueno)",
+          "a": "Iga"
         }
       ],
-      "mediodia": "Tren Kioto→Iga con AC a mediodía; la casa ninja y los shows, bajo techo. Antes del tren, cerca de Kyoto Station: Parque Umekoji (arroyo Kawara para mojar los pies) o el Museo del Ferrocarril (❄️).",
+      "mediodia": "Viaje Kioto→Iga a mediodía (tren con AC); la casa ninja y los shows son bajo techo, buen refugio del calor por la tarde.",
       "pts": [
-        {
-          "n": "Hashi Lab (hacer tus palillos) - Kyoto Station 2nd store",
-          "lat": 34.9858,
-          "lng": 135.7588
-        },
         {
           "n": "Iga-ryu Ninja Museum",
           "lat": 34.77161,
