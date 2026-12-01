@@ -564,7 +564,7 @@ Zona: Akihabara
 Estacion: Akihabara
 Sucursal de Animate (anime/manga/merchandising) en Akihabara. Coordenadas APROX (ancladas a la estacion de Akihabara); pasar enlace para fijar.</description><styleUrl>#s_tienda</styleUrl><Point><coordinates>139.7731,35.6984,0</coordinates></Point></Placemark>
 </Folder>
-<Folder><name>actividad (70)</name>
+<Folder><name>actividad (69)</name>
 <Placemark><name>Torneo de sumo de Nagoya (Nagoya Basho)</name><description>Ciudad: Nagoya
 Estacion: Shiyakusho (linea Meijo, metro de Nagoya), zona IG Arena/castillo -- verificar sede del ano
 Horario: Del dom 11 al dom 25 jul 2027 (15 dias). Puertas ~08:30; combates inferiores desde la manana y division maxima (Makuuchi) ~15:30-18:00. Entradas a la venta general ~mediados de mayo 2027; se agotan muy rapido.
@@ -774,9 +774,6 @@ Centro de ocio LEGO CUBIERTO (distinto del parque grande de Nagoya). Edades 3-8 
 <Placemark><name>Tokyo Joypolis</name><description>Ciudad: Tokio
 Zona: Odaiba (Decks)
 Parque de atracciones CUBIERTO de Sega: simuladores, realidad virtual, montana rusa indoor. Edades 7+ (mejor el de 11) · entrada ~¥1.200 (atracciones con pase/aparte) · sin reserva · 2-5 h. Coordenadas OSM.</description><styleUrl>#s_actividad</styleUrl><Point><coordinates>139.7753,35.62872,0</coordinates></Point></Placemark>
-<Placemark><name>NOBOLT</name><description>Ciudad: Fukuoka
-Zona: Fukuoka (fuera de vuestra ruta actual)
-Parque de retos fisicos/escalada y atracciones de actividad CUBIERTO. Edades 4+ · ~¥1.000-3.000 · reservar online · 2-3 h. OJO: esta en Fukuoka, que NO esta en vuestra ruta actual. Coordenadas OSM.</description><styleUrl>#s_actividad</styleUrl><Point><coordinates>130.32121,33.59647,0</coordinates></Point></Placemark>
 <Placemark><name>Kids Plaza Osaka</name><description>Ciudad: Osaka
 Zona: Ogimachi (junto a Ogimachi Park)
 Museo INTERACTIVO para ninos: experimentos, juego de roles y una estructura gigante trepable (de Niki de Saint Phalle). CUBIERTO. Edades 0-12 · ~¥500-800 · sin reserva · 2-4 h. Coordenadas OSM.</description><styleUrl>#s_actividad</styleUrl><Point><coordinates>135.51027,34.70453,0</coordinates></Point></Placemark>

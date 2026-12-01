@@ -5831,30 +5831,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          130.32121,
-          33.59647
-        ]
-      },
-      "properties": {
-        "name": "NOBOLT",
-        "category": "actividad",
-        "city": "Fukuoka",
-        "area": "Fukuoka (fuera de vuestra ruta actual)",
-        "station": null,
-        "notes": "Parque de retos fisicos/escalada y atracciones de actividad CUBIERTO. Edades 4+ · ~¥1.000-3.000 · reservar online · 2-3 h. OJO: esta en Fukuoka, que NO esta en vuestra ruta actual. Coordenadas OSM.",
-        "hours": null,
-        "url": null,
-        "priority": "media",
-        "day": null,
-        "marker-color": "#e67e22",
-        "marker-symbol": "star"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           135.51027,
           34.70453
         ]

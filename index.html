@@ -80,6 +80,7 @@
           <span class="font-extrabold text-slate-900 tracking-tighter uppercase">JAPÓN 2027</span>
         </div>
         <div class="flex gap-6 text-[10px] md:text-xs font-black uppercase tracking-widest">
+          <a href="#calendario" class="text-slate-600 hover:text-rose-600 transition-colors">Calendario</a>
           <a href="#mapa" class="text-slate-600 hover:text-rose-600 transition-colors">Mapa</a>
           <a href="#itinerario" class="text-slate-600 hover:text-rose-600 transition-colors">Itinerario</a>
           <a href="#lugares" class="text-slate-600 hover:text-rose-600 transition-colors">Lugares</a>
@@ -94,6 +95,20 @@
     <!-- Stats -->
     <section class="py-10 max-w-6xl mx-auto px-6">
       <div id="stats" class="grid grid-cols-2 md:grid-cols-6 gap-4 text-center"></div>
+    </section>
+
+    <!-- Calendario -->
+    <section id="calendario" class="py-6 max-w-6xl mx-auto px-6">
+      <div class="section-card p-6 md:p-8">
+        <h2 class="text-lg font-black text-slate-800 uppercase italic mb-2 flex items-center gap-2">
+          <span>🗓️</span> Calendario del viaje
+        </h2>
+        <p class="text-xs text-slate-500 mb-4">Vista rápida día a día (toca un día para ir a su plan).</p>
+        <div id="cal-legend" class="flex flex-wrap gap-2 mb-4 text-[11px]"></div>
+        <div style="overflow-x:auto">
+          <div id="calendario-grid" style="min-width:680px"></div>
+        </div>
+      </div>
     </section>
 
     <!-- Mapa -->
@@ -172,7 +187,7 @@
           <div>
             <label class="block text-[11px] font-bold text-slate-500 mb-1">Pagó</label>
             <input id="g-pagado" type="text" list="g-pagadores" placeholder="Davinia / Samuel" class="w-full border border-slate-300 rounded-lg px-2 py-2 text-sm">
-            <datalist id="g-pagadores"><option>Davinia</option><option>Samuel</option></datalist>
+            <datalist id="g-pagadores"><option>Davinia</option><option>Samuel</option><option>Darío</option></datalist>
           </div>
           <div class="md:col-span-5">
             <button type="submit" class="bg-rose-600 hover:bg-rose-700 text-white text-sm font-bold rounded-lg px-4 py-2">+ Añadir gasto</button>
@@ -528,6 +543,68 @@
           if (el) el.innerHTML = `<p class="text-slate-400 text-sm">Trámites no disponibles: ${e}</p>`;
         });
 
+      function cityColorG(c) {
+        if (/Tokio/.test(c)) return '#e11d48';
+        if (/Kioto/.test(c)) return '#7c3aed';
+        if (/Osaka/.test(c)) return '#0891b2';
+        if (/Nagoya/.test(c)) return '#ea580c';
+        if (/Iga/.test(c)) return '#65a30d';
+        if (/[Oo]nsen/.test(c)) return '#0d9488';
+        return '#64748b';
+      }
+      function renderCalendario(data) {
+        const grid = document.getElementById('calendario-grid');
+        if (!grid) return;
+        const days = data.dias || [];
+        const monMap = { ene:1,feb:2,mar:3,abr:4,may:5,jun:6,jul:7,ago:8,sep:9,oct:10,nov:11,dic:12 };
+        const byDate = {};
+        days.forEach(d => {
+          const p = (d.fecha || '').split(/\s+/);
+          const num = parseInt(p[1], 10), mon = monMap[(p[2] || '').toLowerCase()];
+          if (num && mon) byDate[mon + '-' + num] = d;
+        });
+        const shortPts = d => {
+          const src = (d.pts && d.pts.length) ? d.pts.map(x => x.n) : (d.items || []).map(i => i.n);
+          return src.map(n => n.split(/\s[\(\-–—:]/)[0].replace(/^Opción [AB] — /,'').trim())
+                    .filter((v,i,a) => v && a.indexOf(v) === i).slice(0, 2).join(' · ');
+        };
+        // celdas de Jul 1 -> Ago 1
+        const cells = [];
+        const start = new Date(2027, 6, 1), end = new Date(2027, 7, 1);
+        const offset = (start.getDay() + 6) % 7;
+        for (let i = 0; i < offset; i++) cells.push(null);
+        for (let dt = new Date(start); dt <= end; dt.setDate(dt.getDate() + 1)) {
+          cells.push({ m: dt.getMonth() + 1, d: dt.getDate() });
+        }
+        const dows = ['L','M','X','J','V','S','D'];
+        const head = dows.map(w => `<div style="text-align:center;font-size:10px;font-weight:800;color:#94a3b8;padding:2px 0">${w}</div>`).join('');
+        const body = cells.map(c => {
+          if (!c) return '<div></div>';
+          const day = byDate[c.m + '-' + c.d];
+          const label = c.m === 8 ? (c.d + ' ago') : c.d;
+          if (!day) return `<div style="min-height:84px;padding:6px;color:#cbd5e1;font-size:12px">${label}</div>`;
+          const col = cityColorG(day.ciudad);
+          const chip = (day.ciudad || '').split('→')[0].trim();
+          return `
+            <a href="#dia-${day.d}" style="display:block;border-top:3px solid ${col};background:${col}14;border-radius:8px;padding:6px;min-height:84px;text-decoration:none">
+              <div style="display:flex;justify-content:space-between;align-items:center;gap:3px">
+                <span style="font-weight:800;color:#0f172a;font-size:13px">${label}</span>
+                <span style="font-size:8.5px;font-weight:700;color:#fff;background:${col};padding:1px 5px;border-radius:9999px;white-space:nowrap">${chip}</span>
+              </div>
+              <div style="font-size:10.5px;font-weight:700;color:#334155;line-height:1.15;margin-top:3px">${day.titulo}</div>
+              <div style="font-size:9.5px;color:#64748b;line-height:1.15;margin-top:2px">${shortPts(day)}</div>
+            </a>`;
+        }).join('');
+        grid.innerHTML = `<div style="display:grid;grid-template-columns:repeat(7,1fr);gap:4px">${head}${body}</div>`;
+        // leyenda de ciudades
+        const leg = document.getElementById('cal-legend');
+        if (leg) {
+          const seen = [];
+          days.forEach(d => { const c = (d.ciudad||'').split('→')[0].trim(); if (c && !seen.includes(c)) seen.push(c); });
+          leg.innerHTML = seen.map(c => `<span style="display:inline-flex;align-items:center;gap:4px"><span style="width:10px;height:10px;border-radius:50%;background:${cityColorG(c)};display:inline-block"></span>${c}</span>`).join('');
+        }
+      }
+
       function renderItinerary(data) {
         const meta = document.getElementById('itin-meta');
         if (meta) meta.innerHTML = `✈️ ${data.vuelo || ''}<br><span class="text-slate-400">${data.nota || ''}</span><br><span class="text-slate-400">👍🧒 = actividad que suele gustar a los niños</span>`;
@@ -551,7 +628,7 @@
             </li>`).join('');
           const hasMap = (day.pts || []).length > 0;
           return `
-            <div class="section-card p-5" style="border-left:5px solid ${col}">
+            <div id="dia-${day.d}" class="section-card p-5" style="border-left:5px solid ${col};scroll-margin-top:80px">
               <div class="flex items-center justify-between gap-2 mb-1">
                 <span class="text-[11px] font-black uppercase tracking-widest text-slate-400">Día ${day.d} · ${day.fecha}</span>
                 <span class="text-[11px] font-bold px-2 py-0.5 rounded-full text-white" style="background:${col}">${day.ciudad}</span>
@@ -593,7 +670,7 @@
 
       fetch('itinerary.json')
         .then(r => r.json())
-        .then(renderItinerary)
+        .then(data => { renderItinerary(data); renderCalendario(data); })
         .catch(e => {
           const el = document.getElementById('itinerary');
           if (el) el.innerHTML = `<p class="text-slate-400 text-sm">Itinerario no disponible: ${e}</p>`;
