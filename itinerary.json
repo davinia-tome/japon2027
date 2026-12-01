@@ -48,42 +48,52 @@
       "d": 2,
       "fecha": "lun 12 jul",
       "ciudad": "Osaka",
-      "titulo": "Osaka centro",
+      "titulo": "Osaka: norte fresco (darumas) · u Osaka centro",
       "alojamiento": "Sanmi Tsutenkaku 502",
       "items": [
         {
-          "n": "Castillo de Osaka — parque, foso y exterior (sin subir a la torre)",
-          "a": "Chūō-ku",
-          "h": "ir temprano (solo exterior)"
+          "n": "Opción A — Norte fresco: Templo Katsuō-ji (los darumas, en la montaña) + cascada de Minoo",
+          "a": "norte (Hankyū / Minoo)",
+          "h": "ir temprano (montaña, más fresco)"
         },
         {
-          "n": "Opción refugio/compras ❄️: Daimaru Shinsaibashi (Nintendo Osaka / Pokémon Center / Capcom) + galería Shinsaibashi-suji",
-          "a": "Shinsaibashi",
+          "n": "Opción B — Osaka centro: Castillo de Osaka (exterior) + Daimaru Shinsaibashi (Nintendo/Pokémon, ❄️)",
+          "a": "centro",
           "kids": true
         },
         {
-          "n": "Umeda Sky Building — Floating Garden (atardecer)",
+          "n": "Umeda Sky Building — Floating Garden, común a ambas (atardecer)",
           "a": "Umeda",
           "h": "09:30–22:30",
           "kids": true
         }
       ],
-      "mediodia": "A cubierto: Daimaru Shinsaibashi (Nintendo/Pokémon, ❄️). Refugios de AGUA junto a las visitas: al bajar del Umeda Sky → Grand Green/Grand Front Osaka (fuentes y láminas de agua); junto al castillo → Parque Ogimachi (arroyo + juegos) y Kids Plaza Osaka (❄️). El castillo, temprano.",
+      "mediodia": "Dos planes: Opción A (Katsuō-ji/Minoo) la montaña ya es más fresca a mediodía; Opción B (centro) refugio en Daimaru (❄️, Nintendo/Pokémon) y agua en Grand Green/Grand Front u Ogimachi. El Umeda Sky, al atardecer (común a las dos).",
       "pts": [
+        {
+          "n": "Templo Katsuo-ji (templo de los darumas)",
+          "lat": 34.8614,
+          "lng": 135.5035
+        },
+        {
+          "n": "Cascada de Minoo (Minoo Falls)",
+          "lat": 34.8538,
+          "lng": 135.4718
+        },
         {
           "n": "Castillo de Osaka",
           "lat": 34.6873,
           "lng": 135.5259
         },
         {
-          "n": "Umeda Sky Building (Floating Garden)",
-          "lat": 34.7052,
-          "lng": 135.4897
-        },
-        {
           "n": "Daimaru Shinsaibashi (grandes almacenes)",
           "lat": 34.67326,
           "lng": 135.50096
+        },
+        {
+          "n": "Umeda Sky Building (Floating Garden)",
+          "lat": 34.7052,
+          "lng": 135.4897
         }
       ]
     },
