@@ -5545,6 +5545,30 @@
         "marker-color": "#27ae60",
         "marker-symbol": "swimming"
       }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          135.76393,
+          35.1249
+        ]
+      },
+      "properties": {
+        "name": "Hirobun (nagashi sōmen sobre el río) - Kibune",
+        "category": "restaurante",
+        "city": "Kioto",
+        "area": "Kibune (norte, línea Eizan)",
+        "station": "Kibune-guchi (Eizan) + bus/paseo",
+        "notes": "El sitio clasico de Kibune para el NAGASHI SOMEN: fideos frios que bajan por una cana de BAMBU con agua del rio y hay que pescarlos con los palillos (divertidisimo para los ninos). Tambien tiene kawadoko (plataformas sobre el rio). El nagashi somen es solo a mediodia y NO acepta reservas (se coge numero por la manana y suele haber cola); el kawadoko si se reserva. Combina con Kibune + Kurama Onsen. Coordenadas OSM.",
+        "hours": "Nagashi somen ~11:00-16:00 (temporada de verano; coger numero, sin reserva)",
+        "url": null,
+        "priority": "alta",
+        "day": null,
+        "marker-color": "#e74c3c",
+        "marker-symbol": "restaurant"
+      }
     }
   ]
 }
