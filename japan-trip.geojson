@@ -5497,6 +5497,30 @@
         "marker-color": "#bc1a1a",
         "marker-symbol": "religious-shinto"
       }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          135.7935,
+          35.0108
+        ]
+      },
+      "properties": {
+        "name": "Nanzen-ji Tenju-an (南禅寺 天授庵)",
+        "category": "visita",
+        "city": "Kioto",
+        "area": "Higashiyama (recinto de Nanzen-ji)",
+        "station": "Keage (Tozai)",
+        "notes": "Subtemplo de Nanzen-ji con dos jardines preciosos (un jardin seco karesansui y un jardin de estanque con arces y musgo), mucho mas tranquilo que el recinto principal. De pago aparte. Combina con Nanzen-ji, el acueducto y la Keage Incline. Coordenadas APROX (Nanzen-ji); pasar enlace para fijar.",
+        "hours": "09:00-17:00 (ultima entrada ~16:45); confirmar",
+        "url": null,
+        "priority": "media",
+        "day": null,
+        "marker-color": "#bc1a1a",
+        "marker-symbol": "religious-shinto"
+      }
     }
   ]
 }
