@@ -52,9 +52,10 @@
       "alojamiento": "Sanmi Tsutenkaku 502",
       "items": [
         {
-          "n": "Opción A — Norte fresco: Templo Katsuō-ji (los darumas, en la montaña) + cascada de Minoo",
-          "a": "norte (Hankyū / Minoo)",
-          "h": "ir temprano (montaña, más fresco)"
+          "n": "Opción A — Norte (Hankyū): Cup Noodles Museum Ikeda (haz tu bote, ❄️) + Templo Katsuō-ji (darumas) + cascada de Minoo",
+          "a": "norte (Ikeda/Minoo)",
+          "h": "Cup Noodles 09:30–16:30 (abre lunes)",
+          "kids": true
         },
         {
           "n": "Opción B — Osaka centro: Castillo de Osaka (exterior) + Daimaru Shinsaibashi (Nintendo/Pokémon, ❄️)",
@@ -68,8 +69,13 @@
           "kids": true
         }
       ],
-      "mediodia": "Dos planes: Opción A (Katsuō-ji/Minoo) la montaña ya es más fresca a mediodía; Opción B (centro) refugio en Daimaru (❄️, Nintendo/Pokémon) y agua en Grand Green/Grand Front u Ogimachi. El Umeda Sky, al atardecer (común a las dos).",
+      "mediodia": "Opción A (norte): el Cup Noodles Museum (❄️) es buen refugio a mediodía y la montaña de Minoo/Katsuō-ji va más fresca. Opción B (centro): refugio en Daimaru (❄️, Nintendo/Pokémon) y agua en Grand Green/Grand Front u Ogimachi. El Umeda Sky, al atardecer (común).",
       "pts": [
+        {
+          "n": "Cup Noodles Museum Osaka Ikeda (haz tu cup noodle)",
+          "lat": 34.8211,
+          "lng": 135.4288
+        },
         {
           "n": "Templo Katsuo-ji (templo de los darumas)",
           "lat": 34.8614,
