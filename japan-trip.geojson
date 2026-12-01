@@ -1865,7 +1865,7 @@
         "city": "Osaka",
         "area": "Namba (Nanba) - tienda principal",
         "station": "Namba (lineas Midosuji/Yotsubashi/Sennichimae, metro + Nankai/Kintetsu)",
-        "notes": "Institucion de Osaka para butaman (bollo al vapor relleno de cerdo), recien hechos al vapor; tambien venden shumai. Muy popular, suele haber cola. CADENA de Kansai con muchos puntos (estaciones, grandes almacenes); coordenadas puestas en la tienda principal de Namba como referencia, reasignable a la sucursal que caiga en la ruta. Namba queda a ~10 min de vuestro alojamiento en Ebisucho/Shinsekai. Coordenadas APROXIMADAS; pasar enlace de Google Maps para fijar el local.",
+        "notes": "Institucion de Osaka para butaman (bollo al vapor relleno de cerdo), recien hechos al vapor; tambien venden shumai. Muy popular, suele haber cola. CADENA de Kansai con muchos puntos (estaciones, grandes almacenes); coordenadas puestas en la tienda principal de Namba como referencia, reasignable a la sucursal que caiga en la ruta. Namba queda a ~10 min de vuestro alojamiento en Ebisucho/Shinsekai. Coordenadas APROXIMADAS; pasar enlace de Google Maps para fijar el local. Para ninos: bollo de cerdo al vapor simple, perfecto para coger y llevar en la mano.",
         "hours": null,
         "url": "https://www.551horai.co.jp/",
         "priority": "media",
@@ -5544,6 +5544,126 @@
         "day": null,
         "marker-color": "#27ae60",
         "marker-symbol": "swimming"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          135.4975,
+          34.7025
+        ]
+      },
+      "properties": {
+        "name": "Hanadako (takoyaki) - Umeda",
+        "category": "restaurante",
+        "city": "Osaka",
+        "area": "Umeda (barra para comer de pie)",
+        "station": "Umeda / Osaka",
+        "notes": "TAKOYAKI (bolas de pulpo) de los mejores de Osaka, barra para comer de pie (rapido). Version para ninos: dejar enfriar 2-3 min (van ardiendo por dentro) y pedir con queso o sin pulpo si lo rechazan. Coordenadas APROX; pasar enlace para fijar.",
+        "hours": null,
+        "url": null,
+        "priority": "media",
+        "day": null,
+        "marker-color": "#e74c3c",
+        "marker-symbol": "restaurant"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          135.5039,
+          34.66884
+        ]
+      },
+      "properties": {
+        "name": "Chibo (okonomiyaki) - Dotonbori",
+        "category": "restaurante",
+        "city": "Osaka",
+        "area": "Dotonbori",
+        "station": "Namba / Dotonbori",
+        "notes": "OKONOMIYAKI (tortilla-crepe japonesa) con pisos y mesas donde te lo cocinan. Version para ninos: butatama (cerdo + huevo) y compartir uno entre varios. Coordenadas OSM.",
+        "hours": null,
+        "url": null,
+        "priority": "media",
+        "day": null,
+        "marker-color": "#e74c3c",
+        "marker-symbol": "restaurant"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          135.506,
+          34.6522
+        ]
+      },
+      "properties": {
+        "name": "Kushikatsu Daruma (Shinsekai)",
+        "category": "restaurante",
+        "city": "Osaka",
+        "area": "Shinsekai (cerca de vuestra base)",
+        "station": "Shinsekai / Ebisucho",
+        "notes": "KUSHIKATSU (brochetas rebozadas y fritas), crujientes y en bocados. Version para ninos: trozos pequenos; REGLA del local: se moja la salsa UNA sola vez (nada de doble mojado). Ir a mediodia para evitar colas. Esta al lado de vuestro alojamiento. Coordenadas APROX; pasar enlace para fijar.",
+        "hours": null,
+        "url": null,
+        "priority": "media",
+        "day": null,
+        "marker-color": "#e74c3c",
+        "marker-symbol": "restaurant"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          135.50271,
+          34.66856
+        ]
+      },
+      "properties": {
+        "name": "Dotonbori Imai (kitsune udon)",
+        "category": "restaurante",
+        "city": "Osaka",
+        "area": "Dotonbori",
+        "station": "Namba / Dotonbori",
+        "notes": "UDON clasico y tranquilo con mesas. Version para ninos: KITSUNE UDON (fideos blandos, tofu dulce, caldo suave): facil de comer y nada picante. Coordenadas OSM.",
+        "hours": null,
+        "url": null,
+        "priority": "media",
+        "day": null,
+        "marker-color": "#e74c3c",
+        "marker-symbol": "restaurant"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          135.5013,
+          34.6686
+        ]
+      },
+      "properties": {
+        "name": "Cadenas 'a prueba de niños' (comodín Osaka)",
+        "category": "restaurante",
+        "city": "Osaka",
+        "area": "por toda la ciudad (ej. Dotonbori/Namba)",
+        "station": "varias",
+        "notes": "LA COMIDA DEL RECHAZO (plan B cuando no quieren probar nada): sushi en cinta (Kura Sushi, Sushiro), curry suave (CoCo Ichibanya), pasta/pizza barata (Saizeriya), y onigiri/bocados sencillos de konbini (7-Eleven, Lawson, FamilyMart). Hay sucursales por todas partes; util para asegurar que comen algo.",
+        "hours": null,
+        "url": null,
+        "priority": "baja",
+        "day": null,
+        "marker-color": "#e74c3c",
+        "marker-symbol": "restaurant"
       }
     }
   ]
