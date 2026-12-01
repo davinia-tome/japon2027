@@ -5521,6 +5521,54 @@
         "marker-color": "#0fc3f1",
         "marker-symbol": "museum"
       }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          136.73334,
+          35.03067
+        ]
+      },
+      "properties": {
+        "name": "Nagashima Onsen / Nagashima Spa Land",
+        "category": "actividad",
+        "city": "Nagoya",
+        "area": "Kuwana, Mie (bus ~30 min desde Nagoya)",
+        "station": "Kuwana / bus directo desde Nagoya Station",
+        "notes": "Gran complejo de ocio cerca de Nagoya (en Kuwana, Mie): parque de atracciones Nagashima Spa Land (montanas rusas para todas las edades), banos termales (onsen 'Yuami no Shima'), outlets (Jazz Dream) y el famoso parque acuatico. PLANAZO FAMILIAR anti-calor; da para un dia entero. Autobus directo desde la estacion de Nagoya. Coordenadas OSM.",
+        "hours": null,
+        "url": null,
+        "priority": "alta",
+        "day": null,
+        "marker-color": "#27ae60",
+        "marker-symbol": "swimming"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          136.72823,
+          35.02921
+        ]
+      },
+      "properties": {
+        "name": "Jumbo Kaisui Pool (parque acuático gigante)",
+        "category": "actividad",
+        "city": "Nagoya",
+        "area": "Kuwana, Mie (dentro de Nagashima Spa Land)",
+        "station": "Kuwana / bus desde Nagoya",
+        "notes": "Uno de los parques acuaticos mas grandes de Japon (dentro de Nagashima Spa Land): multiples piscinas y toboganes gigantes, abierto en VERANO. Ideal para los ninos y para el calor de julio. Confirmar fechas de apertura de temporada. Coordenadas OSM.",
+        "hours": null,
+        "url": null,
+        "priority": "alta",
+        "day": null,
+        "marker-color": "#27ae60",
+        "marker-symbol": "swimming"
+      }
     }
   ]
 }
