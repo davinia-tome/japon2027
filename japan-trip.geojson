@@ -6151,8 +6151,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          135.71506,
-          35.01024
+          135.67785,
+          35.00985
         ]
       },
       "properties": {
@@ -6161,7 +6161,7 @@
         "city": "Kioto",
         "area": "Arashiyama (andén Randen)",
         "station": "Arashiyama (Randen)",
-        "notes": "Bano de pies TERMAL (ashiyu) en el propio anden de la estacion Randen de Arashiyama: para descansar los pies antes de volver. Economico (pequena tarifa). Coordenadas OSM.",
+        "notes": "Bano de pies TERMAL (ashiyu) en el propio anden de la estacion Randen de Arashiyama: para descansar los pies antes de volver. Economico (pequena tarifa). Coordenadas ancladas al terminal Randen Arashiyama (el geocodificador habia devuelto otra estacion Randen).",
         "hours": null,
         "url": null,
         "priority": "media",
