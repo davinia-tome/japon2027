@@ -366,6 +366,7 @@
               <h4 class="font-black text-slate-800 leading-snug mb-1">${day.titulo}</h4>
               ${day.alojamiento && day.alojamiento !== '—' ? `<div class="text-[11px] text-slate-500 mb-2">🛏️ ${day.alojamiento}</div>` : ''}
               <ul class="space-y-1 mb-3">${items}</ul>
+              ${day.mediodia ? `<div style="background:#fff7ed;border:1px solid #fed7aa;border-radius:0.5rem;padding:6px 9px;margin-bottom:10px" class="text-[11px] leading-relaxed"><span style="color:#9a3412"><b>🌞 12–17 h (calor):</b> ${day.mediodia}</span></div>` : ''}
               ${hasMap ? `<div id="mm-${day.d}" style="height:180px;border-radius:0.75rem;overflow:hidden;z-index:0"></div>` : ''}
               ${hasMap ? `<ol class="mt-2 space-y-0.5">${day.pts.map((p, i) => `
                 <li class="text-[11px] text-slate-500 flex items-start gap-1.5">
