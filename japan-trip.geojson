@@ -5855,30 +5855,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          136.8986,
-          35.16524
-        ]
-      },
-      "properties": {
-        "name": "Nagoya City Science Museum",
-        "category": "museo",
-        "city": "Nagoya",
-        "area": "Sakae (Shirakawa Park)",
-        "station": null,
-        "notes": "Museo de ciencia con uno de los PLANETARIOS mas grandes del mundo (cupula gigante) y salas de tornado/descargas electricas/frio polar. CUBIERTO. Edades 4+ · sin reserva · 2-3 h. NOTA: el usuario lo indico como gratis, pero suele ser DE PAGO (planetario aparte); confirmar. Coordenadas OSM.",
-        "hours": null,
-        "url": null,
-        "priority": "media",
-        "day": null,
-        "marker-color": "#0fc3f1",
-        "marker-symbol": "museum"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           139.75311,
           35.6916
         ]

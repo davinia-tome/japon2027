@@ -372,22 +372,17 @@
           "h": "mañana"
         },
         {
-          "n": "Tarde en Nagoya: Hisaya Odori Park (Sakae) o Kinjōfuto (SCMaglev & Railway Park / Legoland, ❄️)",
+          "n": "Tarde en Nagoya: Hisaya Odori Park (Sakae) o Legoland (Kinjōfuto)",
           "a": "Nagoya",
           "kids": true
         }
       ],
-      "mediodia": "Trayecto corto en shinkansen con AC; por la tarde, plan a cubierto/parque en Nagoya (SCMaglev Railway Park o Science Museum si aprieta el calor).",
+      "mediodia": "Trayecto corto en shinkansen con AC; por la tarde, parque (Hisaya Odori) o Legoland en Kinjōfuto.",
       "pts": [
         {
           "n": "Hisaya Odori Park (césped y juegos, Sakae)",
           "lat": 35.16737,
           "lng": 136.90883
-        },
-        {
-          "n": "Nagoya City Science Museum",
-          "lat": 35.16524,
-          "lng": 136.8986
         },
         {
           "n": "The b Nagoya (RESERVADO)",
@@ -404,7 +399,7 @@
       "alojamiento": "The b Nagoya — Sakae (19–23 jul · AMPLIAR a 4 noches)",
       "items": [
         {
-          "n": "Mañana: SCMaglev & Railway Park (Kinjōfuto) o Nagoya City Science Museum (planetario, ❄️)",
+          "n": "Mañana: Legoland (Kinjōfuto) o paseo por Sakae / Hisaya Odori Park",
           "a": "Nagoya",
           "kids": true
         },
@@ -414,17 +409,12 @@
           "kids": true
         }
       ],
-      "mediodia": "Museos cubiertos (❄️) por la mañana; el sumo es en pabellón con AC por la tarde: plan ideal para el calor.",
+      "mediodia": "Mañana en Nagoya (Legoland/parque); el sumo es en pabellón con AC por la tarde: plan ideal para el calor.",
       "pts": [
         {
           "n": "Torneo de sumo de Nagoya (Nagoya Basho)",
           "lat": 35.1844,
           "lng": 136.8967
-        },
-        {
-          "n": "Nagoya City Science Museum",
-          "lat": 35.16524,
-          "lng": 136.8986
         },
         {
           "n": "The b Nagoya (RESERVADO)",

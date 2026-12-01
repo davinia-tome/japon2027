@@ -9,7 +9,7 @@
 <Style id="s_actividad"><IconStyle><color>ff22a6e6</color><Icon><href>http://maps.google.com/mapfiles/kml/shapes/star.png</href></Icon></IconStyle></Style>
 <Style id="s_transporte"><IconStyle><color>ff2ecc71</color><Icon><href>http://maps.google.com/mapfiles/kml/shapes/rail.png</href></Icon></IconStyle></Style>
 <Style id="s_visita"><IconStyle><color>ffbc1a1a</color><Icon><href>http://maps.google.com/mapfiles/kml/shapes/camera.png</href></Icon></IconStyle></Style>
-<Folder><name>museo (7)</name>
+<Folder><name>museo (6)</name>
 <Placemark><name>Museo Fujiko F. Fujio (Doraemon)</name><description>Ciudad: Tokio
 Zona: Tama-ku, Kawasaki
 Estacion: Mukogaoka-Yuen (linea Odakyu Odawara) + lanzadera/paseo
@@ -24,9 +24,6 @@ Museo al aire libre de casas tradicionales japonesas (minka) reubicadas de todo 
 <Placemark><name>Miraikan (Museo de Ciencia Emergente)</name><description>Ciudad: Tokio
 Zona: Odaiba
 Museo nacional de ciencia e innovacion: exhibiciones muy interactivas, globo terraqueo Geo-Cosmos, robots. CUBIERTO. Edades 4+ · ~¥210 nino (algunos sabados gratis para menores; confirmar) · sin reserva · 2-3 h. Coordenadas OSM.</description><styleUrl>#s_museo</styleUrl><Point><coordinates>139.77667,35.61924,0</coordinates></Point></Placemark>
-<Placemark><name>Nagoya City Science Museum</name><description>Ciudad: Nagoya
-Zona: Sakae (Shirakawa Park)
-Museo de ciencia con uno de los PLANETARIOS mas grandes del mundo (cupula gigante) y salas de tornado/descargas electricas/frio polar. CUBIERTO. Edades 4+ · sin reserva · 2-3 h. NOTA: el usuario lo indico como gratis, pero suele ser DE PAGO (planetario aparte); confirmar. Coordenadas OSM.</description><styleUrl>#s_museo</styleUrl><Point><coordinates>136.8986,35.16524,0</coordinates></Point></Placemark>
 <Placemark><name>Museo de la Ciencia de Tokio (Kagaku Gijutsukan)</name><description>Ciudad: Tokio
 Zona: Kitanomaru Park (Chiyoda)
 Museo de la Ciencia y la Tecnologia en el parque Kitanomaru (junto al Palacio Imperial): muchas exhibiciones para TOCAR y experimentar. CUBIERTO. Edades 4+ · ~¥500 nino · sin reserva · 2-3 h. Coordenadas OSM.</description><styleUrl>#s_museo</styleUrl><Point><coordinates>139.75311,35.6916,0</coordinates></Point></Placemark>
