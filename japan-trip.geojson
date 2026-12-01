@@ -151,30 +151,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          139.8808,
-          35.7585
-        ]
-      },
-      "properties": {
-        "name": "Yamamoto-tei (casa de te y jardin)",
-        "category": "visita",
-        "city": "Tokio",
-        "area": "Shibamata, Katsushika-ku",
-        "station": "Shibamata (linea Keisei Kanamachi)",
-        "notes": "Residencia tradicional de la era Taisho con un precioso jardin japones; se puede tomar matcha y dulce contemplando el jardin. Junto al templo Daikyoji / Shibamata Taishakuten. Coordenadas aproximadas.",
-        "hours": "09:00-17:00 (ultima entrada 16:30). Cierra el 3er martes del mes (20 jul 2027).",
-        "url": null,
-        "priority": "media",
-        "day": null,
-        "marker-color": "#1abc9c",
-        "marker-symbol": "attraction"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           139.7967,
           35.7148
         ]

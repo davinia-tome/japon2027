@@ -22,7 +22,7 @@ Estacion: Mukogaoka-Yuen (Odakyu)
 Horario: 09:30-17:00 (ultima entrada 16:30); cierra lunes
 Museo al aire libre de casas tradicionales japonesas (minka) reubicadas de todo el pais, dentro del parque Ikuta Ryokuchi. Granjas con techo de paja, casas de pueblo y talleres; a veces hay demostraciones de oficios. Combina con el Museo de Doraemon (al lado). Coordenadas OSM.</description><styleUrl>#s_museo</styleUrl><Point><coordinates>139.5531,35.6133,0</coordinates></Point></Placemark>
 </Folder>
-<Folder><name>visita (88)</name>
+<Folder><name>visita (87)</name>
 <Placemark><name>Barrio de Shibamata</name><description>Ciudad: Tokio
 Zona: Katsushika-ku
 Estacion: Shibamata (linea Keisei Kanamachi)
@@ -32,11 +32,6 @@ Zona: Shibamata, Katsushika-ku
 Estacion: Shibamata (linea Keisei Kanamachi)
 Horario: Recinto 05:00-20:00; galeria de tallas y jardin 09:00-16:00/16:30. Abierto a diario.
 Templo budista (Nichiren), conocido como Shibamata Taishakuten. Famoso por sus tallas de madera y el jardin. Al final de la calle Taishakuten Sando. Coordenadas aproximadas. DESTACA por su ARTE DE TALLA EN MADERA: la galeria de relieves tallados (Horo/Suitogibori) alrededor del salon principal, obra de maestros tallistas, es espectacular (acceso de pago, junto con el jardin Suikei-en).</description><styleUrl>#s_visita</styleUrl><Point><coordinates>139.8816,35.7582,0</coordinates></Point></Placemark>
-<Placemark><name>Yamamoto-tei (casa de te y jardin)</name><description>Ciudad: Tokio
-Zona: Shibamata, Katsushika-ku
-Estacion: Shibamata (linea Keisei Kanamachi)
-Horario: 09:00-17:00 (ultima entrada 16:30). Cierra el 3er martes del mes (20 jul 2027).
-Residencia tradicional de la era Taisho con un precioso jardin japones; se puede tomar matcha y dulce contemplando el jardin. Junto al templo Daikyoji / Shibamata Taishakuten. Coordenadas aproximadas.</description><styleUrl>#s_visita</styleUrl><Point><coordinates>139.8808,35.7585,0</coordinates></Point></Placemark>
 <Placemark><name>Templo Senso-ji</name><description>Ciudad: Tokio
 Zona: Asakusa, Taito-ku
 Estacion: Asakusa (lineas Ginza [metro], Toei Asakusa, Tobu Skytree, Tsukuba Express)
@@ -72,8 +67,8 @@ Sendero de bambu junto al templo Adashino Nenbutsu-ji, en el barrio tradicional 
 <Placemark><name>Castillo de Osaka</name><description>Ciudad: Osaka
 Zona: Chuo-ku
 Estacion: Osakajokoen (linea JR Loop) / Tanimachi 4-chome (lineas Tanimachi y Chuo, metro)
-Horario: Torre principal 09:00-18:00 (ultima entrada 17:30). Abierto a diario; el parque exterior 24h.
-Castillo historico rodeado de fosos y un gran parque (precioso en sakura y en otono). La torre principal es museo con mirador. Estaciones Osakajokoen / Tanimachi 4-chome. Coordenadas aproximadas.</description><styleUrl>#s_visita</styleUrl><Point><coordinates>135.5259,34.6873,0</coordinates></Point></Placemark>
+Horario: Parque y exterior (foso/murallas) abiertos a diario; ir temprano por el calor. (No se visita el interior de la torre.)
+Castillo historico rodeado de fosos y un gran parque (precioso en sakura y en otono). La torre principal es museo con mirador. Estaciones Osakajokoen / Tanimachi 4-chome. Coordenadas aproximadas. NOTA: visita SOLO al EXTERIOR, parque y foso (no se sube a la torre ni se entra al museo de historia del interior).</description><styleUrl>#s_visita</styleUrl><Point><coordinates>135.5259,34.6873,0</coordinates></Point></Placemark>
 <Placemark><name>Shinjuku Gyoen</name><description>Ciudad: Tokio
 Zona: Shinjuku
 Estacion: Shinjuku-gyoemmae (linea Marunouchi, metro) / Sendagaya (JR) / Shinjuku
@@ -484,7 +479,7 @@ Tienda oficial de SHUEISHA/Weekly Shonen Jump: figuras y merchandising de anime/
 <Placemark><name>Daimaru Shinsaibashi (grandes almacenes)</name><description>Ciudad: Osaka
 Zona: Shinsaibashi, Chuo-ku
 Estacion: Shinsaibashi (lineas Midosuji/Nagahori, metro); junto a la galeria Shinsaibashi-suji
-Grandes almacenes historicos en Shinsaibashi (edificio art deco de Vories). SUELEN TENER RUTAS DE SELLOS por capas/etapas (stamp rally, a menudo tematicas de personajes/anime en temporada) - preguntar/consultar al llegar. Tambien buen refugio ❄️ del calor, con planta de comida (depachika). Junto a la galeria comercial Shinsaibashi-suji y a un paso de Dotonbori/Namba. Coordenadas OSM.</description><styleUrl>#s_tienda</styleUrl><Point><coordinates>135.50096,34.67326,0</coordinates></Point></Placemark>
+OPCION de REFUGIO ❄️ y compras a mediodia (no es un objetivo fijo). Dentro del edificio principal estan NINTENDO OSAKA, el POKEMON CENTER OSAKA y la CAPCOM STORE (iman para los ninos), ademas de depachika (planta de comida). Edificio art deco historico (Vories), junto a la galeria Shinsaibashi-suji y a un paso de Dotonbori/Namba. Nota: a veces hay rally de sellos (stamp rally) tematico, pero es ESTACIONAL -&gt; consultar al llegar, sin contar con ello. (Confirmar la planta de Nintendo/Pokemon.) Coordenadas OSM.</description><styleUrl>#s_tienda</styleUrl><Point><coordinates>135.50096,34.67326,0</coordinates></Point></Placemark>
 <Placemark><name>Ameya (tienda de dulces) - Kawagoe</name><description>Ciudad: Kawagoe
 Zona: Kashiya Yokocho (calle de dulces), Kawagoe
 Estacion: Hon-Kawagoe (Seibu) / Kawagoe (JR/Tobu) + bus/paseo
@@ -528,7 +523,7 @@ Zona: Akihabara
 Estacion: Akihabara
 Sucursal de Animate (anime/manga/merchandising) en Akihabara. Coordenadas APROX (ancladas a la estacion de Akihabara); pasar enlace para fijar.</description><styleUrl>#s_tienda</styleUrl><Point><coordinates>139.7731,35.6984,0</coordinates></Point></Placemark>
 </Folder>
-<Folder><name>actividad (40)</name>
+<Folder><name>actividad (42)</name>
 <Placemark><name>Torneo de sumo de Nagoya (Nagoya Basho)</name><description>Ciudad: Nagoya
 Estacion: Shiyakusho (linea Meijo, metro de Nagoya), zona IG Arena/castillo -- verificar sede del ano
 Horario: Del dom 11 al dom 25 jul 2027 (15 dias). Puertas ~08:30; combates inferiores desde la manana y division maxima (Makuuchi) ~15:30-18:00. Entradas a la venta general ~mediados de mayo 2027; se agotan muy rapido.
@@ -717,6 +712,14 @@ Estacion: Kurama (Eizan)
 Horario: bano exterior ~10:00-21:00 (confirmar)
 Onsen de montana con rotenburo (bano al aire libre) y vistas al bosque, al final del sendero Kibune-&gt;Kurama (o un paseo corto desde la estacion de Kurama, con bus lanzadera). Combina perfecto con la excursion de Kibune: nagashi somen/kawadoko a mediodia sobre el rio y bano relajante despues. Zona de montana = bastante mas fresca que la ciudad. Confirmar horarios y precio del bano exterior. Coordenadas OSM.
 https://kurama-spa.com/spa/</description><styleUrl>#s_actividad</styleUrl><Point><coordinates>135.77654,35.11924,0</coordinates></Point></Placemark>
+<Placemark><name>Nagashima Onsen / Nagashima Spa Land</name><description>Ciudad: Nagoya
+Zona: Kuwana, Mie (bus ~30 min desde Nagoya)
+Estacion: Kuwana / bus directo desde Nagoya Station
+Gran complejo de ocio cerca de Nagoya (en Kuwana, Mie): parque de atracciones Nagashima Spa Land (montanas rusas para todas las edades), banos termales (onsen &#x27;Yuami no Shima&#x27;), outlets (Jazz Dream) y el famoso parque acuatico. PLANAZO FAMILIAR anti-calor; da para un dia entero. Autobus directo desde la estacion de Nagoya. Coordenadas OSM.</description><styleUrl>#s_actividad</styleUrl><Point><coordinates>136.73334,35.03067,0</coordinates></Point></Placemark>
+<Placemark><name>Jumbo Seawater Park (parque acuático gigante)</name><description>Ciudad: Nagoya
+Zona: Kuwana, Mie (dentro de Nagashima Spa Land)
+Estacion: Kuwana / bus desde Nagoya
+Uno de los parques acuaticos mas grandes de Japon (dentro de Nagashima Spa Land): multiples piscinas y toboganes gigantes, abierto en VERANO. Ideal para los ninos y para el calor de julio. Confirmar fechas de apertura de temporada. Coordenadas OSM.</description><styleUrl>#s_actividad</styleUrl><Point><coordinates>136.72823,35.02921,0</coordinates></Point></Placemark>
 </Folder>
 <Folder><name>restaurante (31)</name>
 <Placemark><name>Itamae Sushi Shinbashi</name><description>Ciudad: Tokio
