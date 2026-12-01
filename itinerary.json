@@ -278,16 +278,25 @@
       "d": 8,
       "fecha": "dom 18 jul",
       "ciudad": "Kioto",
-      "titulo": "Oeste (Arashiyama) o escapada fresca (Kibune)",
+      "titulo": "Oeste tranquilo: Jizō-in (bambú sin masas) + Kinkaku-ji · o Kibune (fresco)",
       "alojamiento": "Kioto — Mibu/Nijō",
       "items": [
         {
-          "n": "Opción A: Arashiyama/Sagano (bambú + Tenryū-ji, Adashino/Giō-ji) + Kinkaku-ji",
-          "a": "oeste/NO",
-          "h": "ir temprano"
+          "n": "Jizō-in (竹の寺): bambú tranquilo y poco masificado (alternativa serena a Arashiyama)",
+          "a": "Nishikyō-ku",
+          "h": "09:00–16:30 (confirmar)"
         },
         {
-          "n": "Opción B (anti-calor): Kibune (nagashi somen + Kifune-jinja + sendero a Kurama-dera)",
+          "n": "Kinkaku-ji (Pabellón Dorado) — ir temprano",
+          "a": "Kita-ku (NO)",
+          "h": "09:00–17:00"
+        },
+        {
+          "n": "Opción Sagano tranquila: Giō-ji (templo del musgo) + bambú de Adashino",
+          "a": "Sagano"
+        },
+        {
+          "n": "Alternativa anti-calor: Kibune (nagashi somen + Kifune-jinja + Kurama-dera)",
           "a": "norte (Eizan)"
         }
       ],
@@ -298,11 +307,6 @@
           "lng": 135.7292
         },
         {
-          "n": "Bosque de bambu de Arashiyama",
-          "lat": 35.017,
-          "lng": 135.6717
-        },
-        {
           "n": "Bosque de bambu de Adashino",
           "lat": 35.0283,
           "lng": 135.6662
@@ -311,11 +315,6 @@
           "n": "Giou-ji (templo del musgo y bambu)",
           "lat": 35.0235,
           "lng": 135.6675
-        },
-        {
-          "n": "Tenryu-ji (templo y bambu)",
-          "lat": 35.0159,
-          "lng": 135.6737
         },
         {
           "n": "Kibune (pueblo y nagashi somen)",
@@ -331,6 +330,11 @@
           "n": "Kurama-dera (templo + sendero desde Kibune)",
           "lat": 35.1178,
           "lng": 135.7706
+        },
+        {
+          "n": "Jizo-in (竹の寺, templo de bambú)",
+          "lat": 34.99069,
+          "lng": 135.68622
         }
       ]
     },
