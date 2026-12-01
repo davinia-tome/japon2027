@@ -5065,6 +5065,30 @@
         "marker-color": "#27ae60",
         "marker-symbol": "park"
       }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          135.68622,
+          34.99069
+        ]
+      },
+      "properties": {
+        "name": "Jizo-in (竹の寺, templo de bambú)",
+        "category": "visita",
+        "city": "Kioto",
+        "area": "Nishikyo-ku (cerca de Katsura/Arashiyama)",
+        "station": "Kamikatsura (linea Hankyu Arashiyama)",
+        "notes": "Pequeno templo zen (Rinzai) APARTADO y POCO MASIFICADO, conocido como 'Take-no-tera' (el templo del bambu): camino de acceso y jardin entre una bonita arboleda de BAMBU, muy tranquilo, alternativa serena al abarrotado bambu de Arashiyama. Jardin seco 'Juroku Rakan'. En Nishikyo-ku, al suroeste; combina bien con el dia de Arashiyama/oeste. Coordenadas OSM.",
+        "hours": "09:00-16:30 (ultima entrada ~16:15); confirmar",
+        "url": null,
+        "priority": "media",
+        "day": null,
+        "marker-color": "#bc1a1a",
+        "marker-symbol": "religious-shinto"
+      }
     }
   ]
 }
