@@ -6824,6 +6824,33 @@
         "tabelog": "https://tabelog.com/rst/rstsearch/?sw=%E7%99%BD%E9%AB%AD%E3%81%AE%E3%82%B7%E3%83%A5%E3%83%BC%E3%82%AF%E3%83%AA%E3%83%BC%E3%83%A0%E5%B7%A5%E6%88%BF",
         "tabelog_score": null
       }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          135.50588,
+          34.70712
+        ]
+      },
+      "properties": {
+        "name": "Onigiri en Nakazakichō (Onigiri Gorichan)",
+        "category": "restaurante",
+        "city": "Osaka",
+        "area": "Nakazakichō (Kita-ku, al norte de Umeda)",
+        "station": "Nakazakicho (metro Tanimachi) / Umeda",
+        "notes": "Sitio para comer ONIGIRI (bolas de arroz) en el barrio retro de Nakazakicho, zona de cafes y tiendas vintage al norte de Umeda. Coordenadas exactas (Google Maps).",
+        "hours": null,
+        "url": "https://maps.app.goo.gl/fX6T3HZryVKuYHtW8",
+        "priority": "media",
+        "day": null,
+        "marker-color": "#e74c3c",
+        "marker-symbol": "restaurant",
+        "plato": "Onigiri",
+        "tabelog": "https://tabelog.com/rst/rstsearch/?sw=Onigiri%20Gorichan",
+        "tabelog_score": null
+      }
     }
   ]
 }
