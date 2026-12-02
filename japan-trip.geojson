@@ -6623,8 +6623,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          136.881,
-          35.168
+          136.88642,
+          35.16655
         ]
       },
       "properties": {
@@ -6633,9 +6633,9 @@
         "city": "Nagoya",
         "area": "Meieki-minami, Nakamura-ku (junto a la Estación de Nagoya)",
         "station": "Nagoya",
-        "notes": "Alojamiento base en Nagoya, 4 noches 19–23 jul (282 €, pagado Davinia). Direccion: 1-23-9 Meiekiminami, Nakamura-ku, Nagoya (Aichi). Junto a la Estacion de Nagoya: comodo para la llegada en shinkansen y para las excursiones a Nagashima (bus) e Iga (Kintetsu), y linea Higashiyama para Ghibli. Coordenadas APROX (Meieki-minami); pasar enlace para fijar.",
+        "notes": "Alojamiento base en Nagoya, 4 noches 19–23 jul (282 €, pagado Davinia). Direccion: 1-23-9 Meiekiminami, Nakamura-ku, Nagoya (Aichi). Junto a la Estacion de Nagoya: comodo para la llegada en shinkansen y para las excursiones a Nagashima (bus) e Iga (Kintetsu), y linea Higashiyama para Ghibli. Coordenadas exactas (Google Maps).",
         "hours": null,
-        "url": null,
+        "url": "https://maps.app.goo.gl/ouMLtPyShboqSDDf7",
         "priority": "alta",
         "day": null,
         "marker-color": "#9b59b6",
