@@ -268,8 +268,8 @@
         },
         {
           "n": "Pontocho (callejon tradicional)",
-          "lat": 35.00425,
-          "lng": 135.77121
+          "lat": 35.00393,
+          "lng": 135.77104
         },
         {
           "n": "Ninenzaka y Sannenzaka (cuestas tradicionales)",
@@ -314,8 +314,8 @@
         },
         {
           "n": "Pontocho (callejon tradicional)",
-          "lat": 35.00425,
-          "lng": 135.77121
+          "lat": 35.00393,
+          "lng": 135.77104
         }
       ]
     },
@@ -623,18 +623,18 @@
         },
         {
           "n": "Calle Kappabashi (Dogu-gai, utensilios de cocina)",
-          "lat": 35.7138,
-          "lng": 139.7889
+          "lat": 35.71058,
+          "lng": 139.78796
         },
         {
           "n": "Mercado de Ameyoko (Ameya-Yokocho)",
-          "lat": 35.7085,
-          "lng": 139.7742
+          "lat": 35.71007,
+          "lng": 139.7746
         },
         {
           "n": "Kagetsudo (melon pan jumbo)",
-          "lat": 35.715,
-          "lng": 139.7948
+          "lat": 35.71463,
+          "lng": 139.79517
         },
         {
           "n": "Yanaka Ginza (calle de comida callejera)",
@@ -744,8 +744,8 @@
       "pts": [
         {
           "n": "Itoya Ginza (G.Itoya) - papeleria",
-          "lat": 35.6718,
-          "lng": 139.7676
+          "lat": 35.67313,
+          "lng": 139.76721
         },
         {
           "n": "teamLab Borderless (museo de arte digital)",
@@ -769,18 +769,18 @@
         },
         {
           "n": "Mandarake Complex Akihabara",
-          "lat": 35.6984,
-          "lng": 139.7731
+          "lat": 35.70037,
+          "lng": 139.7705
         },
         {
           "n": "Super Potato (videojuegos retro)",
-          "lat": 35.6984,
-          "lng": 139.7731
+          "lat": 35.6994,
+          "lng": 139.77072
         },
         {
           "n": "Yodobashi Camera Akiba",
-          "lat": 35.6984,
-          "lng": 139.7731
+          "lat": 35.69892,
+          "lng": 139.7748
         },
         {
           "n": "Akihabara Radio Kaikan (edificio de figuras)",
@@ -794,8 +794,8 @@
         },
         {
           "n": "Animate Akihabara",
-          "lat": 35.6984,
-          "lng": 139.7731
+          "lat": 35.70049,
+          "lng": 139.77174
         },
         {
           "n": "Ginza Tendon Itsuki (tempura/tendon)",
@@ -841,8 +841,8 @@
         },
         {
           "n": "Kiddy Land Harajuku (juguetes)",
-          "lat": 35.669,
-          "lng": 139.7055
+          "lat": 35.66773,
+          "lng": 139.70655
         },
         {
           "n": "One Piece Base Shop (Shinjuku Marui)",
@@ -886,13 +886,13 @@
         },
         {
           "n": "Nonbei Yokocho (callejon de izakayas)",
-          "lat": 35.65999,
-          "lng": 139.70154
+          "lat": 35.65995,
+          "lng": 139.70153
         },
         {
           "n": "Okonomiyaki YaiYai (Harajuku)",
-          "lat": 35.6702,
-          "lng": 139.705
+          "lat": 35.66704,
+          "lng": 139.70571
         },
         {
           "n": "Namae-no-nai Sushiya (名前のない寿司屋) - 10 yen sushi, Shinjuku",
@@ -933,13 +933,13 @@
         },
         {
           "n": "Taishakuten Sando (calle de tiendas)",
-          "lat": 35.7571,
-          "lng": 139.8811
+          "lat": 35.75765,
+          "lng": 139.87658
         },
         {
           "n": "Shibamata Haikara Yokocho (tienda de chuches)",
-          "lat": 35.7561,
-          "lng": 139.8806
+          "lat": 35.7574,
+          "lng": 139.87591
         },
         {
           "n": "Yotsugi (ruta de estatuas de Oliver y Benji / Captain Tsubasa)",
@@ -1056,18 +1056,18 @@
       "pts": [
         {
           "n": "Templo Gotokuji (maneki-neko)",
-          "lat": 35.6465,
-          "lng": 139.6475
+          "lat": 35.65083,
+          "lng": 139.64865
         },
         {
           "n": "Nakano Broadway (figuras de anime)",
-          "lat": 35.708,
-          "lng": 139.6655
+          "lat": 35.70925,
+          "lng": 139.66565
         },
         {
           "n": "Shiro-Hige's Cream Puff Factory (Totoro)",
-          "lat": 35.6622,
-          "lng": 139.6633
+          "lat": 35.70145,
+          "lng": 139.58257
         },
         {
           "n": "Kichijoji Petit Mura (pueblecito de hadas)",
@@ -1081,8 +1081,8 @@
         },
         {
           "n": "Satou (menchi katsu) - Kichijoji",
-          "lat": 35.7038,
-          "lng": 139.5796
+          "lat": 35.70396,
+          "lng": 139.57902
         },
         {
           "n": "Harmonica Yokocho (callejon de yakitori/izakayas)",
@@ -1091,8 +1091,8 @@
         },
         {
           "n": "Koenji Hikawa Shrine (y Kishojin, santuario del tiempo)",
-          "lat": 35.70453,
-          "lng": 139.65101
+          "lat": 35.70472,
+          "lng": 139.65115
         },
         {
           "n": "Gyoza Dokoro Tachibana (gyozas) - Koenji",

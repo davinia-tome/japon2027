@@ -129,12 +129,12 @@ Antiguo barrio de comerciantes de Nara: calles con casas tradicionales machiya r
 Zona: Setagaya-ku
 Estacion: Gotokuji (linea Odakyu) / Miyanosaka (linea Setagaya, tranvia Tokyu)
 Horario: Recinto 06:00-17:00; oficina y venta de gatos 08:00-15:00. Abierto a diario.
-Templo considerado el origen del maneki-neko (gato de la suerte): cientos de figuritas de gatos blancos acumuladas como ofrenda. Zona residencial tranquila de Setagaya, al oeste de Tokio. Estaciones Gotokuji (Odakyu) / Miyanosaka (linea Setagaya). Coordenadas aproximadas.</description><styleUrl>#s_visita</styleUrl><Point><coordinates>139.6475,35.6465,0</coordinates></Point></Placemark>
+Templo considerado el origen del maneki-neko (gato de la suerte): cientos de figuritas de gatos blancos acumuladas como ofrenda. Zona residencial tranquila de Setagaya, al oeste de Tokio. Estaciones Gotokuji (Odakyu) / Miyanosaka (linea Setagaya). Coordenadas exactas (Google Maps).</description><styleUrl>#s_visita</styleUrl><Point><coordinates>139.64865,35.65083,0</coordinates></Point></Placemark>
 <Placemark><name>Reloj gigante de Ghibli (NI-TELE Really Big Clock)</name><description>Ciudad: Tokio
 Zona: Shiodome / Shinbashi, Minato-ku
 Estacion: Shiodome (linea Oedo, metro + Yurikamome) / Shinbashi
 Horario: Pases: 12:00, 15:00, 18:00, 20:00; fines de semana tambien 10:00
-Gran reloj mecanico de cobre disenado por Hayao Miyazaki (Studio Ghibli) en la Nittele Tower (Nippon TV). En los pases cobra vida con figuras que se mueven unos minutos antes de la hora. Cerca de Itamae Sushi Shinbashi (misma zona). Coordenadas aproximadas.</description><styleUrl>#s_visita</styleUrl><Point><coordinates>139.7622,35.6652,0</coordinates></Point></Placemark>
+Gran reloj mecanico de cobre disenado por Hayao Miyazaki (Studio Ghibli) en la Nittele Tower (Nippon TV). En los pases cobra vida con figuras que se mueven unos minutos antes de la hora. Cerca de Itamae Sushi Shinbashi (misma zona). Coordenadas exactas (Google Maps).</description><styleUrl>#s_visita</styleUrl><Point><coordinates>139.75995,35.66412,0</coordinates></Point></Placemark>
 <Placemark><name>Shibuya Sky (mirador)</name><description>Ciudad: Tokio
 Zona: Shibuya
 Estacion: Shibuya (JR Yamanote y varias lineas de metro)
@@ -203,7 +203,7 @@ Templo zen en Kiryu, Gunma, famoso por el &#x27;yukakagami&#x27;: el reflejo de 
 Zona: Setagaya-ku (Miyanosaka)
 Estacion: Miyanosaka (linea Setagaya, tranvia Tokyu) / Gotokuji (Odakyu)
 Horario: Recinto 24h; oficina del santuario 09:30-16:00. Abierto a diario.
-Santuario sintoista historico en Setagaya, conocido por su tradicion de sumo amateur: tiene un dohyo (ring de sumo) en el recinto y celebra torneos de sumo estudiantil, sobre todo en el festival de otono. Junto a la estacion de Miyanosaka (linea Setagaya) y muy cerca del templo Gotokuji (maneki-neko): combinan a pie el mismo dia. Coordenadas APROXIMADAS; pasar enlace de Google Maps para fijar el local.</description><styleUrl>#s_visita</styleUrl><Point><coordinates>139.6503,35.647,0</coordinates></Point></Placemark>
+Santuario sintoista historico en Setagaya, conocido por su tradicion de sumo amateur: tiene un dohyo (ring de sumo) en el recinto y celebra torneos de sumo estudiantil, sobre todo en el festival de otono. Junto a la estacion de Miyanosaka (linea Setagaya) y muy cerca del templo Gotokuji (maneki-neko): combinan a pie el mismo dia. Coordenadas exactas (Google Maps).</description><styleUrl>#s_visita</styleUrl><Point><coordinates>139.64449,35.64891,0</coordinates></Point></Placemark>
 <Placemark><name>Estatua de Tsubasa Ozora (Oliver Atom)</name><description>Ciudad: Tokio
 Zona: Yotsugi / Shin-Koiwa, Katsushika-ku
 Estacion: Yotsugi (linea Keisei Oshiage) / Shin-Koiwa (JR Sobu) segun la estatua
@@ -299,7 +299,7 @@ Complejo junto al mercado de Toyosu (abierto 2024): calle gastronomica de ambien
 <Placemark><name>Pontocho (callejon tradicional)</name><description>Ciudad: Kioto
 Zona: Nakagyo-ku, junto al rio Kamo
 Estacion: Sanjo / Gion-Shijo (Keihan); Kyoto-Kawaramachi (Hankyu)
-Estrecho callejon peatonal de farolillos entre la calle Shijo y Sanjo, paralelo al rio Kamo: de los rincones mas con encanto de Kioto, lleno de restaurantes y casas de te tradicionales (machiya). Mejor pasearlo AL ATARDECER/noche (ambiente y fresco). En verano, muchos restaurantes montan terrazas &#x27;kawayuka/noryo-yuka&#x27; sobre el rio Kamo. Aqui esta tambien Hohei Gyoza (ya en el mapa). Combina con Gion. Coordenadas aprox (tramo central).</description><styleUrl>#s_visita</styleUrl><Point><coordinates>135.77121,35.00425,0</coordinates></Point></Placemark>
+Estrecho callejon peatonal de farolillos entre la calle Shijo y Sanjo, paralelo al rio Kamo: de los rincones mas con encanto de Kioto, lleno de restaurantes y casas de te tradicionales (machiya). Mejor pasearlo AL ATARDECER/noche (ambiente y fresco). En verano, muchos restaurantes montan terrazas &#x27;kawayuka/noryo-yuka&#x27; sobre el rio Kamo. Aqui esta tambien Hohei Gyoza (ya en el mapa). Combina con Gion. Coordenadas exactas (Google Maps).</description><styleUrl>#s_visita</styleUrl><Point><coordinates>135.77104,35.00393,0</coordinates></Point></Placemark>
 <Placemark><name>Ninenzaka y Sannenzaka (cuestas tradicionales)</name><description>Ciudad: Kioto
 Zona: Higashiyama sur (camino a Kiyomizu-dera)
 Estacion: Kiyomizu-Gojo (Keihan) + paseo; o bus
@@ -359,7 +359,7 @@ En el edificio de Shibuya Sky, la PLANTA 12 tiene una zona con VISTAS GRATIS del
 <Placemark><name>Koenji Hikawa Shrine (y Kishojin, santuario del tiempo)</name><description>Ciudad: Tokio
 Zona: Koenji, Suginami-ku
 Estacion: Koenji (linea JR Chuo)
-Santuario en Koenji que alberga el KISHOJIN (気象神社), el UNICO santuario de Japon dedicado al TIEMPO/meteorologia. Sus EMA (tablillas de deseos) tienen forma de GETA (sandalias de madera tradicionales, como las de las geishas) - por la vieja costumbre de lanzar una geta al aire para adivinar el tiempo. Curioso y fotogenico. En Koenji (barrio bohemio del oeste, JR Chuo). Coordenadas OSM/aprox. Aqui se PIDE POR EL BUEN TIEMPO (que no llueva) - util si lo visitais antes de un dia importante al aire libre, como el Hanabi o una excursion. Tambien se cuelgan los munecos TERU TERU BOZU (munequitos blancos de tela/papel) para pedir que PARE DE LLOVER y salga el sol - muy visual y divertido para los ninos.</description><styleUrl>#s_visita</styleUrl><Point><coordinates>139.65101,35.70453,0</coordinates></Point></Placemark>
+Santuario en Koenji que alberga el KISHOJIN (気象神社), el UNICO santuario de Japon dedicado al TIEMPO/meteorologia. Sus EMA (tablillas de deseos) tienen forma de GETA (sandalias de madera tradicionales, como las de las geishas) - por la vieja costumbre de lanzar una geta al aire para adivinar el tiempo. Curioso y fotogenico. En Koenji (barrio bohemio del oeste, JR Chuo). Coordenadas exactas (Google Maps).</description><styleUrl>#s_visita</styleUrl><Point><coordinates>139.65115,35.70472,0</coordinates></Point></Placemark>
 <Placemark><name>Otome Road (calle otaku)</name><description>Ciudad: Ikebukuro
 Zona: Higashi-Ikebukuro (junto a Sunshine City)
 Estacion: Ikebukuro
@@ -468,23 +468,23 @@ Sendero de BAMBU de ~1,8 km en Muko (suroeste de Kioto) con vallados tradicional
 <Placemark><name>Taishakuten Sando (calle de tiendas)</name><description>Ciudad: Tokio
 Zona: Shibamata, Katsushika-ku
 Estacion: Shibamata (linea Keisei Kanamachi)
-Calle comercial tradicional que une la estacion de Shibamata con el templo Daikyoji. Tiendas de dulces, souvenirs y comida local (dango, senbei). Coordenadas aproximadas (tramo central de la calle).</description><styleUrl>#s_tienda</styleUrl><Point><coordinates>139.8811,35.7571,0</coordinates></Point></Placemark>
+Calle comercial tradicional que une la estacion de Shibamata con el templo Daikyoji. Tiendas de dulces, souvenirs y comida local (dango, senbei). Coordenadas exactas (Google Maps).</description><styleUrl>#s_tienda</styleUrl><Point><coordinates>139.87658,35.75765,0</coordinates></Point></Placemark>
 <Placemark><name>Shibamata Haikara Yokocho (tienda de chuches)</name><description>Ciudad: Tokio
 Zona: Shibamata, Katsushika-ku
 Estacion: Shibamata (linea Keisei Kanamachi)
-Tienda retro de dagashi (chuches tradicionales japonesas) y juguetes antiguos, ambientacion nostalgica estilo Showa. Junto a la estacion de Shibamata / calle Taishakuten Sando. Coordenadas aproximadas.</description><styleUrl>#s_tienda</styleUrl><Point><coordinates>139.8806,35.7561,0</coordinates></Point></Placemark>
+Tienda retro de dagashi (chuches tradicionales japonesas) y juguetes antiguos, ambientacion nostalgica estilo Showa. Junto a la estacion de Shibamata / calle Taishakuten Sando. Coordenadas exactas (Google Maps).</description><styleUrl>#s_tienda</styleUrl><Point><coordinates>139.87591,35.7574,0</coordinates></Point></Placemark>
 <Placemark><name>Itoya Ginza (G.Itoya) - papeleria</name><description>Ciudad: Tokio
 Zona: Ginza
 Estacion: Ginza (lineas Ginza/Marunouchi/Hibiya, metro)
-Papeleria historica flagship de Ginza: varias plantas de material de escritura, papel japones, articulos de regalo. Direccion aprox.: 2-7-15 Ginza, Chuo-ku. Coordenadas aproximadas.</description><styleUrl>#s_tienda</styleUrl><Point><coordinates>139.7676,35.6718,0</coordinates></Point></Placemark>
+Papeleria historica flagship de Ginza: varias plantas de material de escritura, papel japones, articulos de regalo. Direccion aprox.: 2-7-15 Ginza, Chuo-ku. Coordenadas exactas (Google Maps).</description><styleUrl>#s_tienda</styleUrl><Point><coordinates>139.76721,35.67313,0</coordinates></Point></Placemark>
 <Placemark><name>Loft (Shibuya) - papeleria y variados</name><description>Ciudad: Tokio
 Zona: Shibuya
 Estacion: Shibuya (JR Yamanote y varias lineas de metro)
-Cadena de articulos de papeleria, hogar y lifestyle. CADENA con muchas sucursales por Japon: coordenadas puestas en el flagship de Shibuya como referencia; se puede reasignar a la sucursal que caiga mejor en la ruta. Coordenadas aproximadas.</description><styleUrl>#s_tienda</styleUrl><Point><coordinates>139.6983,35.6616,0</coordinates></Point></Placemark>
+Cadena de articulos de papeleria, hogar y lifestyle. CADENA con muchas sucursales por Japon: coordenadas puestas en el flagship de Shibuya como referencia; se puede reasignar a la sucursal que caiga mejor en la ruta. Coordenadas exactas (Google Maps).</description><styleUrl>#s_tienda</styleUrl><Point><coordinates>139.69949,35.66107,0</coordinates></Point></Placemark>
 <Placemark><name>Calle Kappabashi (Dogu-gai, utensilios de cocina)</name><description>Ciudad: Tokio
 Zona: Taito-ku (entre Asakusa y Ueno)
 Estacion: Tawaramachi (linea Ginza, metro) / Iriya
-Calle especializada en utensilios de cocina: cuchillos japoneses, vajilla, moldes y las famosas replicas de comida de plastico (sampuru). Muchas tiendas cierran domingo. Muy cerca de Asakusa/Senso-ji: combinan el mismo dia. Coordenadas aproximadas (tramo central de la calle).</description><styleUrl>#s_tienda</styleUrl><Point><coordinates>139.7889,35.7138,0</coordinates></Point></Placemark>
+Calle especializada en utensilios de cocina: cuchillos japoneses, vajilla, moldes y las famosas replicas de comida de plastico (sampuru). Muchas tiendas cierran domingo. Muy cerca de Asakusa/Senso-ji: combinan el mismo dia. Coordenadas exactas (Google Maps).</description><styleUrl>#s_tienda</styleUrl><Point><coordinates>139.78796,35.71058,0</coordinates></Point></Placemark>
 <Placemark><name>Tatsumi Office (kimonos de segunda mano) - Senju</name><description>Ciudad: Tokio
 Zona: Senju, Adachi-ku
 Estacion: Kita-Senju (JR Joban, Tokyo Metro Hibiya/Chiyoda, Tobu, TX) -- aprox., verificar
@@ -496,19 +496,19 @@ Furuhon Ichiba (古本市場): cadena de tienda de SEGUNDA MANO (libros/manga, v
 <Placemark><name>Tenjinbashisuji Shopping Street</name><description>Ciudad: Osaka
 Zona: Kita-ku
 Estacion: Tenjinbashisuji 6-chome (lineas Tanimachi/Sakaisuji + Hankyu) / Minami-morimachi
-La galeria comercial cubierta mas larga de Japon (~2,6 km): tiendas de todo tipo, comida callejera y ambiente local autentico. Muy cerca de Nakazakicho (combinan). Estaciones Tenjinbashisuji 6-chome / Minami-morimachi. Coordenadas aproximadas (tramo central).</description><styleUrl>#s_tienda</styleUrl><Point><coordinates>135.5115,34.705,0</coordinates></Point></Placemark>
+La galeria comercial cubierta mas larga de Japon (~2,6 km): tiendas de todo tipo, comida callejera y ambiente local autentico. Muy cerca de Nakazakicho (combinan). Estaciones Tenjinbashisuji 6-chome / Minami-morimachi. Coordenadas exactas (Google Maps).</description><styleUrl>#s_tienda</styleUrl><Point><coordinates>135.51163,34.70088,0</coordinates></Point></Placemark>
 <Placemark><name>Nakano Broadway (figuras de anime)</name><description>Ciudad: Tokio
 Zona: Nakano-ku
 Estacion: Nakano (linea JR Chuo + Tozai, metro)
-Centro comercial mitico para otakus: muchas tiendas Mandarake con figuras, manga, juguetes vintage y coleccionismo. Alternativa a Akihabara, mas de segunda mano y rarezas. Al final de la galeria Nakano Sun Mall desde la estacion de Nakano (linea JR Chuo). Coordenadas aproximadas.</description><styleUrl>#s_tienda</styleUrl><Point><coordinates>139.6655,35.708,0</coordinates></Point></Placemark>
+Centro comercial mitico para otakus: muchas tiendas Mandarake con figuras, manga, juguetes vintage y coleccionismo. Alternativa a Akihabara, mas de segunda mano y rarezas. Al final de la galeria Nakano Sun Mall desde la estacion de Nakano (linea JR Chuo). Coordenadas exactas (Google Maps).</description><styleUrl>#s_tienda</styleUrl><Point><coordinates>139.66565,35.70925,0</coordinates></Point></Placemark>
 <Placemark><name>Mercado de Ameyoko (Ameya-Yokocho)</name><description>Ciudad: Tokio
 Zona: Ueno, Taito-ku
 Estacion: Ueno y Okachimachi (linea JR Yamanote)
-Mercado callejero animado bajo las vias del tren, entre las estaciones de Ueno y Okachimachi: puestos de comida, marisco, dulces, ropa, cosmetica y gangas. Ambiente bullicioso. Junto al parque de Ueno (combinan). Coordenadas aproximadas (tramo central).</description><styleUrl>#s_tienda</styleUrl><Point><coordinates>139.7742,35.7085,0</coordinates></Point></Placemark>
+Mercado callejero animado bajo las vias del tren, entre las estaciones de Ueno y Okachimachi: puestos de comida, marisco, dulces, ropa, cosmetica y gangas. Ambiente bullicioso. Junto al parque de Ueno (combinan). Coordenadas exactas (Google Maps).</description><styleUrl>#s_tienda</styleUrl><Point><coordinates>139.7746,35.71007,0</coordinates></Point></Placemark>
 <Placemark><name>Kiddy Land Harajuku (juguetes)</name><description>Ciudad: Tokio
 Zona: Harajuku (Omotesando)
 Estacion: Harajuku (JR Yamanote) / Meiji-jingumae (lineas Chiyoda/Fukutoshin, metro)
-Juguetería mítica de varias plantas en la avenida Omotesando (Harajuku): Snoopy, Studio Ghibli, Sanrio (Hello Kitty), Pokemon, Disney... un paraiso para ninos y coleccionistas. En plena zona de compras de Harajuku/Omotesando, cerca de Takeshita-dori. Coordenadas aproximadas.</description><styleUrl>#s_tienda</styleUrl><Point><coordinates>139.7055,35.669,0</coordinates></Point></Placemark>
+Juguetería mítica de varias plantas en la avenida Omotesando (Harajuku): Snoopy, Studio Ghibli, Sanrio (Hello Kitty), Pokemon, Disney... un paraiso para ninos y coleccionistas. En plena zona de compras de Harajuku/Omotesando, cerca de Takeshita-dori. Coordenadas exactas (Google Maps).</description><styleUrl>#s_tienda</styleUrl><Point><coordinates>139.70655,35.66773,0</coordinates></Point></Placemark>
 <Placemark><name>Kashiya Yokocho (calle de dulces)</name><description>Ciudad: Kawagoe
 Zona: Kawagoe (Saitama)
 Estacion: Hon-Kawagoe (Seibu Shinjuku) / Kawagoe (JR/Tobu Tojo) + bus/paseo
@@ -554,15 +554,15 @@ Sucursal de Mandarake (manga, doujinshi y coleccionismo de segunda mano) en plen
 <Placemark><name>Mandarake Complex Akihabara</name><description>Ciudad: Tokio
 Zona: Akihabara
 Estacion: Akihabara
-8 plantas de manga, figuras, doujinshi y coleccionismo de segunda mano. Una visita en si mismo. Coordenadas APROX (ancladas a la estacion de Akihabara); pasar enlace para fijar.</description><styleUrl>#s_tienda</styleUrl><Point><coordinates>139.7731,35.6984,0</coordinates></Point></Placemark>
+8 plantas de manga, figuras, doujinshi y coleccionismo de segunda mano. Una visita en si mismo. Coordenadas exactas (Google Maps).</description><styleUrl>#s_tienda</styleUrl><Point><coordinates>139.7705,35.70037,0</coordinates></Point></Placemark>
 <Placemark><name>Super Potato (videojuegos retro)</name><description>Ciudad: Tokio
 Zona: Akihabara
 Estacion: Akihabara
-Templo del videojuego retro (Famicom, Super Famicom, cartuchos, consolas antiguas) con una pequena recreativa retro arriba. Muy divertido con ninos/nostalgia. Coordenadas APROX (ancladas a la estacion de Akihabara); pasar enlace para fijar.</description><styleUrl>#s_tienda</styleUrl><Point><coordinates>139.7731,35.6984,0</coordinates></Point></Placemark>
+Templo del videojuego retro (Famicom, Super Famicom, cartuchos, consolas antiguas) con una pequena recreativa retro arriba. Muy divertido con ninos/nostalgia. Coordenadas exactas (Google Maps).</description><styleUrl>#s_tienda</styleUrl><Point><coordinates>139.77072,35.6994,0</coordinates></Point></Placemark>
 <Placemark><name>Yodobashi Camera Akiba</name><description>Ciudad: Tokio
 Zona: Akihabara
 Estacion: Akihabara
-Centro gigante de electronica (varias plantas) con enorme seccion de juguetes, figuras, gachapon y videojuegos. Bueno para el calor (cubierto) y para los ninos. Coordenadas APROX (ancladas a la estacion de Akihabara); pasar enlace para fijar.</description><styleUrl>#s_tienda</styleUrl><Point><coordinates>139.7731,35.6984,0</coordinates></Point></Placemark>
+Centro gigante de electronica (varias plantas) con enorme seccion de juguetes, figuras, gachapon y videojuegos. Bueno para el calor (cubierto) y para los ninos. Coordenadas exactas (Google Maps).</description><styleUrl>#s_tienda</styleUrl><Point><coordinates>139.7748,35.69892,0</coordinates></Point></Placemark>
 <Placemark><name>Akihabara Radio Kaikan (edificio de figuras)</name><description>Ciudad: Tokio
 Zona: Akihabara
 Estacion: Akihabara
@@ -570,7 +570,7 @@ Edificio emblematico lleno de tiendas de figuras, trading cards, Kotobukiya, etc
 <Placemark><name>Animate Akihabara</name><description>Ciudad: Tokio
 Zona: Akihabara
 Estacion: Akihabara
-Sucursal de Animate (anime/manga/merchandising) en Akihabara. Coordenadas APROX (ancladas a la estacion de Akihabara); pasar enlace para fijar.</description><styleUrl>#s_tienda</styleUrl><Point><coordinates>139.7731,35.6984,0</coordinates></Point></Placemark>
+Sucursal de Animate (anime/manga/merchandising) en Akihabara. Coordenadas exactas (Google Maps).</description><styleUrl>#s_tienda</styleUrl><Point><coordinates>139.77174,35.70049,0</coordinates></Point></Placemark>
 </Folder>
 <Folder><name>actividad (70)</name>
 <Placemark><name>Torneo de sumo de Nagoya (Nagoya Basho)</name><description>Ciudad: Nagoya
@@ -809,7 +809,7 @@ La orilla del rio Kamo (a la altura del Delta de Demachiyanagi o del puente Sanj
 <Placemark><name>Kodomo-no-Rakuen (parque infantil + zona de agua)</name><description>Ciudad: Kioto
 Zona: Norte (Takaragaike)
 Estacion: Takaragaike (Eizan/metro)
-Uno de los mejores parques infantiles GRATIS de Kioto (en Takaragaike): columpios y juegos y, en verano, zona de agua &#x27;Shinsui Kukan&#x27; con piscinas de chapoteo de 10-30 cm rodeadas de arboles y SOMBRA. Ideal para los peques y el calor. Coordenadas APROX; pasar enlace para fijar.</description><styleUrl>#s_actividad</styleUrl><Point><coordinates>135.788,35.056,0</coordinates></Point></Placemark>
+Uno de los mejores parques infantiles GRATIS de Kioto (en Takaragaike): columpios y juegos y, en verano, zona de agua &#x27;Shinsui Kukan&#x27; con piscinas de chapoteo de 10-30 cm rodeadas de arboles y SOMBRA. Ideal para los peques y el calor. Coordenadas exactas (Google Maps).</description><styleUrl>#s_actividad</styleUrl><Point><coordinates>135.78879,35.05882,0</coordinates></Point></Placemark>
 <Placemark><name>Parque Ogimachi (juegos + arroyo de verano)</name><description>Ciudad: Osaka
 Zona: Kita-ku (junto a Kids Plaza Osaka)
 Estacion: Ogimachi / Tenma
@@ -885,15 +885,15 @@ https://ghibli-park.jp/en/</description><styleUrl>#s_actividad</styleUrl><Point>
 <Placemark><name>Itamae Sushi Shinbashi</name><description>Ciudad: Tokio
 Zona: Shinbashi, Minato-ku
 Estacion: Shinbashi (JR y lineas Ginza/Asakusa, metro + Yurikamome)
-Restaurante de sushi en la zona de Shinbashi. Coordenadas APROXIMADAS (area de la estacion de Shinbashi); pasar enlace de Google Maps para fijar el local exacto.</description><styleUrl>#s_restaurante</styleUrl><Point><coordinates>139.7585,35.6665,0</coordinates></Point></Placemark>
+Restaurante de sushi en la zona de Shinbashi. Coordenadas exactas (Google Maps).</description><styleUrl>#s_restaurante</styleUrl><Point><coordinates>139.75623,35.66544,0</coordinates></Point></Placemark>
 <Placemark><name>Sankaku Chitai (callejon de izakayas)</name><description>Ciudad: Tokio
 Zona: Sangenjaya, Setagaya-ku
 Estacion: Sangenjaya (linea Tokyu Den-en-toshi + tranvia Setagaya)
-&#x27;Zona triangular&#x27;: laberinto de callejones estrechos repletos de izakayas y bares diminutos con ambiente retro Showa, junto a la estacion de Sangenjaya. Mejor de noche para cenar/tapear de bar en bar. En Setagaya (oeste de Tokio), misma zona que Gotokuji. Coordenadas aproximadas.</description><styleUrl>#s_restaurante</styleUrl><Point><coordinates>139.6693,35.6436,0</coordinates></Point></Placemark>
+&#x27;Zona triangular&#x27;: laberinto de callejones estrechos repletos de izakayas y bares diminutos con ambiente retro Showa, junto a la estacion de Sangenjaya. Mejor de noche para cenar/tapear de bar en bar. En Setagaya (oeste de Tokio), misma zona que Gotokuji. Coordenadas exactas (Google Maps).</description><styleUrl>#s_restaurante</styleUrl><Point><coordinates>139.66985,35.64304,0</coordinates></Point></Placemark>
 <Placemark><name>Tonkatsu Maruichi (Kamata)</name><description>Ciudad: Tokio
 Zona: Kamata, Ota-ku
 Estacion: Kamata (JR Keihin-Tohoku + Tokyu Ikegami/Tamagawa)
-Restaurante de tonkatsu muy valorado en Kamata (barrio conocido por su tonkatsu), sur de Tokio. Suele haber cola. Misma zona que Heiwa-no-Mori Park (Ota-ku). Coordenadas APROXIMADAS (area de la estacion de Kamata); pasar enlace de Google Maps para fijar el local.</description><styleUrl>#s_restaurante</styleUrl><Point><coordinates>139.716,35.5625,0</coordinates></Point></Placemark>
+Restaurante de tonkatsu muy valorado en Kamata (barrio conocido por su tonkatsu), sur de Tokio. Suele haber cola. Misma zona que Heiwa-no-Mori Park (Ota-ku). Coordenadas exactas (Google Maps).</description><styleUrl>#s_restaurante</styleUrl><Point><coordinates>139.72025,35.56154,0</coordinates></Point></Placemark>
 <Placemark><name>Hohei Gyoza (餃子歩兵)</name><description>Ciudad: Kioto
 Zona: Pontocho (Nakagyo-ku)
 Estacion: Sanjo/Gion-Shijo (linea Keihan) y Kyoto-Kawaramachi (Hankyu)
@@ -908,17 +908,17 @@ Zona: Shinsaibashi (referencia)
 Estacion: N/A (cadena); referencia Shinsaibashi (linea Midosuji, metro)
 Cafeteria de tortitas souffle japonesas (esponjosas, &#x27;fluffy&#x27;), marca &#x27;A Happy Pancake&#x27; (Magia do Pancake / Shiawase no Pancake). Suele haber cola. CADENA con varias sucursales; coordenadas puestas en la zona de Shinsaibashi (Osaka) como referencia, reasignable a la sucursal exacta. Coordenadas APROXIMADAS; pasar enlace de Google Maps para fijar el local.</description><styleUrl>#s_restaurante</styleUrl><Point><coordinates>135.499,34.672,0</coordinates></Point></Placemark>
 <Placemark><name>Shiro-Hige&#x27;s Cream Puff Factory (Totoro)</name><description>Ciudad: Tokio
-Zona: Setagaya (tienda original, cerca de Setagaya-Daita)
+Zona: Kichijōji (Sun Road); la tienda original está en Setagaya-Daita
 Estacion: Setagaya-Daita (linea Odakyu); sucursal en Kichijoji (JR Chuo/Keio Inokashira)
-Pasteleria/cafe famosa por sus cream puffs (petisus) con forma de TOTORO, hechos a mano y rellenos de crema (sabores que cambian con la temporada). La unica oficialmente vinculada al mundo Ghibli en este sentido. DOS locales en Tokio: (1) tienda original en Setagaya (cerca de la estacion Setagaya-Daita, linea Odakyu), con cafe en la planta de arriba; (2) sucursal en KICHIJOJI, muy cerca del parque Inokashira y del Museo Ghibli de Mitaka - combinan perfectamente. Suele haber cola y pueden agotarse. Coordenadas APROXIMADAS (tienda de Setagaya); pasar enlace de Google Maps para fijar el local exacto y verificar dias de apertura. SUCURSAL DE KICHIJOJI: solo aceptan EFECTIVO y los Totoro pueden AGOTARSE pronto (cuando se acaban, ya no cocinan mas ese dia) -&gt; ir temprano. Al lado esta Kichijoji Petit Mura.</description><styleUrl>#s_restaurante</styleUrl><Point><coordinates>139.6633,35.6622,0</coordinates></Point></Placemark>
+Pasteleria/cafe famosa por sus cream puffs (petisus) con forma de TOTORO, hechos a mano y rellenos de crema (sabores que cambian con la temporada). La unica oficialmente vinculada al mundo Ghibli en este sentido. DOS locales en Tokio: (1) tienda original en Setagaya (cerca de la estacion Setagaya-Daita, linea Odakyu), con cafe en la planta de arriba; (2) sucursal en KICHIJOJI, muy cerca del parque Inokashira y del Museo Ghibli de Mitaka - combinan perfectamente. Suele haber cola y pueden agotarse. Coordenadas exactas (Google Maps).</description><styleUrl>#s_restaurante</styleUrl><Point><coordinates>139.58257,35.70145,0</coordinates></Point></Placemark>
 <Placemark><name>Kagetsudo (melon pan jumbo)</name><description>Ciudad: Tokio
 Zona: Asakusa, Taito-ku
 Estacion: Asakusa (lineas Ginza [metro], Toei Asakusa, Tobu Skytree, Tsukuba Express)
-Pasteleria famosa por su melon pan gigante (jumbo), recien hecho y crujiente por fuera; tambien lo sirven con helado. Junto al templo Senso-ji en Asakusa: combina con esa visita. Varias sucursales por Asakusa (honten cerca del Senso-ji). Coordenadas APROXIMADAS; pasar enlace de Google Maps para fijar el local exacto.</description><styleUrl>#s_restaurante</styleUrl><Point><coordinates>139.7948,35.715,0</coordinates></Point></Placemark>
+Pasteleria famosa por su melon pan gigante (jumbo), recien hecho y crujiente por fuera; tambien lo sirven con helado. Junto al templo Senso-ji en Asakusa: combina con esa visita. Varias sucursales por Asakusa (honten cerca del Senso-ji). Coordenadas exactas (Google Maps).</description><styleUrl>#s_restaurante</styleUrl><Point><coordinates>139.79517,35.71463,0</coordinates></Point></Placemark>
 <Placemark><name>Tsukiji Uogashi (mercado, sushi fresco)</name><description>Ciudad: Tokio
 Zona: Tsukiji, Chuo-ku
 Estacion: Tsukiji (linea Hibiya, metro) / Tsukijishijo (linea Oedo, metro)
-Edificio-mercado Tsukiji Uogashi en el mercado EXTERIOR de Tsukiji (Jogai Shijo): puestos de pescado/marisco y restaurantes para desayunar/comer sushi y donburi muy frescos. NOTA: el mercado MAYORISTA interior (y la famosa subasta de atun) se mudo a TOYOSU en 2018; el mercado exterior de Tsukiji sigue abierto y es el sitio para comer. Mejor ir por la manana; muchos puestos cierran pronto y domingos/miercoles sueltos. Coordenadas APROXIMADAS.</description><styleUrl>#s_restaurante</styleUrl><Point><coordinates>139.7696,35.6655,0</coordinates></Point></Placemark>
+Edificio-mercado Tsukiji Uogashi en el mercado EXTERIOR de Tsukiji (Jogai Shijo): puestos de pescado/marisco y restaurantes para desayunar/comer sushi y donburi muy frescos. NOTA: el mercado MAYORISTA interior (y la famosa subasta de atun) se mudo a TOYOSU en 2018; el mercado exterior de Tsukiji sigue abierto y es el sitio para comer. Mejor ir por la manana; muchos puestos cierran pronto y domingos/miercoles sueltos. Coordenadas exactas (Google Maps).</description><styleUrl>#s_restaurante</styleUrl><Point><coordinates>139.77042,35.66427,0</coordinates></Point></Placemark>
 <Placemark><name>Yanaka Ginza (calle de comida callejera)</name><description>Ciudad: Tokio
 Zona: Yanaka (Taito/Arakawa-ku)
 Estacion: Nippori (JR Yamanote/Keisei) / Sendagi (linea Chiyoda, metro)
@@ -960,7 +960,7 @@ Ramen &#x27;Chukasoba Shibata&#x27; (chukasoba/shoyu muy valorado). 1000-2000 ye
 <Placemark><name>Satou (menchi katsu) - Kichijoji</name><description>Ciudad: Tokio
 Zona: Kichijoji (Sun Road), Musashino
 Estacion: Kichijoji (JR Chuo / Keio Inokashira)
-Carniceria historica &#x27;Satou&#x27; en Kichijoji (Sun Road), famosa por su MENCHI-KATSU: bolas de carne picada rebozadas y fritas, como croquetas gigantes, muy jugosas. Para llevar en ventanilla; SUELE HABER COLA. A probar en el dia de Kichijoji. Coordenadas aprox (Kichijoji).</description><styleUrl>#s_restaurante</styleUrl><Point><coordinates>139.5796,35.7038,0</coordinates></Point></Placemark>
+Carniceria historica &#x27;Satou&#x27; en Kichijoji (Sun Road), famosa por su MENCHI-KATSU: bolas de carne picada rebozadas y fritas, como croquetas gigantes, muy jugosas. Para llevar en ventanilla; SUELE HABER COLA. A probar en el dia de Kichijoji. Coordenadas exactas (Google Maps).</description><styleUrl>#s_restaurante</styleUrl><Point><coordinates>139.57902,35.70396,0</coordinates></Point></Placemark>
 <Placemark><name>Harmonica Yokocho (callejon de yakitori/izakayas)</name><description>Ciudad: Tokio
 Zona: Kichijoji, Musashino
 Estacion: Kichijoji (JR Chuo / Keio Inokashira), salida norte
@@ -980,7 +980,7 @@ Restaurante de sushi &#x27;Mawari Sushi&#x27; (probablemente kaiten/sushi en cin
 <Placemark><name>Nonbei Yokocho (callejon de izakayas)</name><description>Ciudad: Tokio
 Zona: Shibuya (junto a las vias, cerca de la estacion)
 Estacion: Shibuya
-&#x27;Callejon de los borrachos&#x27;: dos callejuelas estrechas con decenas de bares e izakayas diminutos de ambiente retro Showa, pegado a las vias del tren junto a la estacion de Shibuya. Supervivientes del Shibuya moderno; mejor de noche para cenar/tomar de bar en bar. Alternativa con encanto a los centros comerciales. Coordenadas OSM/aprox.</description><styleUrl>#s_restaurante</styleUrl><Point><coordinates>139.70154,35.65999,0</coordinates></Point></Placemark>
+&#x27;Callejon de los borrachos&#x27;: dos callejuelas estrechas con decenas de bares e izakayas diminutos de ambiente retro Showa, pegado a las vias del tren junto a la estacion de Shibuya. Supervivientes del Shibuya moderno; mejor de noche para cenar/tomar de bar en bar. Alternativa con encanto a los centros comerciales. Coordenadas exactas (Google Maps).</description><styleUrl>#s_restaurante</styleUrl><Point><coordinates>139.70153,35.65995,0</coordinates></Point></Placemark>
 <Placemark><name>Ginza Tendon Itsuki (tempura/tendon)</name><description>Ciudad: Tokio
 Zona: Ginza, Chuo-ku
 Estacion: Ginza / Higashi-Ginza (metro)
@@ -989,11 +989,11 @@ Estacion: Ginza / Higashi-Ginza (metro)
 Zona: Higashioi 5-5-8, Oimachi (Shinagawa-ku), 140-0011
 Estacion: Oimachi (JR Keihin-Tohoku / Rinkai / Tokyu Oimachi) a pocos min a pie
 Horario: Mar-Sab 11:00-23:00; Dom 11:00-22:00. Cierra lunes (o el martes si el lunes es festivo).
-Pequeno local de ramen especializado en caldos y toppings de TERNERA WAGYU, a muy BUEN PRECIO (1.000-2.000 yen). En Oimachi (Shinagawa), al sur de Tokio. Coordenadas aprox (Oimachi). SOLO EFECTIVO (no aceptan tarjeta): llevar yenes.</description><styleUrl>#s_restaurante</styleUrl><Point><coordinates>139.7347,35.6061,0</coordinates></Point></Placemark>
+Pequeno local de ramen especializado en caldos y toppings de TERNERA WAGYU, a muy BUEN PRECIO (1.000-2.000 yen). En Oimachi (Shinagawa), al sur de Tokio. Coordenadas exactas (Google Maps).</description><styleUrl>#s_restaurante</styleUrl><Point><coordinates>139.7367,35.60726,0</coordinates></Point></Placemark>
 <Placemark><name>Okonomiyaki YaiYai (Harajuku)</name><description>Ciudad: Tokio
 Zona: Harajuku, Shibuya-ku
 Estacion: Harajuku (JR Yamanote) / Meiji-jingumae
-Restaurante de OKONOMIYAKI (y monjayaki/yakisoba) &#x27;YaiYai&#x27; en Harajuku: tortitas japonesas que te preparan o haces en la plancha de la mesa (teppan). Opcion para okonomiyaki en Tokio (ya que no vamos a Hiroshima/Okonomimura). En pleno Harajuku: combina con el dia de Shibuya/Harajuku. Coordenadas aprox (Harajuku); afinar con Google Maps.</description><styleUrl>#s_restaurante</styleUrl><Point><coordinates>139.705,35.6702,0</coordinates></Point></Placemark>
+Restaurante de OKONOMIYAKI (y monjayaki/yakisoba) &#x27;YaiYai&#x27; en Harajuku: tortitas japonesas que te preparan o haces en la plancha de la mesa (teppan). Opcion para okonomiyaki en Tokio (ya que no vamos a Hiroshima/Okonomimura). En pleno Harajuku: combina con el dia de Shibuya/Harajuku. Coordenadas exactas (Google Maps).</description><styleUrl>#s_restaurante</styleUrl><Point><coordinates>139.70571,35.66704,0</coordinates></Point></Placemark>
 <Placemark><name>Yamashita Honki Udon (Sanuki udon)</name><description>Ciudad: Tokio
 Zona: CADENA; pin en sucursal de Adachi-ku (hay otras en Shinjuku, etc.)
 Restaurante &#x27;Yamashita Honki Udon&#x27; (山下本気うどん) para probar SANUKI UDON (udon grueso y firme estilo Kagawa), con toppings y tempura. CADENA con varias sedes en Tokio; el pin esta en la sucursal de Adachi-ku (NE) segun OSM, pero hay otras mas centricas (Shinjuku, etc.) - reasignar a la que caiga en la ruta.</description><styleUrl>#s_restaurante</styleUrl><Point><coordinates>139.83155,35.77871,0</coordinates></Point></Placemark>
