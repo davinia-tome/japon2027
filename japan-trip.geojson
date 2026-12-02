@@ -571,30 +571,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          139.805,
-          35.7497
-        ]
-      },
-      "properties": {
-        "name": "Tatsumi Office (kimonos de segunda mano) - Senju",
-        "category": "tienda",
-        "city": "Tokio",
-        "area": "Senju, Adachi-ku",
-        "station": "Kita-Senju (JR Joban, Tokyo Metro Hibiya/Chiyoda, Tobu, TX) -- aprox., verificar",
-        "notes": "Tienda/almacen de kimonos de segunda mano a muy buen precio, en la zona de Senju (Kita-Senju). Coordenadas APROXIMADAS (area de Senju); pasar enlace de Google Maps para fijar el local exacto. Conviene verificar horario/dias de apertura.",
-        "hours": null,
-        "url": null,
-        "priority": "media",
-        "day": null,
-        "marker-color": "#3498db",
-        "marker-symbol": "shop"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           null,
           null
         ]
@@ -732,30 +708,6 @@
         "day": null,
         "marker-color": "#3498db",
         "marker-symbol": "shop"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          135.5055,
-          34.7083
-        ]
-      },
-      "properties": {
-        "name": "Nakazakicho",
-        "category": "visita",
-        "city": "Osaka",
-        "area": "Kita-ku (al norte de Umeda)",
-        "station": "Nakazakicho (linea Tanimachi, metro)",
-        "notes": "Barrio bohemio y retro que sobrevivio a la guerra: casas antiguas reconvertidas en cafes con encanto, tiendas vintage/ropa de segunda mano, galerias y arte callejero. Ideal para pasear sin rumbo. Junto a Umeda (estacion Nakazakicho, linea Tanimachi). Coordenadas aproximadas.",
-        "hours": null,
-        "url": null,
-        "priority": "media",
-        "day": null,
-        "marker-color": "#1abc9c",
-        "marker-symbol": "attraction"
       }
     },
     {
@@ -3220,8 +3172,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          135.74074,
-          35.0074
+          135.74008,
+          35.00806
         ]
       },
       "properties": {
@@ -3230,7 +3182,7 @@
         "city": "Kioto",
         "area": "Mibu-Amagaike 35-53, Nakagyo-ku",
         "station": "Cerca de Nijo (JR Sagano/San'in + linea Tozai, metro) y Shijo-Omiya/Omiya (Hankyu, Randen)",
-        "notes": "RESERVA con opcion de CANCELACION en Booking (371 EUR), 2 adultos + 2 ninos (7 y 11). Fechas: check-in 2027-07-15, check-out 2027-07-19 (4 noches) -> encaja con la Fase 2 (Kioto). Direccion: Kioto, Nakagyo-ku, Mibu-Amagaike 35-53. Ubicacion (centro-oeste de Kioto): BIEN para Arashiyama (JR Sagano directo desde Nijo) y para moverse en metro Tozai/Hankyu/Randen; Higashiyama/Gion y Fushimi quedan algo mas lejos (bus o 1 transbordo). Shinkansen a Nagoya: Nijo -> Kyoto Station (1 parada). Coordenadas APROXIMADAS (zona Mibu/Nijo); confirmar direccion exacta. URL: https://www.booking.com/hotel/jp/feng-ting-ri-shi-xiao-wu-...kyoto-shi.es.html",
+        "notes": "RESERVA con opcion de CANCELACION en Booking (371 EUR), 2 adultos + 2 ninos (7 y 11). Fechas: check-in 2027-07-15, check-out 2027-07-19 (4 noches) -> encaja con la Fase 2 (Kioto). Direccion: Kioto, Nakagyo-ku, Mibu-Amagaike 35-53. Ubicacion (centro-oeste de Kioto): BIEN para Arashiyama (JR Sagano directo desde Nijo) y para moverse en metro Tozai/Hankyu/Randen; Higashiyama/Gion y Fushimi quedan algo mas lejos (bus o 1 transbordo). Shinkansen a Nagoya: Nijo -> Kyoto Station (1 parada). Coordenadas exactas (Google Maps).",
         "hours": null,
         "url": "https://www.booking.com/hotel/jp/feng-ting-ri-shi-xiao-wu-jrdi-xia-tie-er-tiao-yi-yoritu-bu-4fen-xian-s-kyoto-shi.es.html",
         "priority": "alta",
@@ -6844,6 +6796,33 @@
         "marker-color": "#f1c40f",
         "marker-symbol": "museum",
         "precio": "Adultos ~900-1.200 ¥; secundaria ~400 ¥; primaria ~100-200 ¥ (confirmar en la web)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          139.66273,
+          35.65896
+        ]
+      },
+      "properties": {
+        "name": "Shiro-Hige's Cream Puff Factory (Totoro) - Setagaya (original)",
+        "category": "restaurante",
+        "city": "Tokio",
+        "area": "Setagaya-Daita (tienda original)",
+        "station": "Setagaya-Daita (Odakyu)",
+        "notes": "Tienda ORIGINAL de los bollos de crema con forma de Totoro (cream puffs). En Setagaya-Daita. Por si cuadra con un dia por Setagaya/Shimokitazawa (hay otra sucursal en Kichijoji). Coordenadas exactas (Google Maps).",
+        "hours": null,
+        "url": null,
+        "priority": "media",
+        "day": null,
+        "marker-color": "#e74c3c",
+        "marker-symbol": "restaurant",
+        "plato": "Dulces / postres",
+        "tabelog": "https://tabelog.com/rst/rstsearch/?sw=%E7%99%BD%E9%AB%AD%E3%81%AE%E3%82%B7%E3%83%A5%E3%83%BC%E3%82%AF%E3%83%AA%E3%83%BC%E3%83%A0%E5%B7%A5%E6%88%BF",
+        "tabelog_score": null
       }
     }
   ]

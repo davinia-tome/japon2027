@@ -42,7 +42,7 @@ Horario: 10:30-17:30 (ultima entrada 17:00); cierra miercoles y fin de ano (conf
 Museo del Manga en una antigua escuela: ~300.000 obras, con &#x27;el Muro de Manga&#x27; (200 m de estanterias) donde se pueden COGER Y LEER los tomos sentados o en el cesped del patio. Hay seccion infantil (Kodomo Library) y demostraciones de dibujo. Divertido para los ninos (aunque el manga esta sobre todo en japones). Coordenadas Google Maps.
 https://www.kyotomm.jp/en/</description><styleUrl>#s_museo</styleUrl><Point><coordinates>135.75942,35.01186,0</coordinates></Point></Placemark>
 </Folder>
-<Folder><name>visita (94)</name>
+<Folder><name>visita (93)</name>
 <Placemark><name>Barrio de Shibamata</name><description>Ciudad: Tokio
 Zona: Katsushika-ku
 Estacion: Shibamata (linea Keisei Kanamachi)
@@ -99,10 +99,6 @@ Zona: Minoo, norte de Osaka
 Estacion: Sin estacion; bus desde Senri-Chuo o estacion Minoo (Hankyu) -- verificar
 Horario: L-V y domingos 08:00-17:00; sabados 08:00-18:00 (ultima entrada 30 min antes). Abierto a diario.
 Templo conocido por los miles de munecos daruma (amuletos de la buena suerte / &#x27;ganar&#x27;) repartidos por todo el recinto. En las montanas de Minoo, al norte de Osaka: acceso algo complicado sin coche (bus), verificar transporte. Coordenadas exactas (Google Maps).</description><styleUrl>#s_visita</styleUrl><Point><coordinates>135.49109,34.86578,0</coordinates></Point></Placemark>
-<Placemark><name>Nakazakicho</name><description>Ciudad: Osaka
-Zona: Kita-ku (al norte de Umeda)
-Estacion: Nakazakicho (linea Tanimachi, metro)
-Barrio bohemio y retro que sobrevivio a la guerra: casas antiguas reconvertidas en cafes con encanto, tiendas vintage/ropa de segunda mano, galerias y arte callejero. Ideal para pasear sin rumbo. Junto a Umeda (estacion Nakazakicho, linea Tanimachi). Coordenadas aproximadas.</description><styleUrl>#s_visita</styleUrl><Point><coordinates>135.5055,34.7083,0</coordinates></Point></Placemark>
 <Placemark><name>Cascada de Minoo (Minoo Falls)</name><description>Ciudad: Osaka
 Zona: Minoo, norte de Osaka
 Estacion: Minoo (linea Hankyu Minoo)
@@ -464,7 +460,7 @@ Estacion: Nishi-Mukomachi (JR) / Higashi-Muko (Hankyu)
 Horario: Abierto 24h (exterior); mejor de dia
 Sendero de BAMBU de ~1,8 km en Muko (suroeste de Kioto) con vallados tradicionales de cana: precioso y CASI SIEMPRE VACIO, alternativa tranquila al abarrotado bambu de Arashiyama. Gratis. Direccion: Nagano-3-22 Mozumecho, Muko 617-0001. Coordenadas OSM.</description><styleUrl>#s_visita</styleUrl><Point><coordinates>135.69161,34.96225,0</coordinates></Point></Placemark>
 </Folder>
-<Folder><name>tienda (27)</name>
+<Folder><name>tienda (26)</name>
 <Placemark><name>Taishakuten Sando (calle de tiendas)</name><description>Ciudad: Tokio
 Zona: Shibamata, Katsushika-ku
 Estacion: Shibamata (linea Keisei Kanamachi)
@@ -485,10 +481,6 @@ Cadena de articulos de papeleria, hogar y lifestyle. CADENA con muchas sucursale
 Zona: Taito-ku (entre Asakusa y Ueno)
 Estacion: Tawaramachi (linea Ginza, metro) / Iriya
 Calle especializada en utensilios de cocina: cuchillos japoneses, vajilla, moldes y las famosas replicas de comida de plastico (sampuru). Muchas tiendas cierran domingo. Muy cerca de Asakusa/Senso-ji: combinan el mismo dia. Coordenadas exactas (Google Maps).</description><styleUrl>#s_tienda</styleUrl><Point><coordinates>139.78796,35.71058,0</coordinates></Point></Placemark>
-<Placemark><name>Tatsumi Office (kimonos de segunda mano) - Senju</name><description>Ciudad: Tokio
-Zona: Senju, Adachi-ku
-Estacion: Kita-Senju (JR Joban, Tokyo Metro Hibiya/Chiyoda, Tobu, TX) -- aprox., verificar
-Tienda/almacen de kimonos de segunda mano a muy buen precio, en la zona de Senju (Kita-Senju). Coordenadas APROXIMADAS (area de Senju); pasar enlace de Google Maps para fijar el local exacto. Conviene verificar horario/dias de apertura.</description><styleUrl>#s_tienda</styleUrl><Point><coordinates>139.805,35.7497,0</coordinates></Point></Placemark>
 <Placemark><name>Furuhon Ichiba (古本市場) - segunda mano/figuras</name><description>Ciudad: Tokio
 Zona: Hokima, Adachi-ku (2-32-13, 121-0064)
 Estacion: Takenotsuka (linea Tobu Skytree) - zona NE de Tokio; verificar bus/paseo
@@ -881,7 +873,7 @@ Horario: 10:00-17:00 aprox (confirmar; cerrado algunos martes)
 Parque tematico del Studio Ghibli dentro del Moricoro Park, a ~1 h de Nagoya. Varias areas (Grand Warehouse cubierto, Valle de las Brujas, Colina de la Juventud...). OJO: ENTRADAS con fecha/hora por SORTEO y con mucha antelacion (se agotan); hay que comprar area por area. Plan TENTATIVO para el dia libre. Coordenadas OSM.
 https://ghibli-park.jp/en/</description><styleUrl>#s_actividad</styleUrl><Point><coordinates>137.08877,35.17512,0</coordinates></Point></Placemark>
 </Folder>
-<Folder><name>restaurante (37)</name>
+<Folder><name>restaurante (38)</name>
 <Placemark><name>Itamae Sushi Shinbashi</name><description>Ciudad: Tokio
 Zona: Shinbashi, Minato-ku
 Estacion: Shinbashi (JR y lineas Ginza/Asakusa, metro + Yurikamome)
@@ -1034,6 +1026,10 @@ LA COMIDA DEL RECHAZO (plan B cuando no quieren probar nada): sushi en cinta (Ku
 Zona: Gion (Higashiyama-ku, Hashimotocho 2-390)
 Estacion: Gion-Shijo / Kawaramachi
 Restaurante ANTIGUO y escondido en Gion de &#x27;Kyo-Chuka&#x27;: cocina china adaptada al gusto de Kioto, SUAVE y SIN ESPECIAS picantes (apta para ninos). Imprescindibles: los SPRING ROLLS (rollitos) y el CERDO AGRIDULCE. Ambiente tradicional. Direccion: 605-0083 Kyoto, Higashiyama, Hashimotocho 2-390. Coordenadas OSM.</description><styleUrl>#s_restaurante</styleUrl><Point><coordinates>135.77555,35.00571,0</coordinates></Point></Placemark>
+<Placemark><name>Shiro-Hige&#x27;s Cream Puff Factory (Totoro) - Setagaya (original)</name><description>Ciudad: Tokio
+Zona: Setagaya-Daita (tienda original)
+Estacion: Setagaya-Daita (Odakyu)
+Tienda ORIGINAL de los bollos de crema con forma de Totoro (cream puffs). En Setagaya-Daita. Por si cuadra con un dia por Setagaya/Shimokitazawa (hay otra sucursal en Kichijoji). Coordenadas exactas (Google Maps).</description><styleUrl>#s_restaurante</styleUrl><Point><coordinates>139.66273,35.65896,0</coordinates></Point></Placemark>
 </Folder>
 <Folder><name>transporte (2)</name>
 <Placemark><name>Kyo-train Garaku (tren tematico Hankyu)</name><description>Ciudad: Osaka
@@ -1055,8 +1051,8 @@ https://www.booking.com/hotel/jp/sanmi-tsutenkaku-502-5min-to-ebisucho-sta-10min
 <Placemark><name>Alojamiento Kioto (Mibu, Nakagyo-ku - RESERVA cancelable)</name><description>Ciudad: Kioto
 Zona: Mibu-Amagaike 35-53, Nakagyo-ku
 Estacion: Cerca de Nijo (JR Sagano/San&#x27;in + linea Tozai, metro) y Shijo-Omiya/Omiya (Hankyu, Randen)
-RESERVA con opcion de CANCELACION en Booking (371 EUR), 2 adultos + 2 ninos (7 y 11). Fechas: check-in 2027-07-15, check-out 2027-07-19 (4 noches) -&gt; encaja con la Fase 2 (Kioto). Direccion: Kioto, Nakagyo-ku, Mibu-Amagaike 35-53. Ubicacion (centro-oeste de Kioto): BIEN para Arashiyama (JR Sagano directo desde Nijo) y para moverse en metro Tozai/Hankyu/Randen; Higashiyama/Gion y Fushimi quedan algo mas lejos (bus o 1 transbordo). Shinkansen a Nagoya: Nijo -&gt; Kyoto Station (1 parada). Coordenadas APROXIMADAS (zona Mibu/Nijo); confirmar direccion exacta. URL: https://www.booking.com/hotel/jp/feng-ting-ri-shi-xiao-wu-...kyoto-shi.es.html
-https://www.booking.com/hotel/jp/feng-ting-ri-shi-xiao-wu-jrdi-xia-tie-er-tiao-yi-yoritu-bu-4fen-xian-s-kyoto-shi.es.html</description><styleUrl>#s_alojamiento</styleUrl><Point><coordinates>135.74074,35.0074,0</coordinates></Point></Placemark>
+RESERVA con opcion de CANCELACION en Booking (371 EUR), 2 adultos + 2 ninos (7 y 11). Fechas: check-in 2027-07-15, check-out 2027-07-19 (4 noches) -&gt; encaja con la Fase 2 (Kioto). Direccion: Kioto, Nakagyo-ku, Mibu-Amagaike 35-53. Ubicacion (centro-oeste de Kioto): BIEN para Arashiyama (JR Sagano directo desde Nijo) y para moverse en metro Tozai/Hankyu/Randen; Higashiyama/Gion y Fushimi quedan algo mas lejos (bus o 1 transbordo). Shinkansen a Nagoya: Nijo -&gt; Kyoto Station (1 parada). Coordenadas exactas (Google Maps).
+https://www.booking.com/hotel/jp/feng-ting-ri-shi-xiao-wu-jrdi-xia-tie-er-tiao-yi-yoritu-bu-4fen-xian-s-kyoto-shi.es.html</description><styleUrl>#s_alojamiento</styleUrl><Point><coordinates>135.74008,35.00806,0</coordinates></Point></Placemark>
 <Placemark><name>Louis Stage Iriya (alojamiento Tokio - RESERVADO)</name><description>Ciudad: Tokio
 Zona: Iriya, Taito-ku (NE, cerca de Ueno/Asakusa)
 Estacion: Iriya (linea Hibiya, metro); cerca de Uguisudani (JR Yamanote) y Ueno
