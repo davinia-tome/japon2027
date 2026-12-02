@@ -6641,6 +6641,31 @@
         "marker-color": "#9b59b6",
         "marker-symbol": "lodging"
       }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          135.77555,
+          35.00571
+        ]
+      },
+      "properties": {
+        "name": "Takeka (広東料理竹香) - Kyo-Chūka en Gion",
+        "category": "restaurante",
+        "city": "Kioto",
+        "area": "Gion (Higashiyama-ku, Hashimotocho 2-390)",
+        "station": "Gion-Shijo / Kawaramachi",
+        "notes": "Restaurante ANTIGUO y escondido en Gion de 'Kyo-Chuka': cocina china adaptada al gusto de Kioto, SUAVE y SIN ESPECIAS picantes (apta para ninos). Imprescindibles: los SPRING ROLLS (rollitos) y el CERDO AGRIDULCE. Ambiente tradicional. Direccion: 605-0083 Kyoto, Higashiyama, Hashimotocho 2-390. Coordenadas OSM.",
+        "hours": null,
+        "url": null,
+        "priority": "media",
+        "day": null,
+        "marker-color": "#e74c3c",
+        "marker-symbol": "restaurant",
+        "plato": "Kyo-Chūka (chino de Kioto)"
+      }
     }
   ]
 }
