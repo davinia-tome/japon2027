@@ -9,7 +9,7 @@
 <Style id="s_actividad"><IconStyle><color>ff22a6e6</color><Icon><href>http://maps.google.com/mapfiles/kml/shapes/star.png</href></Icon></IconStyle></Style>
 <Style id="s_transporte"><IconStyle><color>ff2ecc71</color><Icon><href>http://maps.google.com/mapfiles/kml/shapes/rail.png</href></Icon></IconStyle></Style>
 <Style id="s_visita"><IconStyle><color>ffbc1a1a</color><Icon><href>http://maps.google.com/mapfiles/kml/shapes/camera.png</href></Icon></IconStyle></Style>
-<Folder><name>museo (6)</name>
+<Folder><name>museo (7)</name>
 <Placemark><name>Museo Fujiko F. Fujio (Doraemon)</name><description>Ciudad: Tokio
 Zona: Tama-ku, Kawasaki
 Estacion: Mukogaoka-Yuen (linea Odakyu Odawara) + lanzadera/paseo
@@ -35,8 +35,14 @@ Museo del tren (vapor, shinkansen, simuladores, mesa gigante de maquetas) CUBIER
 Zona: Ueno Park
 Estacion: Ueno
 Museo de ciencias naturales CLIMATIZADO en el parque de Ueno: dinosaurios, ballena a tamano real, exhibiciones interactivas. Gran refugio ❄️ a mediodia; encanta a los ninos. Coordenadas OSM.</description><styleUrl>#s_museo</styleUrl><Point><coordinates>139.77669,35.7159,0</coordinates></Point></Placemark>
+<Placemark><name>Museo Internacional del Manga de Kioto</name><description>Ciudad: Kioto
+Zona: Karasuma-Oike (Nakagyo-ku), antigua escuela Tatsuike
+Estacion: Karasuma Oike (metro)
+Horario: 10:30-17:30 (ultima entrada 17:00); cierra miercoles y fin de ano (confirmar)
+Museo del Manga en una antigua escuela: ~300.000 obras, con &#x27;el Muro de Manga&#x27; (200 m de estanterias) donde se pueden COGER Y LEER los tomos sentados o en el cesped del patio. Hay seccion infantil (Kodomo Library) y demostraciones de dibujo. Divertido para los ninos (aunque el manga esta sobre todo en japones). Coordenadas Google Maps.
+https://www.kyotomm.jp/en/</description><styleUrl>#s_museo</styleUrl><Point><coordinates>135.75942,35.01186,0</coordinates></Point></Placemark>
 </Folder>
-<Folder><name>visita (93)</name>
+<Folder><name>visita (94)</name>
 <Placemark><name>Barrio de Shibamata</name><description>Ciudad: Tokio
 Zona: Katsushika-ku
 Estacion: Shibamata (linea Keisei Kanamachi)
@@ -82,7 +88,7 @@ Sendero de bambu junto al templo Adashino Nenbutsu-ji, en el barrio tradicional 
 Zona: Chuo-ku
 Estacion: Osakajokoen (linea JR Loop) / Tanimachi 4-chome (lineas Tanimachi y Chuo, metro)
 Horario: Parque y exterior (foso/murallas) abiertos a diario; ir temprano por el calor. (No se visita el interior de la torre.)
-Castillo historico rodeado de fosos y un gran parque (precioso en sakura y en otono). La torre principal es museo con mirador. Estaciones Osakajokoen / Tanimachi 4-chome. Coordenadas aproximadas. NOTA: visita SOLO al EXTERIOR, parque y foso (no se sube a la torre ni se entra al museo de historia del interior).</description><styleUrl>#s_visita</styleUrl><Point><coordinates>135.5259,34.6873,0</coordinates></Point></Placemark>
+Castillo historico rodeado de fosos y un gran parque (precioso en sakura y en otono). La torre principal es museo con mirador. Estaciones Osakajokoen / Tanimachi 4-chome. Coordenadas exactas (Google Maps).</description><styleUrl>#s_visita</styleUrl><Point><coordinates>135.52585,34.68726,0</coordinates></Point></Placemark>
 <Placemark><name>Shinjuku Gyoen</name><description>Ciudad: Tokio
 Zona: Shinjuku
 Estacion: Shinjuku-gyoemmae (linea Marunouchi, metro) / Sendagaya (JR) / Shinjuku
@@ -92,7 +98,7 @@ Gran jardin nacional que combina estilos japones, ingles y frances; de los mejor
 Zona: Minoo, norte de Osaka
 Estacion: Sin estacion; bus desde Senri-Chuo o estacion Minoo (Hankyu) -- verificar
 Horario: L-V y domingos 08:00-17:00; sabados 08:00-18:00 (ultima entrada 30 min antes). Abierto a diario.
-Templo conocido por los miles de munecos daruma (amuletos de la buena suerte / &#x27;ganar&#x27;) repartidos por todo el recinto. En las montanas de Minoo, al norte de Osaka: acceso algo complicado sin coche (bus), verificar transporte. Coordenadas aproximadas. Tiene ademas una RUTA DE SELLOS por capas/etapas (sellos que se van juntando a lo largo del recorrido por el recinto): divertido para hacer con ninos mientras se visita.</description><styleUrl>#s_visita</styleUrl><Point><coordinates>135.5035,34.8614,0</coordinates></Point></Placemark>
+Templo conocido por los miles de munecos daruma (amuletos de la buena suerte / &#x27;ganar&#x27;) repartidos por todo el recinto. En las montanas de Minoo, al norte de Osaka: acceso algo complicado sin coche (bus), verificar transporte. Coordenadas exactas (Google Maps).</description><styleUrl>#s_visita</styleUrl><Point><coordinates>135.49109,34.86578,0</coordinates></Point></Placemark>
 <Placemark><name>Nakazakicho</name><description>Ciudad: Osaka
 Zona: Kita-ku (al norte de Umeda)
 Estacion: Nakazakicho (linea Tanimachi, metro)
@@ -100,12 +106,12 @@ Barrio bohemio y retro que sobrevivio a la guerra: casas antiguas reconvertidas 
 <Placemark><name>Cascada de Minoo (Minoo Falls)</name><description>Ciudad: Osaka
 Zona: Minoo, norte de Osaka
 Estacion: Minoo (linea Hankyu Minoo)
-Cascada de ~33 m en el parque cuasi-nacional de Minoo. Paseo agradable de ~2,7 km desde la estacion Minoo (linea Hankyu), espectacular en otono (momiji); por el camino venden momiji tempura. Misma zona que Katsuo-ji (templo de los darumas): combinan. Coordenadas aproximadas.</description><styleUrl>#s_visita</styleUrl><Point><coordinates>135.4718,34.8538,0</coordinates></Point></Placemark>
+Cascada de ~33 m en el parque cuasi-nacional de Minoo. Paseo agradable de ~2,7 km desde la estacion Minoo (linea Hankyu), espectacular en otono (momiji); por el camino venden momiji tempura. Misma zona que Katsuo-ji (templo de los darumas): combinan. Coordenadas exactas (Google Maps).</description><styleUrl>#s_visita</styleUrl><Point><coordinates>135.47185,34.85376,0</coordinates></Point></Placemark>
 <Placemark><name>Templo Kodai-ji (y paseo de bambu)</name><description>Ciudad: Kioto
 Zona: Higashiyama sur (Gion)
 Estacion: Sin estacion cercana; bus, o Gion-Shijo/Kiyomizu-Gojo (Keihan) + paseo -- verificar
 Horario: 09:00-17:30 (ultima entrada 17:00). A mediados/finales de julio suele haber iluminacion nocturna hasta las 22:00.
-Templo zen con jardines preciosos, casa de te y un pequeno paseo de bambu dentro del recinto. Famoso por sus iluminaciones nocturnas (primavera y otono). En Higashiyama sur, junto a Kiyomizu-dera, las cuestas Ninenzaka/Sannenzaka y Gion: combinan el mismo dia (NO confundir con la zona norte del Paseo del Filosofo/Nanzen-ji). Coordenadas aproximadas.</description><styleUrl>#s_visita</styleUrl><Point><coordinates>135.7805,35.0003,0</coordinates></Point></Placemark>
+Templo zen con jardines preciosos, casa de te y un pequeno paseo de bambu dentro del recinto. Famoso por sus iluminaciones nocturnas (primavera y otono). En Higashiyama sur, junto a Kiyomizu-dera, las cuestas Ninenzaka/Sannenzaka y Gion: combinan el mismo dia (NO confundir con la zona norte del Paseo del Filosofo/Nanzen-ji). Coordenadas exactas (Google Maps).</description><styleUrl>#s_visita</styleUrl><Point><coordinates>135.78127,35.00077,0</coordinates></Point></Placemark>
 <Placemark><name>Nara (Parque de Nara)</name><description>Ciudad: Nara
 Zona: Parque de Nara
 Estacion: Kintetsu-Nara (linea Kintetsu Nara) / JR Nara + paseo
@@ -297,7 +303,7 @@ Estrecho callejon peatonal de farolillos entre la calle Shijo y Sanjo, paralelo 
 <Placemark><name>Ninenzaka y Sannenzaka (cuestas tradicionales)</name><description>Ciudad: Kioto
 Zona: Higashiyama sur (camino a Kiyomizu-dera)
 Estacion: Kiyomizu-Gojo (Keihan) + paseo; o bus
-Las dos cuestas empedradas mas bonitas de Kioto, con casas de madera tradicionales, tiendas de dulces/souvenirs y casas de te, de camino a Kiyomizu-dera. Muy concurridas: mejor TEMPRANO. Combinan con Kiyomizu-dera, Kodai-ji y Gion el mismo dia (Higashiyama sur). OJO: son escaleras/cuestas (no aptas para bici). Coordenadas aprox.</description><styleUrl>#s_visita</styleUrl><Point><coordinates>135.78132,34.99648,0</coordinates></Point></Placemark>
+Las dos cuestas empedradas mas bonitas de Kioto, con casas de madera tradicionales, tiendas de dulces/souvenirs y casas de te, de camino a Kiyomizu-dera. Muy concurridas: mejor TEMPRANO. Combinan con Kiyomizu-dera, Kodai-ji y Gion el mismo dia (Higashiyama sur). OJO: son escaleras/cuestas (no aptas para bici). Coordenadas exactas (Google Maps).</description><styleUrl>#s_visita</styleUrl><Point><coordinates>135.78084,34.9984,0</coordinates></Point></Placemark>
 <Placemark><name>Santuario Heian (Heian-jingu)</name><description>Ciudad: Kioto
 Zona: Okazaki, Sakyo-ku
 Estacion: Higashiyama (linea Tozai, metro); cerca del zoo y museos de Okazaki
@@ -425,9 +431,9 @@ Estacion: Kitaoji / bus
 Gran complejo zen con muchos subtemplos y jardines secos (algunos visitables). Amplio, silencioso y poco turistico; ideal para pasear entre jardines con calma. Coordenadas APROX; pasar enlace para fijar.</description><styleUrl>#s_visita</styleUrl><Point><coordinates>135.7455,35.043,0</coordinates></Point></Placemark>
 <Placemark><name>Nanzen-ji Tenju-an (南禅寺 天授庵)</name><description>Ciudad: Kioto
 Zona: Higashiyama (recinto de Nanzen-ji)
-Estacion: Keage (Tozai)
+Estacion: Keage (Tozai) — ~7 min a pie
 Horario: 09:00-17:00 (ultima entrada ~16:45); confirmar
-Subtemplo de Nanzen-ji con dos jardines preciosos (un jardin seco karesansui y un jardin de estanque con arces y musgo), mucho mas tranquilo que el recinto principal. De pago aparte. Combina con Nanzen-ji, el acueducto y la Keage Incline. Coordenadas APROX (Nanzen-ji); pasar enlace para fijar.</description><styleUrl>#s_visita</styleUrl><Point><coordinates>135.7935,35.0108,0</coordinates></Point></Placemark>
+Jardin-templo pequeno dentro del recinto de Nanzen-ji: senderos de PASOS DE PIEDRA, bambu, MUSGO y un precioso ESTANQUE con KOI; muy tranquilo. La mayoria pasa de largo camino del famoso acueducto de Nanzen-ji, pero merece mucho la pena. Entrada APARTE (de pago). A ~7 min a pie de la estacion de Keage (linea Tozai). Combina con Nanzen-ji, el acueducto y la Keage Incline.</description><styleUrl>#s_visita</styleUrl><Point><coordinates>135.7935,35.0108,0</coordinates></Point></Placemark>
 <Placemark><name>Tō-ji (pagoda de 5 pisos)</name><description>Ciudad: Kioto
 Zona: Sur (cerca de Kyoto Station)
 Estacion: Toji (Kintetsu) / Kyoto Station
@@ -452,6 +458,11 @@ Gran santuario dentro de un BOSQUE frondoso que baja varios grados la sensacion 
 Zona: Akihabara (junto al río Kanda)
 Estacion: Akihabara / Ochanomizu
 Refresco cerca de Akihabara: el pequeno Parque Sakuma (sombra de barrio) y el complejo mAAch ecute Kanda Manseibashi, antiguo viaducto de ladrillo junto al rio Kanda con TERRAZAS frescas sobre el agua. Coordenadas OSM.</description><styleUrl>#s_visita</styleUrl><Point><coordinates>139.76945,35.69772,0</coordinates></Point></Placemark>
+<Placemark><name>Take-no-michi (竹の径, sendero de bambú)</name><description>Ciudad: Kioto
+Zona: Muko (向日市), suroeste de Kioto
+Estacion: Nishi-Mukomachi (JR) / Higashi-Muko (Hankyu)
+Horario: Abierto 24h (exterior); mejor de dia
+Sendero de BAMBU de ~1,8 km en Muko (suroeste de Kioto) con vallados tradicionales de cana: precioso y CASI SIEMPRE VACIO, alternativa tranquila al abarrotado bambu de Arashiyama. Gratis. Direccion: Nagano-3-22 Mozumecho, Muko 617-0001. Coordenadas OSM.</description><styleUrl>#s_visita</styleUrl><Point><coordinates>135.69161,34.96225,0</coordinates></Point></Placemark>
 </Folder>
 <Folder><name>tienda (27)</name>
 <Placemark><name>Taishakuten Sando (calle de tiendas)</name><description>Ciudad: Tokio
@@ -576,7 +587,7 @@ Taller para fabricar tus propios palillos (hashi) personalizados. Local: Kyoto S
 Zona: Ikeda (Osaka)
 Estacion: Ikeda (linea Hankyu Takarazuka)
 Horario: 09:30-16:30 (ultima entrada 15:30). Cierra martes (6, 13, 20 y 27 jul 2027). El taller Chicken Ramen Factory requiere reserva con 3 meses de antelacion.
-Museo de los fideos instantaneos; actividad &#x27;My Cup Noodle Factory&#x27; para disenar y hacer tu propio cubo de fideos. En Ikeda (norte de Osaka), cerca de la estacion Ikeda (linea Hankyu Takarazuka). Direccion: 8-25 Masumicho, Ikeda. Entrada al museo gratis; el taller se paga aparte. Coordenadas aproximadas.</description><styleUrl>#s_actividad</styleUrl><Point><coordinates>135.4288,34.8211,0</coordinates></Point></Placemark>
+Museo de los fideos instantaneos; actividad &#x27;My Cup Noodle Factory&#x27; para disenar y hacer tu propio cubo de fideos. En Ikeda (norte de Osaka), cerca de la estacion Ikeda (linea Hankyu Takarazuka). Direccion: 8-25 Masumicho, Ikeda. Entrada al museo gratis; el taller se paga aparte. Coordenadas exactas (Google Maps).</description><styleUrl>#s_actividad</styleUrl><Point><coordinates>135.42664,34.81788,0</coordinates></Point></Placemark>
 <Placemark><name>Heiwa-no-Mori Park (circuito de aventura infantil)</name><description>Ciudad: Tokio
 Zona: Ota-ku
 Estacion: Heiwajima (linea Keikyu) -- verificar
@@ -649,7 +660,8 @@ Centro de prevencion de desastres (equivalente al Honjo de Tokio): simuladores d
 Zona: Centro de Kioto (Yasaka-jinja / Shijo-Karasuma)
 Estacion: Shijo (linea Karasuma, metro) y Karasuma (Hankyu); Gion-Shijo (Keihan)
 Horario: Todo julio. Yoiyama (Saki) 14-16 jul 18:00-23:00 (carrozas iluminadas, calles peatonales); Desfile Yamahoko Junko (Saki) sab 17 jul desde 09:00 (~hasta 11:30-13:00), 23 carrozas por Shijo/Kawaramachi/Oike; Yoiyama (Ato) 21-23 jul tarde-noche (sin puestos); Desfile (Ato) sab 24 jul desde 09:30 (~hasta 11:50), 11 carrozas en sentido inverso.
-El gran festival de Kioto, durante TODO julio. Puntos fuertes: los desfiles de carrozas yamaboko (Yamaboko Junko) ~17 jul (Saki Matsuri) y ~24 jul (Ato Matsuri), y las noches &#x27;yoiyama&#x27; previas (14-16 y 21-23 jul) con las carrozas iluminadas y puestos de comida en el centro. COINCIDE con las fechas del viaje (jul 2027) - VERIFICAR fechas exactas del ano. Origen en el santuario Yasaka; las carrozas se concentran en la zona Shijo-Karasuma. Coordenadas APROXIMADAS (Yasaka-jinja).</description><styleUrl>#s_actividad</styleUrl><Point><coordinates>135.7785,35.0036,0</coordinates></Point></Placemark>
+El gran festival de Kioto, durante TODO julio. Puntos fuertes: los desfiles de carrozas yamaboko (Yamaboko Junko) ~17 jul (Saki Matsuri) y ~24 jul (Ato Matsuri), y las noches &#x27;yoiyama&#x27; previas (14-16 y 21-23 jul) con las carrozas iluminadas y puestos de comida en el centro. COINCIDE con las fechas del viaje (jul 2027) - VERIFICAR fechas exactas del ano. Origen en el santuario Yasaka; las carrozas se concentran en la zona Shijo-Karasuma. Coordenadas APROXIMADAS (Yasaka-jinja).
+https://kyoto.travel/en/travel-inspiration/gion-matsuri-festival/</description><styleUrl>#s_actividad</styleUrl><Point><coordinates>135.7785,35.0036,0</coordinates></Point></Placemark>
 <Placemark><name>Tenjin Matsuri (festival de julio)</name><description>Ciudad: Osaka
 Zona: Osaka Tenmangu, Kita-ku
 Estacion: Minami-morimachi (lineas Tanimachi/Sakaisuji, metro) / Osakatemmangu (JR Tozai)
@@ -714,7 +726,7 @@ Salon con cientos de maquinas de gachapon (capsulas de juguete). Baratito y un e
 <Placemark><name>Tennoji Park / Tenshiba (césped y juegos)</name><description>Ciudad: Osaka
 Zona: Tennoji (Tenshiba), junto a Shinsekai
 Estacion: Tennoji / Dobutsuen-mae
-Explanada de CÉSPED enorme (Tenshiba) justo al lado de vuestra base (Shinsekai/Ebisucho): zona de juegos infantil, cafes y espacio para correr. Hay un area de juego cubierta de pago (Bokun no Yume). (El zoo de Tennoji tiene animales en cautividad: omitido.) Coordenadas APROX; pasar enlace para fijar.</description><styleUrl>#s_actividad</styleUrl><Point><coordinates>135.51,34.6505,0</coordinates></Point></Placemark>
+Explanada de CÉSPED enorme (Tenshiba) justo al lado de vuestra base (Shinsekai/Ebisucho): zona de juegos infantil, cafes y espacio para correr. Hay un area de juego cubierta de pago (Bokun no Yume). (El zoo de Tennoji tiene animales en cautividad: omitido.) Coordenadas exactas (Google Maps).</description><styleUrl>#s_actividad</styleUrl><Point><coordinates>135.51105,34.64854,0</coordinates></Point></Placemark>
 <Placemark><name>Expo &#x27;70 Commemorative Park (juegos gigantes)</name><description>Ciudad: Osaka
 Zona: Suita (norte de Osaka, linea Osaka Monorail)
 Estacion: Banpaku-kinen-koen
@@ -869,7 +881,7 @@ Horario: 10:00-17:00 aprox (confirmar; cerrado algunos martes)
 Parque tematico del Studio Ghibli dentro del Moricoro Park, a ~1 h de Nagoya. Varias areas (Grand Warehouse cubierto, Valle de las Brujas, Colina de la Juventud...). OJO: ENTRADAS con fecha/hora por SORTEO y con mucha antelacion (se agotan); hay que comprar area por area. Plan TENTATIVO para el dia libre. Coordenadas OSM.
 https://ghibli-park.jp/en/</description><styleUrl>#s_actividad</styleUrl><Point><coordinates>137.08877,35.17512,0</coordinates></Point></Placemark>
 </Folder>
-<Folder><name>restaurante (36)</name>
+<Folder><name>restaurante (37)</name>
 <Placemark><name>Itamae Sushi Shinbashi</name><description>Ciudad: Tokio
 Zona: Shinbashi, Minato-ku
 Estacion: Shinbashi (JR y lineas Ginza/Asakusa, metro + Yurikamome)
@@ -885,7 +897,7 @@ Restaurante de tonkatsu muy valorado en Kamata (barrio conocido por su tonkatsu)
 <Placemark><name>Hohei Gyoza (餃子歩兵)</name><description>Ciudad: Kioto
 Zona: Pontocho (Nakagyo-ku)
 Estacion: Sanjo/Gion-Shijo (linea Keihan) y Kyoto-Kawaramachi (Hankyu)
-Bar de gyoza muy popular en el callejon de Pontocho, junto al rio Kamo. Especializado en gyoza (incluidas variedades creativas) en ambiente de barra estrecha; suele haber cola. Coordenadas APROXIMADAS (callejon de Pontocho); pasar enlace de Google Maps para fijar el local exacto. Verificar horario y si aceptan ninos.</description><styleUrl>#s_restaurante</styleUrl><Point><coordinates>135.7706,35.0046,0</coordinates></Point></Placemark>
+Bar de gyoza muy popular en el callejon de Pontocho, junto al rio Kamo. Especializado en gyoza (incluidas variedades creativas) en ambiente de barra estrecha; suele haber cola. Coordenadas exactas (Google Maps).</description><styleUrl>#s_restaurante</styleUrl><Point><coordinates>135.77452,35.0052,0</coordinates></Point></Placemark>
 <Placemark><name>551 Horai (butaman) - Namba</name><description>Ciudad: Osaka
 Zona: Namba (Nanba) - tienda principal
 Estacion: Namba (lineas Midosuji/Yotsubashi/Sennichimae, metro + Nankai/Kintetsu)
@@ -1001,7 +1013,7 @@ El sitio clasico de Kibune para el NAGASHI SOMEN: fideos frios que bajan por una
 <Placemark><name>Hanadako (takoyaki) - Umeda</name><description>Ciudad: Osaka
 Zona: Umeda (barra para comer de pie)
 Estacion: Umeda / Osaka
-TAKOYAKI (bolas de pulpo) de los mejores de Osaka, barra para comer de pie (rapido). Version para ninos: dejar enfriar 2-3 min (van ardiendo por dentro) y pedir con queso o sin pulpo si lo rechazan. Coordenadas APROX; pasar enlace para fijar.</description><styleUrl>#s_restaurante</styleUrl><Point><coordinates>135.4975,34.7025,0</coordinates></Point></Placemark>
+TAKOYAKI (bolas de pulpo) de los mejores de Osaka, barra para comer de pie (rapido). Version para ninos: dejar enfriar 2-3 min (van ardiendo por dentro) y pedir con queso o sin pulpo si lo rechazan. Coordenadas exactas (Google Maps).</description><styleUrl>#s_restaurante</styleUrl><Point><coordinates>135.49798,34.70316,0</coordinates></Point></Placemark>
 <Placemark><name>Chibo (okonomiyaki) - Dotonbori</name><description>Ciudad: Osaka
 Zona: Dotonbori
 Estacion: Namba / Dotonbori
@@ -1009,7 +1021,7 @@ OKONOMIYAKI (tortilla-crepe japonesa) con pisos y mesas donde te lo cocinan. Ver
 <Placemark><name>Kushikatsu Daruma (Shinsekai)</name><description>Ciudad: Osaka
 Zona: Shinsekai (cerca de vuestra base)
 Estacion: Shinsekai / Ebisucho
-KUSHIKATSU (brochetas rebozadas y fritas), crujientes y en bocados. Version para ninos: trozos pequenos; REGLA del local: se moja la salsa UNA sola vez (nada de doble mojado). Ir a mediodia para evitar colas. Esta al lado de vuestro alojamiento. Coordenadas APROX; pasar enlace para fijar.</description><styleUrl>#s_restaurante</styleUrl><Point><coordinates>135.506,34.6522,0</coordinates></Point></Placemark>
+KUSHIKATSU (brochetas rebozadas y fritas), crujientes y en bocados. Version para ninos: trozos pequenos; REGLA del local: se moja la salsa UNA sola vez (nada de doble mojado). Ir a mediodia para evitar colas. Esta al lado de vuestro alojamiento. Coordenadas exactas (Google Maps).</description><styleUrl>#s_restaurante</styleUrl><Point><coordinates>135.5062,34.65157,0</coordinates></Point></Placemark>
 <Placemark><name>Dotonbori Imai (kitsune udon)</name><description>Ciudad: Osaka
 Zona: Dotonbori
 Estacion: Namba / Dotonbori
@@ -1018,13 +1030,17 @@ UDON clasico y tranquilo con mesas. Version para ninos: KITSUNE UDON (fideos bla
 Zona: por toda la ciudad (ej. Dotonbori/Namba)
 Estacion: varias
 LA COMIDA DEL RECHAZO (plan B cuando no quieren probar nada): sushi en cinta (Kura Sushi, Sushiro), curry suave (CoCo Ichibanya), pasta/pizza barata (Saizeriya), y onigiri/bocados sencillos de konbini (7-Eleven, Lawson, FamilyMart). Hay sucursales por todas partes; util para asegurar que comen algo.</description><styleUrl>#s_restaurante</styleUrl><Point><coordinates>135.5013,34.6686,0</coordinates></Point></Placemark>
+<Placemark><name>Takeka (広東料理竹香) - Kyo-Chūka en Gion</name><description>Ciudad: Kioto
+Zona: Gion (Higashiyama-ku, Hashimotocho 2-390)
+Estacion: Gion-Shijo / Kawaramachi
+Restaurante ANTIGUO y escondido en Gion de &#x27;Kyo-Chuka&#x27;: cocina china adaptada al gusto de Kioto, SUAVE y SIN ESPECIAS picantes (apta para ninos). Imprescindibles: los SPRING ROLLS (rollitos) y el CERDO AGRIDULCE. Ambiente tradicional. Direccion: 605-0083 Kyoto, Higashiyama, Hashimotocho 2-390. Coordenadas OSM.</description><styleUrl>#s_restaurante</styleUrl><Point><coordinates>135.77555,35.00571,0</coordinates></Point></Placemark>
 </Folder>
 <Folder><name>transporte (2)</name>
 <Placemark><name>Kyo-train Garaku (tren tematico Hankyu)</name><description>Ciudad: Osaka
 Zona: Hankyu Osaka-umeda
 Estacion: Osaka-umeda (linea Hankyu Kyoto)
 Tren turistico/tematico con decoracion tradicional japonesa en la linea Hankyu Kyoto. Recorrido: Osaka-umeda -&gt; Kyoto-kawaramachi. Sin recargo (tarifa normal Hankyu, sin reserva), pero SOLO circula ciertos dias (fines de semana/festivos) - VERIFICAR calendario. Punto situado en la estacion de origen (Osaka-umeda). Coordenadas aproximadas. HORARIOS/CALENDARIO: consultar la web oficial cuando se acerque la fecha del viaje -&gt; https://www.hankyu.co.jp/kyotrain-garaku/en/service/
-https://www.hankyu.co.jp/kyotrain-garaku/en/service/</description><styleUrl>#s_transporte</styleUrl><Point><coordinates>135.4983,34.7055,0</coordinates></Point></Placemark>
+https://www.hankyu.co.jp/kyotrain-garaku/en/</description><styleUrl>#s_transporte</styleUrl><Point><coordinates>135.4983,34.7055,0</coordinates></Point></Placemark>
 <Placemark><name>Hachiko Bus (minibus de barrio de Shibuya)</name><description>Ciudad: Tokio
 Zona: Shibuya (varias rutas por el distrito)
 Estacion: Shibuya (estacion); paradas por el distrito

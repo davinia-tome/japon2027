@@ -349,8 +349,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          135.5259,
-          34.6873
+          135.52585,
+          34.68726
         ]
       },
       "properties": {
@@ -359,7 +359,7 @@
         "city": "Osaka",
         "area": "Chuo-ku",
         "station": "Osakajokoen (linea JR Loop) / Tanimachi 4-chome (lineas Tanimachi y Chuo, metro)",
-        "notes": "Castillo historico rodeado de fosos y un gran parque (precioso en sakura y en otono). La torre principal es museo con mirador. Estaciones Osakajokoen / Tanimachi 4-chome. Coordenadas aproximadas. NOTA: visita SOLO al EXTERIOR, parque y foso (no se sube a la torre ni se entra al museo de historia del interior).",
+        "notes": "Castillo historico rodeado de fosos y un gran parque (precioso en sakura y en otono). La torre principal es museo con mirador. Estaciones Osakajokoen / Tanimachi 4-chome. Coordenadas exactas (Google Maps).",
         "hours": "Parque y exterior (foso/murallas) abiertos a diario; ir temprano por el calor. (No se visita el interior de la torre.)",
         "url": null,
         "priority": "media",
@@ -496,8 +496,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          135.5035,
-          34.8614
+          135.49109,
+          34.86578
         ]
       },
       "properties": {
@@ -506,7 +506,7 @@
         "city": "Osaka",
         "area": "Minoo, norte de Osaka",
         "station": "Sin estacion; bus desde Senri-Chuo o estacion Minoo (Hankyu) -- verificar",
-        "notes": "Templo conocido por los miles de munecos daruma (amuletos de la buena suerte / 'ganar') repartidos por todo el recinto. En las montanas de Minoo, al norte de Osaka: acceso algo complicado sin coche (bus), verificar transporte. Coordenadas aproximadas. Tiene ademas una RUTA DE SELLOS por capas/etapas (sellos que se van juntando a lo largo del recorrido por el recinto): divertido para hacer con ninos mientras se visita.",
+        "notes": "Templo conocido por los miles de munecos daruma (amuletos de la buena suerte / 'ganar') repartidos por todo el recinto. En las montanas de Minoo, al norte de Osaka: acceso algo complicado sin coche (bus), verificar transporte. Coordenadas exactas (Google Maps).",
         "hours": "L-V y domingos 08:00-17:00; sabados 08:00-18:00 (ultima entrada 30 min antes). Abierto a diario.",
         "url": null,
         "priority": "media",
@@ -631,7 +631,7 @@
         "station": "Osaka-umeda (linea Hankyu Kyoto)",
         "notes": "Tren turistico/tematico con decoracion tradicional japonesa en la linea Hankyu Kyoto. Recorrido: Osaka-umeda -> Kyoto-kawaramachi. Sin recargo (tarifa normal Hankyu, sin reserva), pero SOLO circula ciertos dias (fines de semana/festivos) - VERIFICAR calendario. Punto situado en la estacion de origen (Osaka-umeda). Coordenadas aproximadas. HORARIOS/CALENDARIO: consultar la web oficial cuando se acerque la fecha del viaje -> https://www.hankyu.co.jp/kyotrain-garaku/en/service/",
         "hours": null,
-        "url": "https://www.hankyu.co.jp/kyotrain-garaku/en/service/",
+        "url": "https://www.hankyu.co.jp/kyotrain-garaku/en/",
         "priority": "media",
         "day": null,
         "marker-color": "#2ecc71",
@@ -667,8 +667,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          135.4288,
-          34.8211
+          135.42664,
+          34.81788
         ]
       },
       "properties": {
@@ -677,7 +677,7 @@
         "city": "Osaka",
         "area": "Ikeda (Osaka)",
         "station": "Ikeda (linea Hankyu Takarazuka)",
-        "notes": "Museo de los fideos instantaneos; actividad 'My Cup Noodle Factory' para disenar y hacer tu propio cubo de fideos. En Ikeda (norte de Osaka), cerca de la estacion Ikeda (linea Hankyu Takarazuka). Direccion: 8-25 Masumicho, Ikeda. Entrada al museo gratis; el taller se paga aparte. Coordenadas aproximadas.",
+        "notes": "Museo de los fideos instantaneos; actividad 'My Cup Noodle Factory' para disenar y hacer tu propio cubo de fideos. En Ikeda (norte de Osaka), cerca de la estacion Ikeda (linea Hankyu Takarazuka). Direccion: 8-25 Masumicho, Ikeda. Entrada al museo gratis; el taller se paga aparte. Coordenadas exactas (Google Maps).",
         "hours": "09:30-16:30 (ultima entrada 15:30). Cierra martes (6, 13, 20 y 27 jul 2027). El taller Chicken Ramen Factory requiere reserva con 3 meses de antelacion.",
         "url": null,
         "priority": "media",
@@ -787,8 +787,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          135.4718,
-          34.8538
+          135.47185,
+          34.85376
         ]
       },
       "properties": {
@@ -797,7 +797,7 @@
         "city": "Osaka",
         "area": "Minoo, norte de Osaka",
         "station": "Minoo (linea Hankyu Minoo)",
-        "notes": "Cascada de ~33 m en el parque cuasi-nacional de Minoo. Paseo agradable de ~2,7 km desde la estacion Minoo (linea Hankyu), espectacular en otono (momiji); por el camino venden momiji tempura. Misma zona que Katsuo-ji (templo de los darumas): combinan. Coordenadas aproximadas.",
+        "notes": "Cascada de ~33 m en el parque cuasi-nacional de Minoo. Paseo agradable de ~2,7 km desde la estacion Minoo (linea Hankyu), espectacular en otono (momiji); por el camino venden momiji tempura. Misma zona que Katsuo-ji (templo de los darumas): combinan. Coordenadas exactas (Google Maps).",
         "hours": null,
         "url": null,
         "priority": "media",
@@ -811,8 +811,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          135.7805,
-          35.0003
+          135.78127,
+          35.00077
         ]
       },
       "properties": {
@@ -821,7 +821,7 @@
         "city": "Kioto",
         "area": "Higashiyama sur (Gion)",
         "station": "Sin estacion cercana; bus, o Gion-Shijo/Kiyomizu-Gojo (Keihan) + paseo -- verificar",
-        "notes": "Templo zen con jardines preciosos, casa de te y un pequeno paseo de bambu dentro del recinto. Famoso por sus iluminaciones nocturnas (primavera y otono). En Higashiyama sur, junto a Kiyomizu-dera, las cuestas Ninenzaka/Sannenzaka y Gion: combinan el mismo dia (NO confundir con la zona norte del Paseo del Filosofo/Nanzen-ji). Coordenadas aproximadas.",
+        "notes": "Templo zen con jardines preciosos, casa de te y un pequeno paseo de bambu dentro del recinto. Famoso por sus iluminaciones nocturnas (primavera y otono). En Higashiyama sur, junto a Kiyomizu-dera, las cuestas Ninenzaka/Sannenzaka y Gion: combinan el mismo dia (NO confundir con la zona norte del Paseo del Filosofo/Nanzen-ji). Coordenadas exactas (Google Maps).",
         "hours": "09:00-17:30 (ultima entrada 17:00). A mediados/finales de julio suele haber iluminacion nocturna hasta las 22:00.",
         "url": null,
         "priority": "media",
@@ -1747,8 +1747,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          135.7706,
-          35.0046
+          135.77452,
+          35.0052
         ]
       },
       "properties": {
@@ -1757,7 +1757,7 @@
         "city": "Kioto",
         "area": "Pontocho (Nakagyo-ku)",
         "station": "Sanjo/Gion-Shijo (linea Keihan) y Kyoto-Kawaramachi (Hankyu)",
-        "notes": "Bar de gyoza muy popular en el callejon de Pontocho, junto al rio Kamo. Especializado en gyoza (incluidas variedades creativas) en ambiente de barra estrecha; suele haber cola. Coordenadas APROXIMADAS (callejon de Pontocho); pasar enlace de Google Maps para fijar el local exacto. Verificar horario y si aceptan ninos.",
+        "notes": "Bar de gyoza muy popular en el callejon de Pontocho, junto al rio Kamo. Especializado en gyoza (incluidas variedades creativas) en ambiente de barra estrecha; suele haber cola. Coordenadas exactas (Google Maps).",
         "hours": null,
         "url": null,
         "priority": "media",
@@ -3628,8 +3628,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          135.78132,
-          34.99648
+          135.78084,
+          34.9984
         ]
       },
       "properties": {
@@ -3638,7 +3638,7 @@
         "city": "Kioto",
         "area": "Higashiyama sur (camino a Kiyomizu-dera)",
         "station": "Kiyomizu-Gojo (Keihan) + paseo; o bus",
-        "notes": "Las dos cuestas empedradas mas bonitas de Kioto, con casas de madera tradicionales, tiendas de dulces/souvenirs y casas de te, de camino a Kiyomizu-dera. Muy concurridas: mejor TEMPRANO. Combinan con Kiyomizu-dera, Kodai-ji y Gion el mismo dia (Higashiyama sur). OJO: son escaleras/cuestas (no aptas para bici). Coordenadas aprox.",
+        "notes": "Las dos cuestas empedradas mas bonitas de Kioto, con casas de madera tradicionales, tiendas de dulces/souvenirs y casas de te, de camino a Kiyomizu-dera. Muy concurridas: mejor TEMPRANO. Combinan con Kiyomizu-dera, Kodai-ji y Gion el mismo dia (Higashiyama sur). OJO: son escaleras/cuestas (no aptas para bici). Coordenadas exactas (Google Maps).",
         "hours": null,
         "url": null,
         "priority": "media",
@@ -4954,8 +4954,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          135.51,
-          34.6505
+          135.51105,
+          34.64854
         ]
       },
       "properties": {
@@ -4964,7 +4964,7 @@
         "city": "Osaka",
         "area": "Tennoji (Tenshiba), junto a Shinsekai",
         "station": "Tennoji / Dobutsuen-mae",
-        "notes": "Explanada de CÉSPED enorme (Tenshiba) justo al lado de vuestra base (Shinsekai/Ebisucho): zona de juegos infantil, cafes y espacio para correr. Hay un area de juego cubierta de pago (Bokun no Yume). (El zoo de Tennoji tiene animales en cautividad: omitido.) Coordenadas APROX; pasar enlace para fijar.",
+        "notes": "Explanada de CÉSPED enorme (Tenshiba) justo al lado de vuestra base (Shinsekai/Ebisucho): zona de juegos infantil, cafes y espacio para correr. Hay un area de juego cubierta de pago (Bokun no Yume). (El zoo de Tennoji tiene animales en cautividad: omitido.) Coordenadas exactas (Google Maps).",
         "hours": null,
         "url": null,
         "priority": "alta",
@@ -5680,8 +5680,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          135.4975,
-          34.7025
+          135.49798,
+          34.70316
         ]
       },
       "properties": {
@@ -5690,7 +5690,7 @@
         "city": "Osaka",
         "area": "Umeda (barra para comer de pie)",
         "station": "Umeda / Osaka",
-        "notes": "TAKOYAKI (bolas de pulpo) de los mejores de Osaka, barra para comer de pie (rapido). Version para ninos: dejar enfriar 2-3 min (van ardiendo por dentro) y pedir con queso o sin pulpo si lo rechazan. Coordenadas APROX; pasar enlace para fijar.",
+        "notes": "TAKOYAKI (bolas de pulpo) de los mejores de Osaka, barra para comer de pie (rapido). Version para ninos: dejar enfriar 2-3 min (van ardiendo por dentro) y pedir con queso o sin pulpo si lo rechazan. Coordenadas exactas (Google Maps).",
         "hours": null,
         "url": null,
         "priority": "media",
@@ -5734,8 +5734,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          135.506,
-          34.6522
+          135.5062,
+          34.65157
         ]
       },
       "properties": {
@@ -5744,7 +5744,7 @@
         "city": "Osaka",
         "area": "Shinsekai (cerca de vuestra base)",
         "station": "Shinsekai / Ebisucho",
-        "notes": "KUSHIKATSU (brochetas rebozadas y fritas), crujientes y en bocados. Version para ninos: trozos pequenos; REGLA del local: se moja la salsa UNA sola vez (nada de doble mojado). Ir a mediodia para evitar colas. Esta al lado de vuestro alojamiento. Coordenadas APROX; pasar enlace para fijar.",
+        "notes": "KUSHIKATSU (brochetas rebozadas y fritas), crujientes y en bocados. Version para ninos: trozos pequenos; REGLA del local: se moja la salsa UNA sola vez (nada de doble mojado). Ir a mediodia para evitar colas. Esta al lado de vuestro alojamiento. Coordenadas exactas (Google Maps).",
         "hours": null,
         "url": null,
         "priority": "media",
