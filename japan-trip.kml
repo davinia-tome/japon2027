@@ -984,7 +984,7 @@ Estacion: Shibuya
 <Placemark><name>Ginza Tendon Itsuki (tempura/tendon)</name><description>Ciudad: Tokio
 Zona: Ginza, Chuo-ku
 Estacion: Ginza / Higashi-Ginza (metro)
-&#x27;Ginza Tendon Itsuki&#x27; (銀座 天丼 いつき): TENDON (arroz con tempura) muy bueno y a BUEN PRECIO en pleno Ginza; suele haber cola. Coordenadas APROX en Ginza (OSM solo encontraba la sucursal de Singapur); afinar con enlace de Google Maps.</description><styleUrl>#s_restaurante</styleUrl><Point><coordinates>139.766,35.6716,0</coordinates></Point></Placemark>
+&#x27;Ginza Tendon Itsuki&#x27; (銀座 天丼 いつき): TENDON (arroz con tempura) muy bueno y a BUEN PRECIO en pleno Ginza; suele haber cola. Coordenadas exactas (Google Maps).</description><styleUrl>#s_restaurante</styleUrl><Point><coordinates>139.76434,35.67401,0</coordinates></Point></Placemark>
 <Placemark><name>Wagyu Ramen Yoshi (和牛ラーメン 繕)</name><description>Ciudad: Tokio
 Zona: Higashioi 5-5-8, Oimachi (Shinagawa-ku), 140-0011
 Estacion: Oimachi (JR Keihin-Tohoku / Rinkai / Tokyu Oimachi) a pocos min a pie
