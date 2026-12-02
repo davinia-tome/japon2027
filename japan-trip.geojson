@@ -2146,7 +2146,7 @@
         "station": "Shijo (linea Karasuma, metro) y Karasuma (Hankyu); Gion-Shijo (Keihan)",
         "notes": "El gran festival de Kioto, durante TODO julio. Puntos fuertes: los desfiles de carrozas yamaboko (Yamaboko Junko) ~17 jul (Saki Matsuri) y ~24 jul (Ato Matsuri), y las noches 'yoiyama' previas (14-16 y 21-23 jul) con las carrozas iluminadas y puestos de comida en el centro. COINCIDE con las fechas del viaje (jul 2027) - VERIFICAR fechas exactas del ano. Origen en el santuario Yasaka; las carrozas se concentran en la zona Shijo-Karasuma. Coordenadas APROXIMADAS (Yasaka-jinja).",
         "hours": "Todo julio. Yoiyama (Saki) 14-16 jul 18:00-23:00 (carrozas iluminadas, calles peatonales); Desfile Yamahoko Junko (Saki) sab 17 jul desde 09:00 (~hasta 11:30-13:00), 23 carrozas por Shijo/Kawaramachi/Oike; Yoiyama (Ato) 21-23 jul tarde-noche (sin puestos); Desfile (Ato) sab 24 jul desde 09:30 (~hasta 11:50), 11 carrozas en sentido inverso.",
-        "url": null,
+        "url": "https://kyoto.travel/en/travel-inspiration/gion-matsuri-festival/",
         "priority": "alta",
         "day": null,
         "marker-color": "#e67e22",
@@ -6819,6 +6819,31 @@
         "day": null,
         "marker-color": "#bc1a1a",
         "marker-symbol": "park"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          135.75942,
+          35.01186
+        ]
+      },
+      "properties": {
+        "name": "Museo Internacional del Manga de Kioto",
+        "category": "museo",
+        "city": "Kioto",
+        "area": "Karasuma-Oike (Nakagyo-ku), antigua escuela Tatsuike",
+        "station": "Karasuma Oike (metro)",
+        "notes": "Museo del Manga en una antigua escuela: ~300.000 obras, con 'el Muro de Manga' (200 m de estanterias) donde se pueden COGER Y LEER los tomos sentados o en el cesped del patio. Hay seccion infantil (Kodomo Library) y demostraciones de dibujo. Divertido para los ninos (aunque el manga esta sobre todo en japones). Coordenadas Google Maps.",
+        "hours": "10:30-17:30 (ultima entrada 17:00); cierra miercoles y fin de ano (confirmar)",
+        "url": "https://www.kyotomm.jp/en/",
+        "priority": "media",
+        "day": null,
+        "marker-color": "#f1c40f",
+        "marker-symbol": "museum",
+        "precio": "Adultos ~900-1.200 ¥; secundaria ~400 ¥; primaria ~100-200 ¥ (confirmar en la web)"
       }
     }
   ]
