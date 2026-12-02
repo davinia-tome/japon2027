@@ -47,12 +47,13 @@
         },
         {
           "id": "ic",
-          "t": "Tarjetas de transporte IC (Suica/ICOCA; IC infantil)"
+          "t": "Tarjetas ICOCA (sacar en KIX al llegar)",
+          "nota": "Adultos en máquina (2.000 ¥, efectivo); niños en ventanilla con pasaporte (Child ICOCA 50 %). Recargas solo en efectivo. ~410–485 € los 4 en todo el viaje."
         },
         {
           "id": "banco",
-          "t": "Tarjetas bancarias / divisa",
-          "nota": "Comisiones en el extranjero, valorar Revolut, avisar al banco."
+          "t": "Tarjetas: Revolut principal (+N26/Wise backup)",
+          "nota": "Revolut como principal (0 % compra L–V; cajero 0 % hasta 200 €/mes). Kutxabank solo respaldo. Pedir físicas 3 semanas antes; pagar/sacar SIEMPRE en yenes; cajeros Seven Bank/AEON."
         },
         {
           "id": "seguro",
