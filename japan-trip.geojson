@@ -6796,6 +6796,30 @@
         "tabelog": "https://tabelog.com/rst/rstsearch/?sw=%E5%BA%83%E6%9D%B1%E6%96%99%E7%90%86%E7%AB%B9%E9%A6%99",
         "tabelog_score": null
       }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          135.69161,
+          34.96225
+        ]
+      },
+      "properties": {
+        "name": "Take-no-michi (竹の径, sendero de bambú)",
+        "category": "visita",
+        "city": "Kioto",
+        "area": "Muko (向日市), suroeste de Kioto",
+        "station": "Nishi-Mukomachi (JR) / Higashi-Muko (Hankyu)",
+        "notes": "Sendero de BAMBU de ~1,8 km en Muko (suroeste de Kioto) con vallados tradicionales de cana: precioso y CASI SIEMPRE VACIO, alternativa tranquila al abarrotado bambu de Arashiyama. Gratis. Direccion: Nagano-3-22 Mozumecho, Muko 617-0001. Coordenadas OSM.",
+        "hours": "Abierto 24h (exterior); mejor de dia",
+        "url": null,
+        "priority": "media",
+        "day": null,
+        "marker-color": "#bc1a1a",
+        "marker-symbol": "park"
+      }
     }
   ]
 }
