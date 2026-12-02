@@ -1855,8 +1855,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          135.5015,
-          34.666
+          135.50135,
+          34.66641
         ]
       },
       "properties": {
@@ -1865,7 +1865,7 @@
         "city": "Osaka",
         "area": "Namba (Nanba) - tienda principal",
         "station": "Namba (lineas Midosuji/Yotsubashi/Sennichimae, metro + Nankai/Kintetsu)",
-        "notes": "Institucion de Osaka para butaman (bollo al vapor relleno de cerdo), recien hechos al vapor; tambien venden shumai. Muy popular, suele haber cola. CADENA de Kansai con muchos puntos (estaciones, grandes almacenes); coordenadas puestas en la tienda principal de Namba como referencia, reasignable a la sucursal que caiga en la ruta. Namba queda a ~10 min de vuestro alojamiento en Ebisucho/Shinsekai. Coordenadas APROXIMADAS; pasar enlace de Google Maps para fijar el local. Para ninos: bollo de cerdo al vapor simple, perfecto para coger y llevar en la mano.",
+        "notes": "Institucion de Osaka para butaman (bollo al vapor relleno de cerdo), recien hechos al vapor; tambien venden shumai. Muy popular, suele haber cola. CADENA de Kansai con muchos puntos (estaciones, grandes almacenes); coordenadas puestas en la tienda principal de Namba como referencia, reasignable a la sucursal que caiga en la ruta. Namba queda a ~10 min de vuestro alojamiento en Ebisucho/Shinsekai. Punto en el HONTEN (tienda principal, Namba, la mas recomendada). Otras sucursales utiles: Umeda (Hankyu 2F), JR Osaka, Namba Walk, Takashimaya y Shin-Osaka. Coordenadas exactas (Google Maps).",
         "hours": null,
         "url": "https://www.551horai.co.jp/",
         "priority": "media",

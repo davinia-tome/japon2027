@@ -873,7 +873,7 @@ Horario: 10:00-17:00 aprox (confirmar; cerrado algunos martes)
 Parque tematico del Studio Ghibli dentro del Moricoro Park, a ~1 h de Nagoya. Varias areas (Grand Warehouse cubierto, Valle de las Brujas, Colina de la Juventud...). OJO: ENTRADAS con fecha/hora por SORTEO y con mucha antelacion (se agotan); hay que comprar area por area. Plan TENTATIVO para el dia libre. Coordenadas OSM.
 https://ghibli-park.jp/en/</description><styleUrl>#s_actividad</styleUrl><Point><coordinates>137.08877,35.17512,0</coordinates></Point></Placemark>
 </Folder>
-<Folder><name>restaurante (38)</name>
+<Folder><name>restaurante (39)</name>
 <Placemark><name>Itamae Sushi Shinbashi</name><description>Ciudad: Tokio
 Zona: Shinbashi, Minato-ku
 Estacion: Shinbashi (JR y lineas Ginza/Asakusa, metro + Yurikamome)
@@ -893,8 +893,8 @@ Bar de gyoza muy popular en el callejon de Pontocho, junto al rio Kamo. Especial
 <Placemark><name>551 Horai (butaman) - Namba</name><description>Ciudad: Osaka
 Zona: Namba (Nanba) - tienda principal
 Estacion: Namba (lineas Midosuji/Yotsubashi/Sennichimae, metro + Nankai/Kintetsu)
-Institucion de Osaka para butaman (bollo al vapor relleno de cerdo), recien hechos al vapor; tambien venden shumai. Muy popular, suele haber cola. CADENA de Kansai con muchos puntos (estaciones, grandes almacenes); coordenadas puestas en la tienda principal de Namba como referencia, reasignable a la sucursal que caiga en la ruta. Namba queda a ~10 min de vuestro alojamiento en Ebisucho/Shinsekai. Coordenadas APROXIMADAS; pasar enlace de Google Maps para fijar el local. Para ninos: bollo de cerdo al vapor simple, perfecto para coger y llevar en la mano.
-https://www.551horai.co.jp/</description><styleUrl>#s_restaurante</styleUrl><Point><coordinates>135.5015,34.666,0</coordinates></Point></Placemark>
+Institucion de Osaka para butaman (bollo al vapor relleno de cerdo), recien hechos al vapor; tambien venden shumai. Muy popular, suele haber cola. CADENA de Kansai con muchos puntos (estaciones, grandes almacenes); coordenadas puestas en la tienda principal de Namba como referencia, reasignable a la sucursal que caiga en la ruta. Namba queda a ~10 min de vuestro alojamiento en Ebisucho/Shinsekai. Punto en el HONTEN (tienda principal, Namba, la mas recomendada). Otras sucursales utiles: Umeda (Hankyu 2F), JR Osaka, Namba Walk, Takashimaya y Shin-Osaka. Coordenadas exactas (Google Maps).
+https://www.551horai.co.jp/</description><styleUrl>#s_restaurante</styleUrl><Point><coordinates>135.50135,34.66641,0</coordinates></Point></Placemark>
 <Placemark><name>A Happy Pancake (tortitas souffle) - Osaka</name><description>Ciudad: Osaka
 Zona: Shinsaibashi (referencia)
 Estacion: N/A (cadena); referencia Shinsaibashi (linea Midosuji, metro)
@@ -1030,6 +1030,11 @@ Restaurante ANTIGUO y escondido en Gion de &#x27;Kyo-Chuka&#x27;: cocina china a
 Zona: Setagaya-Daita (tienda original)
 Estacion: Setagaya-Daita (Odakyu)
 Tienda ORIGINAL de los bollos de crema con forma de Totoro (cream puffs). En Setagaya-Daita. Por si cuadra con un dia por Setagaya/Shimokitazawa (hay otra sucursal en Kichijoji). Coordenadas exactas (Google Maps).</description><styleUrl>#s_restaurante</styleUrl><Point><coordinates>139.66273,35.65896,0</coordinates></Point></Placemark>
+<Placemark><name>Onigiri en Nakazakichō (Onigiri Gorichan)</name><description>Ciudad: Osaka
+Zona: Nakazakichō (Kita-ku, al norte de Umeda)
+Estacion: Nakazakicho (metro Tanimachi) / Umeda
+Sitio para comer ONIGIRI (bolas de arroz) en el barrio retro de Nakazakicho, zona de cafes y tiendas vintage al norte de Umeda. Coordenadas exactas (Google Maps).
+https://maps.app.goo.gl/fX6T3HZryVKuYHtW8</description><styleUrl>#s_restaurante</styleUrl><Point><coordinates>135.50588,34.70712,0</coordinates></Point></Placemark>
 </Folder>
 <Folder><name>transporte (2)</name>
 <Placemark><name>Kyo-train Garaku (tren tematico Hankyu)</name><description>Ciudad: Osaka
