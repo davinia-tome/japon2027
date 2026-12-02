@@ -23,8 +23,9 @@
         },
         {
           "id": "onsen",
-          "t": "Ajustar alojamiento de Nagoya: ampliar The b Nagoya a 4 noches (19–23 jul)",
-          "nota": "Al ir directos Kioto→Nagoya con base allí: ampliar The b Nagoya a 4 noches (19–23). (Iga ya cancelado.)"
+          "t": "Alojamiento de Nagoya reservado (Kuretake Inn Premium Meieki-minami, 19–23)",
+          "nota": "Reservado 282 €. (Iga y onsen ya descartados.)",
+          "hecho": true
         },
         {
           "id": "vjw_reg",

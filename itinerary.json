@@ -365,7 +365,7 @@
       "fecha": "lun 19 jul",
       "ciudad": "Nagoya",
       "titulo": "Kioto → Nagoya + 🏯 Sumo (tarde)",
-      "alojamiento": "The b Nagoya — Sakae (19–23 jul · AMPLIAR a 4 noches)",
+      "alojamiento": "Kuretake Inn Premium Meieki-minami — Nakamura-ku (19–23 jul · 282 €)",
       "items": [
         {
           "n": "Check-out en Kioto + 🚄 Kioto → Nagoya (~40 min, shinkansen)",
@@ -385,9 +385,9 @@
           "lng": 136.8967
         },
         {
-          "n": "The b Nagoya (RESERVADO)",
-          "lat": 35.16681,
-          "lng": 136.90987
+          "n": "Kuretake Inn Premium Meieki-minami",
+          "lat": 35.168,
+          "lng": 136.881
         }
       ]
     },
@@ -396,7 +396,7 @@
       "fecha": "mar 20 jul",
       "ciudad": "Nagoya",
       "titulo": "💦 Nagashima: parque acuático (excursión)",
-      "alojamiento": "The b Nagoya — Sakae (19–23 jul · AMPLIAR a 4 noches)",
+      "alojamiento": "Kuretake Inn Premium Meieki-minami — Nakamura-ku (19–23 jul · 282 €)",
       "items": [
         {
           "n": "Excursión a Nagashima (~30 min en bus): Jumbo Seawater Park + Nagashima Spa Land (atracciones) y onsen",
@@ -418,9 +418,9 @@
           "lng": 136.73334
         },
         {
-          "n": "The b Nagoya (RESERVADO)",
-          "lat": 35.16681,
-          "lng": 136.90987
+          "n": "Kuretake Inn Premium Meieki-minami",
+          "lat": 35.168,
+          "lng": 136.881
         }
       ]
     },
@@ -429,7 +429,7 @@
       "fecha": "mié 21 jul",
       "ciudad": "Nagoya",
       "titulo": "🥷 Iga: los ninjas (excursión)",
-      "alojamiento": "The b Nagoya — Sakae (19–23 jul · AMPLIAR a 4 noches)",
+      "alojamiento": "Kuretake Inn Premium Meieki-minami — Nakamura-ku (19–23 jul · 282 €)",
       "items": [
         {
           "n": "🚄 Nagoya → Iga (~1,5 h, Kintetsu)",
@@ -453,9 +453,9 @@
           "lng": 136.12919
         },
         {
-          "n": "The b Nagoya (RESERVADO)",
-          "lat": 35.16681,
-          "lng": 136.90987
+          "n": "Kuretake Inn Premium Meieki-minami",
+          "lat": 35.168,
+          "lng": 136.881
         }
       ]
     },
@@ -464,7 +464,7 @@
       "fecha": "jue 22 jul",
       "ciudad": "Nagoya",
       "titulo": "Nagoya: Parque Ghibli (tentativo)",
-      "alojamiento": "The b Nagoya — Sakae (19–23 jul · AMPLIAR a 4 noches)",
+      "alojamiento": "Kuretake Inn Premium Meieki-minami — Nakamura-ku (19–23 jul · 282 €)",
       "items": [
         {
           "n": "Parque Ghibli (Moricoro Park, ~1 h en Linimo) — TENTATIVO: requiere entradas por sorteo con antelación",
@@ -490,9 +490,9 @@
           "lng": 136.908
         },
         {
-          "n": "The b Nagoya",
-          "lat": 35.16681,
-          "lng": 136.90987
+          "n": "Kuretake Inn Premium Meieki-minami",
+          "lat": 35.168,
+          "lng": 136.881
         }
       ]
     },

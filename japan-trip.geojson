@@ -3842,30 +3842,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          136.90987,
-          35.16681
-        ]
-      },
-      "properties": {
-        "name": "The b Nagoya (RESERVADO)",
-        "category": "alojamiento",
-        "city": "Nagoya",
-        "area": "zona Sakae/centro de Nagoya",
-        "station": "Sakae / Nagoya Station segun ubicacion (metro)",
-        "notes": "Hotel base en Nagoya (Sakae), 4 noches 19–23 jul (ampliado). Excursiones desde aqui: sumo, Nagashima (parque acuatico) e Iga (ninjas).",
-        "hours": null,
-        "url": null,
-        "priority": "alta",
-        "day": null,
-        "marker-color": "#9b59b6",
-        "marker-symbol": "lodging"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           139.482,
           35.9267
         ]
@@ -6640,6 +6616,30 @@
         "day": null,
         "marker-color": "#e67e22",
         "marker-symbol": "star"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          136.881,
+          35.168
+        ]
+      },
+      "properties": {
+        "name": "Kuretake Inn Premium Meieki-minami (RESERVADO)",
+        "category": "alojamiento",
+        "city": "Nagoya",
+        "area": "Meieki-minami, Nakamura-ku (junto a la Estación de Nagoya)",
+        "station": "Nagoya",
+        "notes": "Alojamiento base en Nagoya, 4 noches 19–23 jul (282 €, pagado Davinia). Direccion: 1-23-9 Meiekiminami, Nakamura-ku, Nagoya (Aichi). Junto a la Estacion de Nagoya: comodo para la llegada en shinkansen y para las excursiones a Nagashima (bus) e Iga (Kintetsu), y linea Higashiyama para Ghibli. Coordenadas APROX (Meieki-minami); pasar enlace para fijar.",
+        "hours": null,
+        "url": null,
+        "priority": "alta",
+        "day": null,
+        "marker-color": "#9b59b6",
+        "marker-symbol": "lodging"
       }
     }
   ]

@@ -561,7 +561,7 @@ Zona: Akihabara
 Estacion: Akihabara
 Sucursal de Animate (anime/manga/merchandising) en Akihabara. Coordenadas APROX (ancladas a la estacion de Akihabara); pasar enlace para fijar.</description><styleUrl>#s_tienda</styleUrl><Point><coordinates>139.7731,35.6984,0</coordinates></Point></Placemark>
 </Folder>
-<Folder><name>actividad (69)</name>
+<Folder><name>actividad (70)</name>
 <Placemark><name>Torneo de sumo de Nagoya (Nagoya Basho)</name><description>Ciudad: Nagoya
 Estacion: Shiyakusho (linea Meijo, metro de Nagoya), zona IG Arena/castillo -- verificar sede del ano
 Horario: Torneo 11–25 jul 2027; sesiones ~08:30–18:00 (Makuuchi, la division alta, ~15:30–18:00). Entradas a la venta desde el 15 may 2027.
@@ -692,7 +692,7 @@ Gran festival del fuego en el santuario Kumano Nachi Taisha, junto a las Catarat
 <Placemark><name>Iga-ryu Ninja Museum</name><description>Ciudad: Iga
 Zona: Ueno Park, Iga (Mie)
 Estacion: Uenoshi (linea Iga Tetsudo); desde Osaka/Nara via Kintetsu a Iga-Kambe + Iga line
-Museo del ninjutsu en Iga (Mie), cuna de los ninja Iga-ryu. Incluye: CASA NINJA con trucos (puertas giratorias, pasadizos, escondites), museo de herramientas/historia, ESPECTACULO de demostracion ninja con armas reales, y experiencia de LANZAMIENTO DE SHURIKEN (estrellas). Plan TOP para ninos. CONSULTAR HORARIOS DE LOS ESPECTACULOS en la web: https://www.iganinja.jp/about/ninjashow/index.html . NOTA DE RUTA: Iga esta en Mie, entre Nara/Osaka y Nagoya (via Kintetsu + linea Iga); encaja como excursion o parada de camino. Coordenadas aprox (Ueno Park).
+Museo del ninjutsu en Iga (Mie), cuna de los ninja Iga-ryu. Incluye: CASA NINJA con trucos (puertas giratorias, pasadizos, escondites), museo de herramientas/historia, ESPECTACULO de demostracion ninja con armas reales, y experiencia de LANZAMIENTO DE SHURIKEN (estrellas). Plan TOP para ninos. CONSULTAR HORARIOS DE LOS ESPECTACULOS en la web: https://www.iganinja.jp/about/ninjashow/index.html . NOTA DE RUTA: Iga esta en Mie, entre Nara/Osaka y Nagoya (via Kintetsu + linea Iga); encaja como excursion o parada de camino. Coordenadas aprox (Ueno Park). PRECIOS (familia 2 adultos + 2 niños): entrada adulto 1.000 ¥ (~6,20 €) / niño 700 ¥ (~4,30 €). Solo museo ~3.400 ¥ (~21 €); con SHOW ninja en vivo (+600 ¥/pers) y TIRO DE SHURIKEN (+300 ¥/6 lanzamientos) ~5.200 ¥ (~32 € los cuatro). Es la opcion MAS ECONOMICA de experiencia ninja (las sedes Maikoya de Kioto/Tokio cuestan 71–81 € la basica). OJO: los suplementos (show y shuriken) se pagan EN EFECTIVO en el recinto -&gt; llevar yenes.
 https://www.iganinja.jp/about/ninjashow/index.html</description><styleUrl>#s_actividad</styleUrl><Point><coordinates>136.12919,34.77161,0</coordinates></Point></Placemark>
 <Placemark><name>Ueno Natsu Matsuri (festival de verano) - Shinobazu</name><description>Ciudad: Tokio
 Zona: Parque de Ueno / estanque Shinobazu, Taito-ku
@@ -744,7 +744,7 @@ https://www.spaworld.co.jp/</description><styleUrl>#s_actividad</styleUrl><Point
 <Placemark><name>Kyoto Samurai &amp; Ninja Museum (con experiencia)</name><description>Ciudad: Kioto
 Zona: Centro (Nakagyo, Teramachi)
 Estacion: Sanjo / Kyoto-Shiyakusho-mae
-Museo con EXPERIENCIAS: vestir armadura, clase de espada/katana, lanzar shuriken... Bajo techo (bueno para el calor) y muy entretenido para ninos. En el centro. Coordenadas OSM.</description><styleUrl>#s_actividad</styleUrl><Point><coordinates>135.76679,35.00484,0</coordinates></Point></Placemark>
+Museo con EXPERIENCIAS: vestir armadura, clase de espada/katana, lanzar shuriken... Bajo techo (bueno para el calor) y muy entretenido para ninos. En el centro. Coordenadas OSM. PRECIOS (Maikoya): adulto 3.300 ¥ (~20,50 €) / niño 3.000 ¥ (~18,50 €) -&gt; basica ~12.600 ¥ (~78 € los cuatro). Incluye tour guiado en ingles (60 min) + lanzar shuriken + prueba de armadura samurai para fotos. Pack experiencia/clase de espada (2 h): sube a ~148–200 € la familia (no hace falta salvo que querais la sesion larga). Descuento comprando ANTICIPADO en la web oficial de Maikoya (~1.000 ¥/pers menos que en taquilla). NOTA: mucho mas caro que el Iga-ryu Ninja Museum (que esta en vuestra ruta de Nagoya).</description><styleUrl>#s_actividad</styleUrl><Point><coordinates>135.76679,35.00484,0</coordinates></Point></Placemark>
 <Placemark><name>Kurama Onsen (baño al aire libre)</name><description>Ciudad: Kioto
 Zona: Kurama (norte, montañas, línea Eizan)
 Estacion: Kurama (Eizan)
@@ -862,6 +862,12 @@ Gran parque acuatico municipal en las afueras de Kawagoe: piscinas de OLAS, rio 
 Zona: Kawasaki-ku (junto al templo Kawasaki Daishi)
 Estacion: Kawasakidaishi
 Parque junto al templo Kawasaki Daishi con gran zona de JUEGOS DE AGUA (&#x27;jabujabu-ike&#x27;) y arroyos poco profundos, muy popular entre las familias en verano. NOTA: esta en Kawasaki-ku (este), lejos del Museo Doraemon (Tama-ku); seria otra zona de Kawasaki. Coordenadas OSM.</description><styleUrl>#s_actividad</styleUrl><Point><coordinates>139.7314,35.5317,0</coordinates></Point></Placemark>
+<Placemark><name>Parque Ghibli (Ghibli Park)</name><description>Ciudad: Nagoya
+Zona: Moricoro Park, Nagakute (Aichi) — ~1 h de Nagoya por el Linimo
+Estacion: Ai-Chikyuhaku-kinen-koen (Linimo)
+Horario: 10:00-17:00 aprox (confirmar; cerrado algunos martes)
+Parque tematico del Studio Ghibli dentro del Moricoro Park, a ~1 h de Nagoya. Varias areas (Grand Warehouse cubierto, Valle de las Brujas, Colina de la Juventud...). OJO: ENTRADAS con fecha/hora por SORTEO y con mucha antelacion (se agotan); hay que comprar area por area. Plan TENTATIVO para el dia libre. Coordenadas OSM.
+https://ghibli-park.jp/en/</description><styleUrl>#s_actividad</styleUrl><Point><coordinates>137.08877,35.17512,0</coordinates></Point></Placemark>
 </Folder>
 <Folder><name>restaurante (36)</name>
 <Placemark><name>Itamae Sushi Shinbashi</name><description>Ciudad: Tokio
@@ -1040,10 +1046,10 @@ Zona: Iriya, Taito-ku (NE, cerca de Ueno/Asakusa)
 Estacion: Iriya (linea Hibiya, metro); cerca de Uguisudani (JR Yamanote) y Ueno
 RESERVA (Booking), 2 adultos + 2 ninos. Precio: 1262 EUR. Fechas CONFIRMADAS: 23 jul -&gt; 1 ago (9 noches). En Iriya (Taito-ku), NORESTE de Tokio. UBICACION: EXCELENTE para Asakusa, Ueno/Ameyoko, Yanaka, Kappabashi, Katsushika/Yotsugi y sobre todo el Sumidagawa Hanabi (rio Sumida, al lado); acceso general por Hibiya + Yamanote (Uguisudani/Ueno). Mas lejos del oeste (Shibuya/Harajuku/Setagaya) y de Kawagoe (via Ueno/Ikebukuro). Coordenadas APROXIMADAS (zona Iriya); confirmar direccion exacta. URL: https://www.booking.com/hotel/jp/yi-you-louis-stage-iriya.es.html
 https://www.booking.com/hotel/jp/yi-you-louis-stage-iriya.es.html</description><styleUrl>#s_alojamiento</styleUrl><Point><coordinates>139.78458,35.72071,0</coordinates></Point></Placemark>
-<Placemark><name>The b Nagoya (RESERVADO)</name><description>Ciudad: Nagoya
-Zona: zona Sakae/centro de Nagoya
-Estacion: Sakae / Nagoya Station segun ubicacion (metro)
-Hotel base en Nagoya (Sakae), 4 noches 19–23 jul (ampliado). Excursiones desde aqui: sumo, Nagashima (parque acuatico) e Iga (ninjas).</description><styleUrl>#s_alojamiento</styleUrl><Point><coordinates>136.90987,35.16681,0</coordinates></Point></Placemark>
+<Placemark><name>Kuretake Inn Premium Meieki-minami (RESERVADO)</name><description>Ciudad: Nagoya
+Zona: Meieki-minami, Nakamura-ku (junto a la Estación de Nagoya)
+Estacion: Nagoya
+Alojamiento base en Nagoya, 4 noches 19–23 jul (282 €, pagado Davinia). Direccion: 1-23-9 Meiekiminami, Nakamura-ku, Nagoya (Aichi). Junto a la Estacion de Nagoya: comodo para la llegada en shinkansen y para las excursiones a Nagashima (bus) e Iga (Kintetsu), y linea Higashiyama para Ghibli. Coordenadas APROX (Meieki-minami); pasar enlace para fijar.</description><styleUrl>#s_alojamiento</styleUrl><Point><coordinates>136.881,35.168,0</coordinates></Point></Placemark>
 </Folder>
 </Document>
 </kml>
