@@ -41,6 +41,21 @@
           "n": "Sanmi Tsutenkaku 502 (alojamiento Osaka - RESERVA TEMPORAL)",
           "lat": 34.6556,
           "lng": 135.50566
+        },
+        {
+          "n": "Chibo (okonomiyaki) - Dotonbori",
+          "lat": 34.66884,
+          "lng": 135.5039
+        },
+        {
+          "n": "Kushikatsu Daruma (Shinsekai)",
+          "lat": 34.6522,
+          "lng": 135.506
+        },
+        {
+          "n": "Dotonbori Imai (kitsune udon)",
+          "lat": 34.66856,
+          "lng": 135.50271
         }
       ]
     },
@@ -100,6 +115,11 @@
           "n": "Umeda Sky Building (Floating Garden)",
           "lat": 34.7052,
           "lng": 135.4897
+        },
+        {
+          "n": "Hanadako (takoyaki) - Umeda",
+          "lat": 34.7025,
+          "lng": 135.4975
         }
       ]
     },
@@ -255,6 +275,11 @@
           "n": "Ninenzaka y Sannenzaka (cuestas tradicionales)",
           "lat": 34.99648,
           "lng": 135.78132
+        },
+        {
+          "n": "Ichiryumanbai (tsukemen/dipping noodles) - Teramachi",
+          "lat": 35.00399,
+          "lng": 135.77483
         }
       ]
     },
@@ -357,6 +382,16 @@
           "n": "Jizo-in (竹の寺, templo de bambú)",
           "lat": 34.99069,
           "lng": 135.68622
+        },
+        {
+          "n": "Hirobun (nagashi sōmen sobre el río) - Kibune",
+          "lat": 35.1249,
+          "lng": 135.76393
+        },
+        {
+          "n": "Kibune Kawadoko (comida sobre el río)",
+          "lat": 35.121,
+          "lng": 135.7625
         }
       ]
     },
@@ -761,6 +796,11 @@
           "n": "Animate Akihabara",
           "lat": 35.6984,
           "lng": 139.7731
+        },
+        {
+          "n": "Ginza Tendon Itsuki (tempura/tendon)",
+          "lat": 35.6716,
+          "lng": 139.766
         }
       ]
     },
@@ -848,6 +888,16 @@
           "n": "Nonbei Yokocho (callejon de izakayas)",
           "lat": 35.65999,
           "lng": 139.70154
+        },
+        {
+          "n": "Okonomiyaki YaiYai (Harajuku)",
+          "lat": 35.6702,
+          "lng": 139.705
+        },
+        {
+          "n": "Namae-no-nai Sushiya (名前のない寿司屋) - 10 yen sushi, Shinjuku",
+          "lat": 35.69495,
+          "lng": 139.70244
         }
       ]
     },
