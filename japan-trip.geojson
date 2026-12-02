@@ -6851,6 +6851,30 @@
         "tabelog": "https://tabelog.com/rst/rstsearch/?sw=Onigiri%20Gorichan",
         "tabelog_score": null
       }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          139.79721,
+          35.71229
+        ]
+      },
+      "properties": {
+        "name": "Daruma Land (tienda de darumas)",
+        "category": "tienda",
+        "city": "Tokio",
+        "area": "Asakusa (a ~2 min de Senso-ji), Taito-ku",
+        "station": "Asakusa",
+        "notes": "Tienda tematica de DARUMA (los munecos redondos sin pupilas, amuletos de perseverancia y buena suerte: pintas un ojo al pedir un deseo y el otro al cumplirlo). Hay darumas de todos los tamanos y colores, versiones kawaii, GACHAPON y puedes PINTAR tu propio daruma (actividad ideal para los ninos). Precios ~500-2.500 ¥ (3-15 €). A 2 min de Senso-ji. Direccion: 1-34-5 Asakusa, Taito 111-0032. Coordenadas OSM.",
+        "hours": "10:30-17:00 (a diario)",
+        "url": null,
+        "priority": "media",
+        "day": null,
+        "marker-color": "#3498db",
+        "marker-symbol": "shop"
+      }
     }
   ]
 }
