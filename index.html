@@ -264,6 +264,7 @@
               <a target="_blank" rel="noopener" class="text-rose-600 hover:underline" href="${maps}">📍 Google Maps</a>
               <a target="_blank" rel="noopener" class="text-rose-600 hover:underline" href="${photos}">📷 Fotos</a>
               ${p.url ? `<a target="_blank" rel="noopener" class="text-rose-600 hover:underline" href="${p.url}">🔗 Web</a>` : ''}
+              ${p.tabelog ? `<a target="_blank" rel="noopener" class="text-rose-600 hover:underline" href="${p.tabelog}">⭐ Tabelog${p.tabelog_score ? ' ' + p.tabelog_score : ''}</a>` : ''}
             </div>
           </div>`;
       }
@@ -393,7 +394,7 @@
             const p = f.properties;
             return `
               <li style="display:flex;gap:10px;justify-content:space-between;align-items:baseline;padding:6px 0;border-top:1px solid #f1f5f9">
-                <span class="text-sm text-slate-700"><a href="${mapsLink(f)}" target="_blank" rel="noopener" class="font-semibold text-slate-800 hover:text-rose-600 hover:underline">${p.name}</a>${p.area ? ` <span class="text-slate-400 text-xs">· ${p.area}</span>` : ''}</span>
+                <span class="text-sm text-slate-700"><a href="${mapsLink(f)}" target="_blank" rel="noopener" class="font-semibold text-slate-800 hover:text-rose-600 hover:underline">${p.name}</a>${p.area ? ` <span class="text-slate-400 text-xs">· ${p.area}</span>` : ''}${p.tabelog ? ` <a href="${p.tabelog}" target="_blank" rel="noopener" class="text-rose-600 hover:underline text-xs">⭐Tabelog${p.tabelog_score ? ' ' + p.tabelog_score : ''}</a>` : ''}</span>
                 <span class="shrink-0 text-xs font-bold px-2 py-0.5 rounded-full text-white" style="background:#64748b">${p.city || '—'}</span>
               </li>`;
           }).join('');
