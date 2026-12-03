@@ -6995,6 +6995,54 @@
         "marker-color": "#bc1a1a",
         "marker-symbol": "religious-shinto"
       }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          139.77353,
+          35.71273
+        ]
+      },
+      "properties": {
+        "name": "Kiyomizu Kannon-dō (Ueno)",
+        "category": "visita",
+        "city": "Tokio",
+        "area": "Parque de Ueno / estanque de Shinobazu",
+        "station": "Ueno",
+        "notes": "Templo del parque de Ueno inspirado en el Kiyomizu de Kioto, sobre una colina con terraza-mirador hacia el estanque de Shinobazu. Curiosidad: el 'Pino de la Luna' (Tsuki-no-matsu), una rama de pino doblada en circulo por la que se enmarca el Bentendo. Tranquilo. Coordenadas OSM.",
+        "hours": null,
+        "url": null,
+        "priority": "media",
+        "day": null,
+        "marker-color": "#bc1a1a",
+        "marker-symbol": "religious-shinto"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          139.77115,
+          35.71214
+        ]
+      },
+      "properties": {
+        "name": "Bentendō (Shinobazu)",
+        "category": "visita",
+        "city": "Tokio",
+        "area": "Parque de Ueno / estanque de Shinobazu",
+        "station": "Ueno",
+        "notes": "Templo OCTOGONAL en una isla en medio del estanque de lotos de Shinobazu, dedicado a Benzaiten (diosa del agua y la música). Se llega por una pasarela entre los lotos; muy fotogenico y a un paso del zoo/parque de Ueno. Coordenadas OSM.",
+        "hours": null,
+        "url": null,
+        "priority": "media",
+        "day": null,
+        "marker-color": "#bc1a1a",
+        "marker-symbol": "religious-shinto"
+      }
     }
   ]
 }

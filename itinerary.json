@@ -940,6 +940,16 @@
           "kids": true
         },
         {
+          "n": "Cruzar la pasarela entre los lotos hasta el Bentendō, el templo octogonal en la isla de Shinobazu",
+          "a": "Ueno",
+          "kids": true
+        },
+        {
+          "n": "Ver el 'Pino de la Luna' y las vistas de Shinobazu desde el Kiyomizu Kannon-dō (mini-Kiyomizu de Ueno)",
+          "a": "Ueno",
+          "kids": true
+        },
+        {
           "n": "Pedir por la fortuna de los estudiantes en el templo de Yushima Tenjin",
           "a": "Yushima"
         },
@@ -1060,6 +1070,16 @@
           "n": "I'm mikan (heladería de mandarina)",
           "lat": 35.71509,
           "lng": 139.79184
+        },
+        {
+          "n": "Kiyomizu Kannon-dō (Ueno)",
+          "lat": 35.71273,
+          "lng": 139.77353
+        },
+        {
+          "n": "Bentendō (Shinobazu)",
+          "lat": 35.71214,
+          "lng": 139.77115
         }
       ]
     },
