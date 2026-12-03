@@ -5058,30 +5058,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          135.78962,
-          35.00944
-        ]
-      },
-      "properties": {
-        "name": "Keage Incline (蹴上インクライン)",
-        "category": "visita",
-        "city": "Kioto",
-        "area": "Higashiyama (junto a Nanzen-ji)",
-        "station": "Keage (Tozai)",
-        "notes": "Antigua rampa de vias de tren en desuso, hoy paseo arbolado por las vias (foto bonita). Al lado de Nanzen-ji y el acueducto. Exterior: mejor temprano o al atardecer. Coordenadas OSM.",
-        "hours": null,
-        "url": null,
-        "priority": "media",
-        "day": null,
-        "marker-color": "#bc1a1a",
-        "marker-symbol": "religious-shinto"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           135.79515,
           35.02258
         ]

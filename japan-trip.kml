@@ -42,7 +42,7 @@ Horario: 10:30-17:30 (ultima entrada 17:00); cierra miercoles y fin de ano (conf
 Museo del Manga en una antigua escuela: ~300.000 obras, con &#x27;el Muro de Manga&#x27; (200 m de estanterias) donde se pueden COGER Y LEER los tomos sentados o en el cesped del patio. Hay seccion infantil (Kodomo Library) y demostraciones de dibujo. Divertido para los ninos (aunque el manga esta sobre todo en japones). Coordenadas Google Maps.
 https://www.kyotomm.jp/en/</description><styleUrl>#s_museo</styleUrl><Point><coordinates>135.75942,35.01186,0</coordinates></Point></Placemark>
 </Folder>
-<Folder><name>visita (96)</name>
+<Folder><name>visita (95)</name>
 <Placemark><name>Barrio de Shibamata</name><description>Ciudad: Tokio
 Zona: Katsushika-ku
 Estacion: Shibamata (linea Keisei Kanamachi)
@@ -328,7 +328,8 @@ Gran parque con un estanque central (barcas de remo y de cisne), muy verde y agr
 <Placemark><name>Nezu Shrine (Nezu-jinja)</name><description>Ciudad: Tokio
 Zona: Nezu, Bunkyo-ku (zona Ueno/Yanesen)
 Estacion: Nezu (linea Chiyoda, metro); cerca de Ueno/Yanaka
-Santuario sintoista historico y precioso con un PASILLO/TUNEL DE TORIIS ROJOS (estilo Fushimi Inari pero en Tokio), ademas de un jardin de azaleas (espectacular en primavera). Tranquilo y muy fotogenico. En Nezu (Bunkyo), parte del barrio &#x27;Yanesen&#x27; (Yanaka-Nezu-Sendagi), cerca de Ueno y de Yanaka Ginza: combina con el dia del NE, muy cerca de vuestra base en Iriya. Coordenadas OSM.</description><styleUrl>#s_visita</styleUrl><Point><coordinates>139.76066,35.71997,0</coordinates></Point></Placemark>
+Santuario sintoista historico y precioso con un PASILLO/TUNEL DE TORIIS ROJOS (estilo Fushimi Inari pero en Tokio), ademas de un jardin de azaleas (espectacular en primavera). Tranquilo y muy fotogenico. En Nezu (Bunkyo), parte del barrio &#x27;Yanesen&#x27; (Yanaka-Nezu-Sendagi), cerca de Ueno y de Yanaka Ginza: combina con el dia del NE, muy cerca de vuestra base en Iriya. Coordenadas OSM. Para los niños: el pasillo de toriis para cruzar y el estanque con CARPAS (koi) y TORTUGAS.
+https://www.directoajapon.com/blog/el-santuario-nezu/246.html</description><styleUrl>#s_visita</styleUrl><Point><coordinates>139.76066,35.71997,0</coordinates></Point></Placemark>
 <Placemark><name>Yushima Tenjin (Tenmangu)</name><description>Ciudad: Tokio
 Zona: Yushima, Bunkyo-ku (cerca de Ueno)
 Estacion: Yushima (linea Chiyoda, metro) / Ueno-Hirokoji; cerca de Ueno
@@ -383,10 +384,6 @@ El templo zen mas antiguo de Kioto, en pleno Gion pero tranquilo: famosos biombo
 Zona: Okazaki (Higashiyama norte)
 Estacion: Higashiyama (Tozai)
 Santuario pequeno y poco concurrido dedicado a los conejos (okashira): estatuas y amuletos de conejo. Tranquilo, cerca del Heian-jingu. Coordenadas OSM.</description><styleUrl>#s_visita</styleUrl><Point><coordinates>135.78893,35.01733,0</coordinates></Point></Placemark>
-<Placemark><name>Keage Incline (蹴上インクライン)</name><description>Ciudad: Kioto
-Zona: Higashiyama (junto a Nanzen-ji)
-Estacion: Keage (Tozai)
-Antigua rampa de vias de tren en desuso, hoy paseo arbolado por las vias (foto bonita). Al lado de Nanzen-ji y el acueducto. Exterior: mejor temprano o al atardecer. Coordenadas OSM.</description><styleUrl>#s_visita</styleUrl><Point><coordinates>135.78962,35.00944,0</coordinates></Point></Placemark>
 <Placemark><name>Honen-in (法然院)</name><description>Ciudad: Kioto
 Zona: Higashiyama (Paseo del Filosofo)
 Estacion: Jodoji (bus)
@@ -593,7 +590,7 @@ Horario: 11:00-21:00 aprox (confirmar)
 Centro comercial Parco de Shibuya; su 6ª planta (&#x27;Cyberspace Shibuya&#x27;) es un pisazo friki: NINTENDO TOKYO (la 1ª tienda oficial de Nintendo en Japón), POKEMON CENTER SHIBUYA + Pokémon Card Station, CAPCOM STORE, JUMP SHOP y mas tiendas de videojuegos/anime. Iman para los niños. (Tambien tiene azotea con mirador gratis.) Coordenadas exactas (Google Maps).
 https://maps.app.goo.gl/kaLJFDQt5g4zStjD7</description><styleUrl>#s_tienda</styleUrl><Point><coordinates>139.69878,35.66205,0</coordinates></Point></Placemark>
 </Folder>
-<Folder><name>actividad (70)</name>
+<Folder><name>actividad (69)</name>
 <Placemark><name>Torneo de sumo de Nagoya (Nagoya Basho)</name><description>Ciudad: Nagoya
 Estacion: Shiyakusho (linea Meijo, metro de Nagoya), zona IG Arena/castillo -- verificar sede del ano
 Horario: Torneo 11–25 jul 2027; sesiones ~08:30–18:00 (Makuuchi, la division alta, ~15:30–18:00). Entradas a la venta desde el 15 may 2027.
@@ -640,12 +637,6 @@ Estacion: Kamiyacho (linea Hibiya, metro) / Roppongi-itchome -- Azabudai Hills
 Horario: 08:30-21:00 (ultima entrada 20:00). Cierra algunos martes (irregular). Requiere reserva anticipada.
 Museo de arte digital inmersivo de teamLab. Desde 2024 esta en AZABUDAI HILLS (Minato-ku), ya NO en Odaiba. Requiere entrada con fecha/hora comprada por adelantado (se agota). No confundir con teamLab Planets (que esta en Toyosu). Coordenadas aproximadas.
 https://www.teamlab.art/e/borderless-azabudai/</description><styleUrl>#s_actividad</styleUrl><Point><coordinates>139.74,35.6605,0</coordinates></Point></Placemark>
-<Placemark><name>Ghibli Park</name><description>Ciudad: Nagoya
-Zona: Nagakute, Aichi (Parque Conmemorativo Expo 2005)
-Estacion: Aichi-kyuhaku-kinen-koen (linea Linimo, desde Fujigaoka/metro de Nagoya)
-Horario: L-V 10:00-17:00; findes/festivos 09:00-17:00. Cierra martes (6, 13, 20 y 27 jul 2027), aunque a finales de julio (vacaciones escolares) puede abrir alguno. Requiere reserva previa (entradas el dia 10 de dos meses antes = 10 may 2027).
-Parque tematico del Studio Ghibli (abierto 2022) dentro del Aichi Commemorative Park (Moricoro Park), en Nagakute, cerca de NAGOYA (NO es el Museo Ghibli de Mitaka/Tokio). Varias areas (Grand Warehouse, Valley of Witches, Dondoko Forest...). REQUIERE entrada con fecha/hora por adelantado, por areas; se agota rapido. Acceso: linea Linimo desde Fujigaoka (metro de Nagoya) hasta Aichi-kyuhaku-kinen-koen. Encaja con la parada de Nagoya (sumo). Coordenadas aproximadas.
-https://ghibli-park.jp/en/</description><styleUrl>#s_actividad</styleUrl><Point><coordinates>137.079,35.1817,0</coordinates></Point></Placemark>
 <Placemark><name>Experiencia ninja en el Castillo de Kokura</name><description>Ciudad: Kitakyushu
 Zona: Kokura, Kitakyushu (Fukuoka)
 Estacion: Kokura (JR + Shinkansen Sanyo)
@@ -903,11 +894,16 @@ Horario: 10:00-17:00 aprox (confirmar; cerrado algunos martes)
 Parque tematico del Studio Ghibli dentro del Moricoro Park, a ~1 h de Nagoya. Varias areas (Grand Warehouse cubierto, Valle de las Brujas, Colina de la Juventud...). OJO: ENTRADAS con fecha/hora por SORTEO y con mucha antelacion (se agotan); hay que comprar area por area. Plan TENTATIVO para el dia libre. Coordenadas OSM.
 https://ghibli-park.jp/en/</description><styleUrl>#s_actividad</styleUrl><Point><coordinates>137.08877,35.17512,0</coordinates></Point></Placemark>
 </Folder>
-<Folder><name>restaurante (42)</name>
+<Folder><name>restaurante (48)</name>
 <Placemark><name>Itamae Sushi Shinbashi</name><description>Ciudad: Tokio
 Zona: Shinbashi, Minato-ku
 Estacion: Shinbashi (JR y lineas Ginza/Asakusa, metro + Yurikamome)
 Restaurante de sushi en la zona de Shinbashi. Coordenadas exactas (Google Maps).</description><styleUrl>#s_restaurante</styleUrl><Point><coordinates>139.75623,35.66544,0</coordinates></Point></Placemark>
+<Placemark><name>Kuse ga Tsuyoi Menya Reiwa (ramen)</name><description>Ciudad: Osaka
+Zona: Shinsaibashi/Yotsubashi (Minami)
+Estacion: Pendiente de geocodificar
+Ramen con decoración súper OTAKU del local (anime/manga por todas partes) y un cocinero conocido; muy recomendado. SOLO EFECTIVO. CIERRA domingos y lunes. Coordenadas exactas (Google Maps).
+https://maps.app.goo.gl/ew4jEMiiz65F46GbA</description><styleUrl>#s_restaurante</styleUrl><Point><coordinates>135.49804,34.67874,0</coordinates></Point></Placemark>
 <Placemark><name>Sankaku Chitai (callejon de izakayas)</name><description>Ciudad: Tokio
 Zona: Sangenjaya, Setagaya-ku
 Estacion: Sangenjaya (linea Tokyu Den-en-toshi + tranvia Setagaya)
@@ -1079,6 +1075,26 @@ Zona: Naniwa-ku (cerca de Namba/Daikokucho)
 Estacion: Daikokucho / Namba
 Mercado mayorista de Osaka (pescado, marisco, verdura) con puestos de comida; MUY local y sin turistas. Alternativa al abarrotado mercado Kuromon. Mejor por la manana. Coordenadas exactas (Google Maps).
 https://maps.app.goo.gl/jEkvqsvHZXSk13YL8</description><styleUrl>#s_restaurante</styleUrl><Point><coordinates>135.50017,34.65733,0</coordinates></Point></Placemark>
+<Placemark><name>Omoide Yokocho (callejón de yakitori) - Shinjuku</name><description>Ciudad: Tokio
+Zona: Shinjuku (salida oeste), Nishi-Shinjuku
+Estacion: Shinjuku
+Callejuela estrecha y nostalgica (ambiente del Tokio de los anos 50) junto a la salida oeste de Shinjuku, llena de barcos de YAKITORI (brochetas) e izakayas diminutas. Muy atmosferica, sobre todo de noche. OJO: locales minusculos, con humo y algo &#x27;de adultos&#x27;; con ninos, mejor ir TEMPRANO (18:00) y a un sitio con mesas. Coordenadas OSM.
+https://japonismo.com/blog/viajar-a-tokio-omoide-yokocho-shinjuku</description><styleUrl>#s_restaurante</styleUrl><Point><coordinates>139.6995,35.69307,0</coordinates></Point></Placemark>
+<Placemark><name>Hotate Biyori (ramen de vieira)</name><description>Ciudad: Tokio
+Zona: Kanda Sakumachō 2-25, Chiyoda-ku (~3 min de Akihabara, salida Shōwa-dōri)
+Estacion: Akihabara
+Ramen/TSUKEMEN de VIEIRA premiado (Gran Prix; en rankings Tabelog Hyakumeiten, top-100). Plato estrella: &#x27;Kombusui tsukemen&#x27; de vieira (base shoyu o sal), con fideos en agua de alga kombu (Gagome/Rausu) y caldo caliente de vieira, pollo y pescado. Suele venir con carpaccio de vieira, wasabi, sal de bonito, aceite de trufa y eneldo; opciones &#x27;tokusei&#x27; (especiales) con carne, huevo marinado, wontons y vieiras a la brasa. Local MUY pequeno (pocos asientos en barra) y con cola -&gt; lista/turnos presenciales, ir TEMPRANO. Cierra miercoles. SOLO EFECTIVO. Coordenadas exactas (Google Maps/Tabelog).
+https://share.google/vgmOV6JHHDz6jP1iP</description><styleUrl>#s_restaurante</styleUrl><Point><coordinates>139.77717,35.69856,0</coordinates></Point></Placemark>
+<Placemark><name>I&#x27;m mikan (heladería de mandarina)</name><description>Ciudad: Tokio
+Zona: Asakusa (a ~10 min a pie del alojamiento de Iriya)
+Heladeria especializada en MANDARINA (mikan): helados/sorbetes de mandarina japonesa. Dulce y refrescante, planazo para los ninos con el calor. Coordenadas exactas (Google Maps).
+https://maps.app.goo.gl/9iWbvtBkGCk4DzS7A</description><styleUrl>#s_restaurante</styleUrl><Point><coordinates>139.79184,35.71509,0</coordinates></Point></Placemark>
+<Placemark><name>Donuts artesanales - Hitsuji Doughnuts (Kioto)</name><description>Ciudad: Kioto
+Sitio de DONUTS ARTESANALES en Kioto. Dulce para merendar con los ninos. Coordenadas exactas (Google Maps).
+https://maps.app.goo.gl/nbiA3V8H3AHziYvo8</description><styleUrl>#s_restaurante</styleUrl><Point><coordinates>135.76494,35.015,0</coordinates></Point></Placemark>
+<Placemark><name>Wajoryomen Sugari (ramen) - Kioto</name><description>Ciudad: Kioto
+Sitio de RAMEN en Kioto (recomendado). Coordenadas exactas (Google Maps).
+https://maps.app.goo.gl/8258mVBMEMntPd2F9</description><styleUrl>#s_restaurante</styleUrl><Point><coordinates>135.7573,35.00427,0</coordinates></Point></Placemark>
 </Folder>
 <Folder><name>transporte (2)</name>
 <Placemark><name>Kyo-train Garaku (tren tematico Hankyu)</name><description>Ciudad: Osaka
@@ -1095,22 +1111,22 @@ Minibus comunitario del distrito de Shibuya, el &#x27;Hachiko Bus&#x27;: TARIFA 
 <Placemark><name>Sanmi Tsutenkaku 502 (alojamiento Osaka - RESERVA TEMPORAL)</name><description>Ciudad: Osaka
 Zona: Ebisucho / Shinsekai (junto a Tsutenkaku), Naniwa-ku
 Estacion: Ebisucho (linea Sakaisuji, metro) ~5 min; cerca de Shin-Imamiya (JR Loop/Nankai) y Namba/Dotonbori ~10 min
-RESERVA TEMPORAL en Booking (171 EUR) para 2 adultos + 2 ninos (7 y 11). Fechas: check-in 2027-07-11, check-out 2027-07-15 (4 noches) -&gt; encaja con la Fase 1 (Osaka) del itinerario. Apartamento cerca de Tsutenkaku/Shinsekai. BIEN SITUADO para la ruta: USJ via JR Loop (desde Shin-Imamiya), KIX via Nankai (Shin-Imamiya/Namba), Nara via Kintetsu (Namba), y a 10 min de Namba/Dotonbori. Coordenadas APROXIMADAS (zona Ebisucho); confirmar direccion exacta. URL: https://www.booking.com/hotel/jp/sanmi-tsutenkaku-502-5min-to-ebisucho-sta-10min-to-namba-dotonbori-45min-to-kix.es.html
+RESERVA TEMPORAL en Booking (171 EUR) para 2 adultos + 2 ninos (7 y 11). Fechas: check-in 2027-07-11, check-out 2027-07-15 (4 noches) -&gt; encaja con la Fase 1 (Osaka) del itinerario. Apartamento cerca de Tsutenkaku/Shinsekai. BIEN SITUADO para la ruta: USJ via JR Loop (desde Shin-Imamiya), KIX via Nankai (Shin-Imamiya/Namba), Nara via Kintetsu (Namba), y a 10 min de Namba/Dotonbori. Coordenadas APROXIMADAS (zona Ebisucho); confirmar direccion exacta. URL: https://www.booking.com/hotel/jp/sanmi-tsutenkaku-502-5min-to-ebisucho-sta-10min-to-namba-dotonbori-45min-to-kix.es.html Check-in dom 11 jul desde 16:00; check-out jue 15 jul hasta 11:00.
 https://www.booking.com/hotel/jp/sanmi-tsutenkaku-502-5min-to-ebisucho-sta-10min-to-namba-dotonbori-45min-to-kix.es.html</description><styleUrl>#s_alojamiento</styleUrl><Point><coordinates>135.50566,34.6556,0</coordinates></Point></Placemark>
-<Placemark><name>Alojamiento Kioto (Mibu, Nakagyo-ku - RESERVA cancelable)</name><description>Ciudad: Kioto
+<Placemark><name>FUUTEI (ryokan japonés) - Kioto (Mibu)</name><description>Ciudad: Kioto
 Zona: Mibu-Amagaike 35-53, Nakagyo-ku
 Estacion: Cerca de Nijo (JR Sagano/San&#x27;in + linea Tozai, metro) y Shijo-Omiya/Omiya (Hankyu, Randen)
-RESERVA con opcion de CANCELACION en Booking (371 EUR), 2 adultos + 2 ninos (7 y 11). Fechas: check-in 2027-07-15, check-out 2027-07-19 (4 noches) -&gt; encaja con la Fase 2 (Kioto). Direccion: Kioto, Nakagyo-ku, Mibu-Amagaike 35-53. Ubicacion (centro-oeste de Kioto): BIEN para Arashiyama (JR Sagano directo desde Nijo) y para moverse en metro Tozai/Hankyu/Randen; Higashiyama/Gion y Fushimi quedan algo mas lejos (bus o 1 transbordo). Shinkansen a Nagoya: Nijo -&gt; Kyoto Station (1 parada). Coordenadas exactas (Google Maps).
-https://www.booking.com/hotel/jp/feng-ting-ri-shi-xiao-wu-jrdi-xia-tie-er-tiao-yi-yoritu-bu-4fen-xian-s-kyoto-shi.es.html</description><styleUrl>#s_alojamiento</styleUrl><Point><coordinates>135.74008,35.00806,0</coordinates></Point></Placemark>
+Alojamiento de Kioto: FUUTEI, lodge/ryokan de estilo japonés en Mibu (Nakagyō-ku). Check-in jue 15 jul desde 15:00; check-out lun 19 jul hasta 12:00. Coordenadas exactas (Google Maps).
+https://maps.app.goo.gl/Ko6XXiFtrykyu2ML7</description><styleUrl>#s_alojamiento</styleUrl><Point><coordinates>135.74008,35.00806,0</coordinates></Point></Placemark>
 <Placemark><name>Louis Stage Iriya (alojamiento Tokio - RESERVADO)</name><description>Ciudad: Tokio
 Zona: Iriya, Taito-ku (NE, cerca de Ueno/Asakusa)
 Estacion: Iriya (linea Hibiya, metro); cerca de Uguisudani (JR Yamanote) y Ueno
-RESERVA (Booking), 2 adultos + 2 ninos. Precio: 1262 EUR. Fechas CONFIRMADAS: 23 jul -&gt; 1 ago (9 noches). En Iriya (Taito-ku), NORESTE de Tokio. UBICACION: EXCELENTE para Asakusa, Ueno/Ameyoko, Yanaka, Kappabashi, Katsushika/Yotsugi y sobre todo el Sumidagawa Hanabi (rio Sumida, al lado); acceso general por Hibiya + Yamanote (Uguisudani/Ueno). Mas lejos del oeste (Shibuya/Harajuku/Setagaya) y de Kawagoe (via Ueno/Ikebukuro). Coordenadas APROXIMADAS (zona Iriya); confirmar direccion exacta. URL: https://www.booking.com/hotel/jp/yi-you-louis-stage-iriya.es.html
-https://www.booking.com/hotel/jp/yi-you-louis-stage-iriya.es.html</description><styleUrl>#s_alojamiento</styleUrl><Point><coordinates>139.78458,35.72071,0</coordinates></Point></Placemark>
+RESERVA (Booking), 2 adultos + 2 ninos. Precio: 1262 EUR. Fechas CONFIRMADAS: 23 jul -&gt; 1 ago (9 noches). En Iriya (Taito-ku), NORESTE de Tokio. UBICACION: EXCELENTE para Asakusa, Ueno/Ameyoko, Yanaka, Kappabashi, Katsushika/Yotsugi y sobre todo el Sumidagawa Hanabi (rio Sumida, al lado); acceso general por Hibiya + Yamanote (Uguisudani/Ueno). Mas lejos del oeste (Shibuya/Harajuku/Setagaya) y de Kawagoe (via Ueno/Ikebukuro). Coordenadas exactas (Google Maps). Check-in vie 23 jul (16:00–23:00); check-out dom 1 ago hasta 11:00.
+https://maps.app.goo.gl/eusKXT9zxKdyH7q79</description><styleUrl>#s_alojamiento</styleUrl><Point><coordinates>139.78936,35.71979,0</coordinates></Point></Placemark>
 <Placemark><name>Kuretake Inn Premium Meieki-minami (RESERVADO)</name><description>Ciudad: Nagoya
 Zona: Meieki-minami, Nakamura-ku (junto a la Estación de Nagoya)
 Estacion: Nagoya
-Alojamiento base en Nagoya, 4 noches 19–23 jul (282 €, pagado Davinia). Direccion: 1-23-9 Meiekiminami, Nakamura-ku, Nagoya (Aichi). Junto a la Estacion de Nagoya: comodo para la llegada en shinkansen y para las excursiones a Nagashima (bus) e Iga (Kintetsu), y linea Higashiyama para Ghibli. Coordenadas exactas (Google Maps).
+Alojamiento base en Nagoya, 4 noches 19–23 jul (282 €, pagado Davinia). Direccion: 1-23-9 Meiekiminami, Nakamura-ku, Nagoya (Aichi). Junto a la Estacion de Nagoya: comodo para la llegada en shinkansen y para las excursiones a Nagashima (bus) e Iga (Kintetsu), y linea Higashiyama para Ghibli. Coordenadas exactas (Google Maps). Check-in lun 19 jul (15:00–00:00); check-out vie 23 jul hasta 10:00.
 https://maps.app.goo.gl/ouMLtPyShboqSDDf7</description><styleUrl>#s_alojamiento</styleUrl><Point><coordinates>136.88642,35.16655,0</coordinates></Point></Placemark>
 </Folder>
 </Document>
