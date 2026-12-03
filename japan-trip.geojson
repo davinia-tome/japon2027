@@ -7106,6 +7106,33 @@
         "tabelog": "https://tabelog.com/en/tokyo/A1310/A131001/13280086/",
         "tabelog_score": null
       }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          139.79184,
+          35.71509
+        ]
+      },
+      "properties": {
+        "name": "I'm mikan (heladería de mandarina)",
+        "category": "restaurante",
+        "city": "Tokio",
+        "area": "",
+        "station": null,
+        "notes": "Heladeria especializada en MANDARINA (mikan): helados/sorbetes de mandarina japonesa. Dulce y refrescante, planazo para los ninos con el calor. Coordenadas exactas (Google Maps).",
+        "hours": null,
+        "url": "https://maps.app.goo.gl/9iWbvtBkGCk4DzS7A",
+        "priority": "media",
+        "day": null,
+        "marker-color": "#e74c3c",
+        "marker-symbol": "restaurant",
+        "plato": "Dulces / postres",
+        "tabelog": "https://tabelog.com/rst/rstsearch/?sw=I%E2%80%99m%20mikan",
+        "tabelog_score": null
+      }
     }
   ]
 }
