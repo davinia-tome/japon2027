@@ -6983,8 +6983,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          135.7619,
-          35.00437
+          135.76211,
+          35.00431
         ]
       },
       "properties": {
@@ -6995,7 +6995,7 @@
         "station": "Karasuma / Shijo",
         "notes": "Planta de alimentacion (depachika) de los grandes almacenes Daimaru en Shijo: comida preparada japonesa de calidad para LLEVAR (bento, tempura, dulces wagashi...). Alternativa comoda y menos agobiante que el mercado Nishiki. Coordenadas exactas (Google Maps).",
         "hours": null,
-        "url": null,
+        "url": "https://maps.app.goo.gl/sbrDgn9sipUtaLyx5",
         "priority": "media",
         "day": null,
         "marker-color": "#e74c3c",
