@@ -3039,8 +3039,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          135.50566,
-          34.6556
+          135.508692,
+          34.654009
         ]
       },
       "properties": {
@@ -3049,7 +3049,7 @@
         "city": "Osaka",
         "area": "Ebisucho / Shinsekai (junto a Tsutenkaku), Naniwa-ku",
         "station": "Ebisucho (linea Sakaisuji, metro) ~5 min; cerca de Shin-Imamiya (JR Loop/Nankai) y Namba/Dotonbori ~10 min",
-        "notes": "RESERVA TEMPORAL en Booking (171 EUR) para 2 adultos + 2 ninos (7 y 11). Fechas: check-in 2027-07-11, check-out 2027-07-15 (4 noches) -> encaja con la Fase 1 (Osaka) del itinerario. Apartamento cerca de Tsutenkaku/Shinsekai. BIEN SITUADO para la ruta: USJ via JR Loop (desde Shin-Imamiya), KIX via Nankai (Shin-Imamiya/Namba), Nara via Kintetsu (Namba), y a 10 min de Namba/Dotonbori. Coordenadas APROXIMADAS (zona Ebisucho); confirmar direccion exacta. URL: https://www.booking.com/hotel/jp/sanmi-tsutenkaku-502-5min-to-ebisucho-sta-10min-to-namba-dotonbori-45min-to-kix.es.html Check-in dom 11 jul desde 16:00; check-out jue 15 jul hasta 11:00.",
+        "notes": "RESERVA TEMPORAL en Booking (171 EUR) para 2 adultos + 2 ninos (7 y 11). Fechas: check-in 2027-07-11, check-out 2027-07-15 (4 noches) -> encaja con la Fase 1 (Osaka) del itinerario. Apartamento cerca de Tsutenkaku/Shinsekai. BIEN SITUADO para la ruta: USJ via JR Loop (desde Shin-Imamiya), KIX via Nankai (Shin-Imamiya/Namba), Nara via Kintetsu (Namba), y a 10 min de Namba/Dotonbori. Coordenadas exactas (Google Maps). URL: https://www.booking.com/hotel/jp/sanmi-tsutenkaku-502-5min-to-ebisucho-sta-10min-to-namba-dotonbori-45min-to-kix.es.html Check-in dom 11 jul desde 16:00; check-out jue 15 jul hasta 11:00.",
         "hours": null,
         "url": "https://www.booking.com/hotel/jp/sanmi-tsutenkaku-502-5min-to-ebisucho-sta-10min-to-namba-dotonbori-45min-to-kix.es.html",
         "priority": "alta",
