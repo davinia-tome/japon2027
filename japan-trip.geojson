@@ -1963,33 +1963,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          135.499,
-          34.672
-        ]
-      },
-      "properties": {
-        "name": "A Happy Pancake (tortitas souffle) - Osaka",
-        "category": "restaurante",
-        "city": "Osaka",
-        "area": "Shinsaibashi (referencia)",
-        "station": "N/A (cadena); referencia Shinsaibashi (linea Midosuji, metro)",
-        "notes": "Cafeteria de tortitas souffle japonesas (esponjosas, 'fluffy'), marca 'A Happy Pancake' (Magia do Pancake / Shiawase no Pancake). Suele haber cola. CADENA con varias sucursales; coordenadas puestas en la zona de Shinsaibashi (Osaka) como referencia, reasignable a la sucursal exacta. Coordenadas APROXIMADAS; pasar enlace de Google Maps para fijar el local.",
-        "hours": null,
-        "url": null,
-        "priority": "media",
-        "day": null,
-        "marker-color": "#e74c3c",
-        "marker-symbol": "restaurant",
-        "plato": "Tortitas / pancakes",
-        "tabelog": "https://tabelog.com/rst/rstsearch/?sw=A%20Happy%20Pancake%20Osaka",
-        "tabelog_score": null
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           139.4857,
           35.9289
         ]

@@ -42,7 +42,7 @@ Horario: 10:30-17:30 (ultima entrada 17:00); cierra miercoles y fin de ano (conf
 Museo del Manga en una antigua escuela: ~300.000 obras, con &#x27;el Muro de Manga&#x27; (200 m de estanterias) donde se pueden COGER Y LEER los tomos sentados o en el cesped del patio. Hay seccion infantil (Kodomo Library) y demostraciones de dibujo. Divertido para los ninos (aunque el manga esta sobre todo en japones). Coordenadas Google Maps.
 https://www.kyotomm.jp/en/</description><styleUrl>#s_museo</styleUrl><Point><coordinates>135.75942,35.01186,0</coordinates></Point></Placemark>
 </Folder>
-<Folder><name>visita (93)</name>
+<Folder><name>visita (96)</name>
 <Placemark><name>Barrio de Shibamata</name><description>Ciudad: Tokio
 Zona: Katsushika-ku
 Estacion: Shibamata (linea Keisei Kanamachi)
@@ -60,7 +60,8 @@ El templo budista mas antiguo de Tokio. Puerta Kaminarimon con su gran farol roj
 <Placemark><name>Paseo del Filosofo (Tetsugaku-no-michi)</name><description>Ciudad: Kioto
 Zona: Higashiyama
 Estacion: Sin estacion cercana; bus urbano (parada Ginkakuji-michi) o Keage (linea Tozai, metro) + paseo -- verificar
-Sendero peatonal de piedra junto a un canal, bordeado de cerezos (espectacular en sakura y en otono). Va aprox. desde Ginkaku-ji (Pabellon de Plata) hacia la zona de Nanzen-ji. Coordenadas aproximadas (tramo central del paseo).</description><styleUrl>#s_visita</styleUrl><Point><coordinates>135.7958,35.0225,0</coordinates></Point></Placemark>
+Sendero peatonal de piedra junto a un canal, bordeado de cerezos (espectacular en sakura y en otono). Va aprox. desde Ginkaku-ji (Pabellon de Plata) hacia la zona de Nanzen-ji. Coordenadas exactas (Google Maps).
+https://maps.app.goo.gl/mNxYxp9VtqCqG4QF7</description><styleUrl>#s_visita</styleUrl><Point><coordinates>135.79546,35.02662,0</coordinates></Point></Placemark>
 <Placemark><name>Templo Nanzen-ji</name><description>Ciudad: Kioto
 Zona: Higashiyama
 Estacion: Keage (linea Tozai, metro de Kioto)
@@ -359,7 +360,8 @@ Santuario en Koenji que alberga el KISHOJIN (気象神社), el UNICO santuario d
 <Placemark><name>Otome Road (calle otaku)</name><description>Ciudad: Ikebukuro
 Zona: Higashi-Ikebukuro (junto a Sunshine City)
 Estacion: Ikebukuro
-Calle mitica del anime/manga orientada sobre todo al publico femenino (doujinshi, cosplay, tiendas como K-Books, Mandarake). Al lado de Animate y Sunshine City. Coordenadas OSM.</description><styleUrl>#s_visita</styleUrl><Point><coordinates>139.71791,35.73054,0</coordinates></Point></Placemark>
+Calle mitica del anime/manga orientada sobre todo al publico femenino (doujinshi, cosplay, tiendas como K-Books, Mandarake). Al lado de Animate y Sunshine City. SOBRE IKEBUKURO: segundo gran polo otaku de Tokio (manga/anime/visual-kei), menos turistico que Shinjuku/Akihabara. Su estacion es la 2a mas concurrida de Japon (JR Yamanote + 3 lineas de metro + privadas). ESTE comercial de dia (Seibu, Parco con Loft y Tower Records, Bic Camera flagship, @cosme, Marui) / OESTE mas nocturno (Tobu, Lumine, izakayas y karaokes). Otome Road es el nucleo del anime orientado al publico femenino (Animate, K-Books, Mandarake). Coordenadas OSM.
+https://japonismo.com/blog/viajar-a-tokio-ikebukuro-manga-visual-kei</description><styleUrl>#s_visita</styleUrl><Point><coordinates>139.71791,35.73054,0</coordinates></Point></Placemark>
 <Placemark><name>Akihabara Electric Town (barrio otaku)</name><description>Ciudad: Tokio
 Zona: Akihabara (Chiyoda/Taito)
 Estacion: Akihabara
@@ -459,8 +461,23 @@ Zona: Muko (向日市), suroeste de Kioto
 Estacion: Nishi-Mukomachi (JR) / Higashi-Muko (Hankyu)
 Horario: Abierto 24h (exterior); mejor de dia
 Sendero de BAMBU de ~1,8 km en Muko (suroeste de Kioto) con vallados tradicionales de cana: precioso y CASI SIEMPRE VACIO, alternativa tranquila al abarrotado bambu de Arashiyama. Gratis. Direccion: Nagano-3-22 Mozumecho, Muko 617-0001. Coordenadas OSM.</description><styleUrl>#s_visita</styleUrl><Point><coordinates>135.69161,34.96225,0</coordinates></Point></Placemark>
+<Placemark><name>Kamishichiken (barrio de geishas)</name><description>Ciudad: Kioto
+Zona: Kamigyō-ku (junto al santuario Kitano Tenmangū), NO de Kioto
+Estacion: Kitano-Hakubaicho (Randen) / bus
+El distrito de geishas (hanamachi) MAS ANTIGUO de Kioto y mucho MENOS MASIFICADO que Gion: callejuelas tradicionales de casas de te (ochaya) junto al santuario Kitano Tenmangu. Alternativa tranquila para ver el ambiente de geiko/maiko sin las multitudes de Gion. (Respetar: no acosar a las geishas; fotos con discrecion.) Coordenadas exactas (Google Maps).
+https://maps.app.goo.gl/B6rf6SWdbikANJDM6</description><styleUrl>#s_visita</styleUrl><Point><coordinates>135.73726,35.03062,0</coordinates></Point></Placemark>
+<Placemark><name>Kiyamachi-dōri (calle junto al canal)</name><description>Ciudad: Kioto
+Zona: Centro (junto al canal Takase, paralela a Pontocho)
+Estacion: Gion-Shijo / Sanjo
+Calle con canal (Takase-gawa) bordeada de sauces, farolillos, restaurantes e izakayas; mas local y relajada que el estrecho Pontocho. Preciosa de noche. Alternativa a Pontocho. Coordenadas exactas (Google Maps).
+https://maps.app.goo.gl/vqXdSu7LrvsBfU44A</description><styleUrl>#s_visita</styleUrl><Point><coordinates>135.76927,35.00085,0</coordinates></Point></Placemark>
+<Placemark><name>Yebisu Garden Place - Sky Lounge (mirador gratis)</name><description>Ciudad: Tokio
+Zona: Ebisu (Shibuya-ku), planta 38-39
+Estacion: Ebisu
+Mirador GRATUITO en la planta 38-39 de la Yebisu Garden Place Tower, en Ebisu: vistas de Tokio de noche (se ve la Tokyo Tower). Mucho mas tranquilo y sin colas que el Skytree. Alternativa gratis al Skytree. Coordenadas exactas (Google Maps).
+https://maps.app.goo.gl/pN42DaZkRhjbFGNS8</description><styleUrl>#s_visita</styleUrl><Point><coordinates>139.71347,35.64216,0</coordinates></Point></Placemark>
 </Folder>
-<Folder><name>tienda (26)</name>
+<Folder><name>tienda (28)</name>
 <Placemark><name>Taishakuten Sando (calle de tiendas)</name><description>Ciudad: Tokio
 Zona: Shibamata, Katsushika-ku
 Estacion: Shibamata (linea Keisei Kanamachi)
@@ -488,11 +505,12 @@ Furuhon Ichiba (古本市場): cadena de tienda de SEGUNDA MANO (libros/manga, v
 <Placemark><name>Tenjinbashisuji Shopping Street</name><description>Ciudad: Osaka
 Zona: Kita-ku
 Estacion: Tenjinbashisuji 6-chome (lineas Tanimachi/Sakaisuji + Hankyu) / Minami-morimachi
-La galeria comercial cubierta mas larga de Japon (~2,6 km): tiendas de todo tipo, comida callejera y ambiente local autentico. Muy cerca de Nakazakicho (combinan). Estaciones Tenjinbashisuji 6-chome / Minami-morimachi. Coordenadas exactas (Google Maps).</description><styleUrl>#s_tienda</styleUrl><Point><coordinates>135.51163,34.70088,0</coordinates></Point></Placemark>
+La galeria comercial cubierta mas larga de Japon (~2,6 km): tiendas de todo tipo, comida callejera y ambiente local autentico. Muy cerca de Nakazakicho (combinan). Estaciones Tenjinbashisuji 6-chome / Minami-morimachi. Coordenadas exactas (Google Maps). Es la galeria comercial mas larga de Japon (~2,6 km), muy LOCAL: alternativa menos turistica a Shinsaibashi-suji.</description><styleUrl>#s_tienda</styleUrl><Point><coordinates>135.51163,34.70088,0</coordinates></Point></Placemark>
 <Placemark><name>Nakano Broadway (figuras de anime)</name><description>Ciudad: Tokio
 Zona: Nakano-ku
 Estacion: Nakano (linea JR Chuo + Tozai, metro)
-Centro comercial mitico para otakus: muchas tiendas Mandarake con figuras, manga, juguetes vintage y coleccionismo. Alternativa a Akihabara, mas de segunda mano y rarezas. Al final de la galeria Nakano Sun Mall desde la estacion de Nakano (linea JR Chuo). Coordenadas exactas (Google Maps).</description><styleUrl>#s_tienda</styleUrl><Point><coordinates>139.66565,35.70925,0</coordinates></Point></Placemark>
+Centro comercial mitico para otakus: muchas tiendas Mandarake con figuras, manga, juguetes vintage y coleccionismo. Alternativa a Akihabara, mas de segunda mano y rarezas. Al final de la galeria Nakano Sun Mall desde la estacion de Nakano (linea JR Chuo). INFO (Japonismo): centro comercial de 5 plantas; las 3 superiores (2ª-4ª) concentran ~350 tiendas de manga, anime, idols, coleccionismo, juguetes y vintage. MANDARAKE tiene aqui ~30 tiendas (meca del coleccionismo de 2ª mano). En el SOTANO, supermercado + Daiso (100 yenes) y el famoso HELADO soft gigante de &#x27;Daily Chiko&#x27; (8 sabores apilados, exito con ninos). Planta calle: ropa, 2ª mano, golosinas, recreativos. Acceso: ~5 min a pie de la estacion de Nakano (JR Chuo / Tozai) por la galeria cubierta Nakano Sun Mall. Muchas tiendas abren hacia el mediodia (~12:00). El barrio tambien tiene parques, templos y callejuelas retro con izakayas. Coordenadas exactas (Google Maps).
+https://japonismo.com/blog/viajar-tokio-nakano-broadway</description><styleUrl>#s_tienda</styleUrl><Point><coordinates>139.66565,35.70925,0</coordinates></Point></Placemark>
 <Placemark><name>Mercado de Ameyoko (Ameya-Yokocho)</name><description>Ciudad: Tokio
 Zona: Ueno, Taito-ku
 Estacion: Ueno y Okachimachi (linea JR Yamanote)
@@ -563,6 +581,17 @@ Edificio emblematico lleno de tiendas de figuras, trading cards, Kotobukiya, etc
 Zona: Akihabara
 Estacion: Akihabara
 Sucursal de Animate (anime/manga/merchandising) en Akihabara. Coordenadas exactas (Google Maps).</description><styleUrl>#s_tienda</styleUrl><Point><coordinates>139.77174,35.70049,0</coordinates></Point></Placemark>
+<Placemark><name>Daruma Land (tienda de darumas)</name><description>Ciudad: Tokio
+Zona: Asakusa (a ~2 min de Senso-ji), Taito-ku
+Estacion: Asakusa
+Horario: 10:30-17:00 (a diario)
+Tienda tematica de DARUMA (los munecos redondos sin pupilas, amuletos de perseverancia y buena suerte: pintas un ojo al pedir un deseo y el otro al cumplirlo). Hay darumas de todos los tamanos y colores, versiones kawaii, GACHAPON y puedes PINTAR tu propio daruma (actividad ideal para los ninos). Precios ~500-2.500 ¥ (3-15 €). A 2 min de Senso-ji. Direccion: 1-34-5 Asakusa, Taito 111-0032. Coordenadas OSM.</description><styleUrl>#s_tienda</styleUrl><Point><coordinates>139.79721,35.71229,0</coordinates></Point></Placemark>
+<Placemark><name>Shibuya Parco (Nintendo Tokyo, Pokémon, Capcom, Jump)</name><description>Ciudad: Tokio
+Zona: Shibuya (6F &#x27;Cyberspace Shibuya&#x27;)
+Estacion: Shibuya
+Horario: 11:00-21:00 aprox (confirmar)
+Centro comercial Parco de Shibuya; su 6ª planta (&#x27;Cyberspace Shibuya&#x27;) es un pisazo friki: NINTENDO TOKYO (la 1ª tienda oficial de Nintendo en Japón), POKEMON CENTER SHIBUYA + Pokémon Card Station, CAPCOM STORE, JUMP SHOP y mas tiendas de videojuegos/anime. Iman para los niños. (Tambien tiene azotea con mirador gratis.) Coordenadas exactas (Google Maps).
+https://maps.app.goo.gl/kaLJFDQt5g4zStjD7</description><styleUrl>#s_tienda</styleUrl><Point><coordinates>139.69878,35.66205,0</coordinates></Point></Placemark>
 </Folder>
 <Folder><name>actividad (70)</name>
 <Placemark><name>Torneo de sumo de Nagoya (Nagoya Basho)</name><description>Ciudad: Nagoya
@@ -710,7 +739,8 @@ Gran parque infantil CUBIERTO (indoor) en Tokyo Dome City: piscina de bolas giga
 <Placemark><name>Sunshine City (Namja Town, tiendas)</name><description>Ciudad: Ikebukuro
 Zona: Higashi-Ikebukuro
 Estacion: Ikebukuro
-Gran complejo CUBIERTO (❄️, bueno para calor/lluvia): Namja Town (parque de interior de gyoza/postres), Pokemon Center, Sanrio, tiendas, restaurantes. (El acuario tiene animales en cautividad: omitido a proposito.) Coordenadas OSM.</description><styleUrl>#s_actividad</styleUrl><Point><coordinates>139.71955,35.72885,0</coordinates></Point></Placemark>
+Gran complejo CUBIERTO (❄️, bueno para calor/lluvia): Namja Town (parque de interior de gyoza/postres), Pokemon Center, Sanrio, tiendas, restaurantes. (El acuario tiene animales en cautividad: omitido a proposito.) INFO: gran complejo de ocio (1978, sobre la antigua prision de Sugamo): plantas de restaurantes, ENORME tienda Pokemon, Namja Town (parque tematico de Namco con gyozas y postres ambientado en la era Showa), mirador Tenbo Park con vistas, museos y hotel. (El acuario y el planetario tambien estan dentro; el acuario lo omitimos por lo de animales.) Coordenadas OSM.
+https://japonismo.com/blog/viajar-a-tokio-ikebukuro-manga-visual-kei</description><styleUrl>#s_actividad</styleUrl><Point><coordinates>139.71955,35.72885,0</coordinates></Point></Placemark>
 <Placemark><name>Akihabara Gachapon Kaikan (capsulas)</name><description>Ciudad: Tokio
 Zona: Akihabara
 Estacion: Akihabara
@@ -873,7 +903,7 @@ Horario: 10:00-17:00 aprox (confirmar; cerrado algunos martes)
 Parque tematico del Studio Ghibli dentro del Moricoro Park, a ~1 h de Nagoya. Varias areas (Grand Warehouse cubierto, Valle de las Brujas, Colina de la Juventud...). OJO: ENTRADAS con fecha/hora por SORTEO y con mucha antelacion (se agotan); hay que comprar area por area. Plan TENTATIVO para el dia libre. Coordenadas OSM.
 https://ghibli-park.jp/en/</description><styleUrl>#s_actividad</styleUrl><Point><coordinates>137.08877,35.17512,0</coordinates></Point></Placemark>
 </Folder>
-<Folder><name>restaurante (39)</name>
+<Folder><name>restaurante (42)</name>
 <Placemark><name>Itamae Sushi Shinbashi</name><description>Ciudad: Tokio
 Zona: Shinbashi, Minato-ku
 Estacion: Shinbashi (JR y lineas Ginza/Asakusa, metro + Yurikamome)
@@ -895,10 +925,6 @@ Zona: Namba (Nanba) - tienda principal
 Estacion: Namba (lineas Midosuji/Yotsubashi/Sennichimae, metro + Nankai/Kintetsu)
 Institucion de Osaka para butaman (bollo al vapor relleno de cerdo), recien hechos al vapor; tambien venden shumai. Muy popular, suele haber cola. CADENA de Kansai con muchos puntos (estaciones, grandes almacenes); coordenadas puestas en la tienda principal de Namba como referencia, reasignable a la sucursal que caiga en la ruta. Namba queda a ~10 min de vuestro alojamiento en Ebisucho/Shinsekai. Punto en el HONTEN (tienda principal, Namba, la mas recomendada). Otras sucursales utiles: Umeda (Hankyu 2F), JR Osaka, Namba Walk, Takashimaya y Shin-Osaka. Coordenadas exactas (Google Maps).
 https://www.551horai.co.jp/</description><styleUrl>#s_restaurante</styleUrl><Point><coordinates>135.50135,34.66641,0</coordinates></Point></Placemark>
-<Placemark><name>A Happy Pancake (tortitas souffle) - Osaka</name><description>Ciudad: Osaka
-Zona: Shinsaibashi (referencia)
-Estacion: N/A (cadena); referencia Shinsaibashi (linea Midosuji, metro)
-Cafeteria de tortitas souffle japonesas (esponjosas, &#x27;fluffy&#x27;), marca &#x27;A Happy Pancake&#x27; (Magia do Pancake / Shiawase no Pancake). Suele haber cola. CADENA con varias sucursales; coordenadas puestas en la zona de Shinsaibashi (Osaka) como referencia, reasignable a la sucursal exacta. Coordenadas APROXIMADAS; pasar enlace de Google Maps para fijar el local.</description><styleUrl>#s_restaurante</styleUrl><Point><coordinates>135.499,34.672,0</coordinates></Point></Placemark>
 <Placemark><name>Shiro-Hige&#x27;s Cream Puff Factory (Totoro)</name><description>Ciudad: Tokio
 Zona: Kichijōji (Sun Road); la tienda original está en Setagaya-Daita
 Estacion: Setagaya-Daita (linea Odakyu); sucursal en Kichijoji (JR Chuo/Keio Inokashira)
@@ -1035,6 +1061,24 @@ Zona: Nakazakichō (Kita-ku, al norte de Umeda)
 Estacion: Nakazakicho (metro Tanimachi) / Umeda
 Sitio para comer ONIGIRI (bolas de arroz) en el barrio retro de Nakazakicho, zona de cafes y tiendas vintage al norte de Umeda. Coordenadas exactas (Google Maps).
 https://maps.app.goo.gl/fX6T3HZryVKuYHtW8</description><styleUrl>#s_restaurante</styleUrl><Point><coordinates>135.50588,34.70712,0</coordinates></Point></Placemark>
+<Placemark><name>Sashimi de atún (todas las partes) - Maguro Mart</name><description>Ciudad: Tokio
+Zona: Nakano
+Restaurante para comer SASHIMI de ATUN de todas sus partes (distintos cortes del maguro: akami, chutoro, otoro...).  REQUIERE RESERVA. Coordenadas exactas (Google Maps).
+https://maps.app.goo.gl/t6KY6ZcP3YDssyGn6</description><styleUrl>#s_restaurante</styleUrl><Point><coordinates>139.6665,35.70955,0</coordinates></Point></Placemark>
+<Placemark><name>Ichijōji Ramen Street (calle del ramen)</name><description>Ciudad: Kioto
+Zona: Ichijōji (Sakyō-ku, norte), línea Eizan
+Estacion: Ichijoji (Eizan)
+Calle con decenas de ramen-ya donde va el LOCAL (la &#x27;meca del ramen&#x27; de Kioto), al norte por la linea Eizan. Alternativa autentica y sin colas de turistas al Menbaka Fire Ramen. Coordenadas exactas (Google Maps).</description><styleUrl>#s_restaurante</styleUrl><Point><coordinates>135.78742,35.04421,0</coordinates></Point></Placemark>
+<Placemark><name>Daimaru Kioto - Depachika (comida para llevar)</name><description>Ciudad: Kioto
+Zona: Shijō (Shimogyo-ku)
+Estacion: Karasuma / Shijo
+Planta de alimentacion (depachika) de los grandes almacenes Daimaru en Shijo: comida preparada japonesa de calidad para LLEVAR (bento, tempura, dulces wagashi...). Alternativa comoda y menos agobiante que el mercado Nishiki. Coordenadas exactas (Google Maps).
+https://maps.app.goo.gl/sbrDgn9sipUtaLyx5</description><styleUrl>#s_restaurante</styleUrl><Point><coordinates>135.76211,35.00431,0</coordinates></Point></Placemark>
+<Placemark><name>Mercado Kizu (Kizu Ichiba)</name><description>Ciudad: Osaka
+Zona: Naniwa-ku (cerca de Namba/Daikokucho)
+Estacion: Daikokucho / Namba
+Mercado mayorista de Osaka (pescado, marisco, verdura) con puestos de comida; MUY local y sin turistas. Alternativa al abarrotado mercado Kuromon. Mejor por la manana. Coordenadas exactas (Google Maps).
+https://maps.app.goo.gl/jEkvqsvHZXSk13YL8</description><styleUrl>#s_restaurante</styleUrl><Point><coordinates>135.50017,34.65733,0</coordinates></Point></Placemark>
 </Folder>
 <Folder><name>transporte (2)</name>
 <Placemark><name>Kyo-train Garaku (tren tematico Hankyu)</name><description>Ciudad: Osaka
