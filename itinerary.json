@@ -82,6 +82,11 @@
           "a": "Umeda",
           "h": "09:30–22:30",
           "kids": true
+        },
+        {
+          "n": "Comer: Onigiri Gorichan (onigiri en Nakazakichō, de camino en la zona norte)",
+          "a": "Nakazakichō",
+          "kids": true
         }
       ],
       "mediodia": "Opción A (norte): el Cup Noodles Museum (❄️) es buen refugio a mediodía y la montaña de Minoo/Katsuō-ji va más fresca. Opción B (centro): refugio en Daimaru (❄️, Nintendo/Pokémon) y agua en Grand Green/Grand Front u Ogimachi. El Umeda Sky, al atardecer (común).",
@@ -120,6 +125,11 @@
           "n": "Hanadako (takoyaki) - Umeda",
           "lat": 34.70316,
           "lng": 135.49798
+        },
+        {
+          "n": "Onigiri en Nakazakichō (Onigiri Gorichan)",
+          "lat": 34.70712,
+          "lng": 135.50588
         }
       ]
     },
@@ -237,6 +247,14 @@
           "n": "Cena en Pontocho (Hohei Gyoza)",
           "a": "Pontocho",
           "kids": true
+        },
+        {
+          "n": "Cena alternativa: Takeka (Kyo-Chūka en Gion: rollitos + cerdo agridulce, suave para niños)",
+          "a": "Gion"
+        },
+        {
+          "n": "Refugio ❄️ a mediodía: Museo Internacional del Manga (Karasuma-Oike)",
+          "a": "Nakagyō-ku"
         }
       ],
       "mediodia": "A cubierto a mediodía (descanso / comida con AC); Fushimi al amanecer. Refresco al atardecer: orillas del río Kamo en Sanjo/Shijo (pies en el agua), junto a Pontocho/Gion.",
@@ -280,6 +298,16 @@
           "n": "Ichiryumanbai (tsukemen/dipping noodles) - Teramachi",
           "lat": 35.00399,
           "lng": 135.77483
+        },
+        {
+          "n": "Takeka (広東料理竹香) - Kyo-Chūka en Gion",
+          "lat": 35.00571,
+          "lng": 135.77555
+        },
+        {
+          "n": "Museo Internacional del Manga de Kioto",
+          "lat": 35.01186,
+          "lng": 135.75942
         }
       ]
     },
@@ -344,6 +372,10 @@
           "n": "Alternativa anti-calor: Kibune (nagashi somen + Kifune-jinja + Kurama-dera)",
           "a": "norte (Eizan)",
           "kids": true
+        },
+        {
+          "n": "Bambú tranquilo alternativo: Take-no-michi (sendero de bambú en Muko, casi vacío)",
+          "a": "Muko"
         }
       ],
       "mediodia": "Mejor la opción de KIBUNE (montaña, río y sombra). Si hacéis Sagano/oeste: refresco en la orilla del río Katsura (Togetsukyo: pies al agua o barca) y el ashiyu (baño de pies) de la estación Randen.",
@@ -392,6 +424,11 @@
           "n": "Kibune Kawadoko (comida sobre el río)",
           "lat": 35.121,
           "lng": 135.7625
+        },
+        {
+          "n": "Take-no-michi (竹の径, sendero de bambú)",
+          "lat": 34.96225,
+          "lng": 135.69161
         }
       ]
     },
@@ -612,6 +649,11 @@
           "n": "Nezu Shrine, Shinobazu, Yushima Tenjin + Yanaka Ginza",
           "a": "Yanaka/Nezu",
           "kids": true
+        },
+        {
+          "n": "Daruma Land: pintar tu propio daruma + gachapon (a 2 min de Senso-ji)",
+          "a": "Asakusa",
+          "kids": true
         }
       ],
       "mediodia": "Refugio ❄️: Museo Nacional de Naturaleza y Ciencia (Ueno) o vuelta al hotel (lo tenéis al lado). Agua: Parque Sumida (chorros 'Shinsui Terrace' con vistas al Skytree) y kakigori junto a Shinobazu. Senso-ji y Yanaka, temprano/atardecer.",
@@ -670,6 +712,11 @@
           "n": "Ueno Natsu Matsuri (festival de verano) - Shinobazu",
           "lat": 35.7122,
           "lng": 139.7701
+        },
+        {
+          "n": "Daruma Land (tienda de darumas)",
+          "lat": 35.71229,
+          "lng": 139.79721
         }
       ]
     },
