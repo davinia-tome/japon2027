@@ -370,7 +370,7 @@
       "d": 6,
       "fecha": "vie 16 jul",
       "ciudad": "Kioto",
-      "titulo": "Higashiyama sur: Kiyomizu-dera a última hora (antes del cierre) y cena en Pontocho",
+      "titulo": "Higashiyama: sur a pie (Kiyomizu) o norte en bici",
       "alojamiento": {
         "nombre": "FUUTEI (ryokan japonés, Mibu)",
         "maps": "https://maps.app.goo.gl/Ko6XXiFtrykyu2ML7",
@@ -400,22 +400,6 @@
           "kids": true
         },
         {
-          "n": "A última hora de la tarde, subir a Kiyomizu-dera antes de que cierre (menos calor y menos gentío)",
-          "a": "Higashiyama",
-          "h": "~16:30",
-          "kids": true
-        },
-        {
-          "n": "Bajar por las cuestas de Sannenzaka y Ninenzaka (tiendas y ambiente tradicional)",
-          "a": "Higashiyama",
-          "kids": true
-        },
-        {
-          "n": "Ver el jardín del templo Kōdai-ji de camino hacia Gion",
-          "a": "Higashiyama",
-          "kids": false
-        },
-        {
           "n": "Al atardecer, refrescarse los pies en la orilla del río Kamo (Sanjo/Shijo)",
           "a": "Kamogawa",
           "h": "atardecer",
@@ -435,26 +419,6 @@
         {
           "n": "Alternativa de cena/paseo: Kiyamachi-dōri (calle del canal con farolillos)",
           "a": "Kiyamachi",
-          "kids": true
-        },
-        {
-          "n": "Alternativa de otra mañana (Higashiyama norte): pasear el Paseo del Filósofo, un sendero tranquilo junto a un canal con cerezos, parando en el templo Honen-in (puerta de paja con musgo y túmulos de arena rastrillada)",
-          "a": "Higashiyama norte",
-          "kids": false
-        },
-        {
-          "n": "Alternativa: Nanzen-ji, con su gran puerta Sanmon y el acueducto de ladrillo de época Meiji; y el subtemplo Tenju-an (jardín de musgo y estanque de koi, poco masificado)",
-          "a": "Higashiyama norte",
-          "kids": false
-        },
-        {
-          "n": "Alternativa: ver el Heian-jingū (enorme torii naranja y jardín)",
-          "a": "Okazaki",
-          "kids": true
-        },
-        {
-          "n": "Alternativa: pedir la fortuna con un ema de conejo en el Okazaki-jinja (el 'santuario de los conejos')",
-          "a": "Okazaki",
           "kids": true
         }
       ],
@@ -481,21 +445,6 @@
           "lng": 135.76211
         },
         {
-          "n": "Templo Kiyomizu-dera",
-          "lat": 34.9949,
-          "lng": 135.785
-        },
-        {
-          "n": "Ninenzaka y Sannenzaka (cuestas tradicionales)",
-          "lat": 34.9984,
-          "lng": 135.78084
-        },
-        {
-          "n": "Templo Kodai-ji (y paseo de bambu)",
-          "lat": 35.00077,
-          "lng": 135.78127
-        },
-        {
           "n": "Río Kamo - orillas de Sanjo/Shijo (refresco al atardecer)",
           "lat": 35.00904,
           "lng": 135.77172
@@ -519,36 +468,103 @@
           "n": "Kiyamachi-dōri (calle junto al canal)",
           "lat": 35.00085,
           "lng": 135.76927
+        }
+      ],
+      "opciones": [
+        {
+          "titulo": "Opción A · Higashiyama sur (a pie: cuestas y templos)",
+          "items": [
+            {
+              "n": "A última hora de la tarde, subir a Kiyomizu-dera antes de que cierre (menos calor y menos gentío)",
+              "a": "Higashiyama",
+              "h": "~16:30",
+              "kids": true
+            },
+            {
+              "n": "Bajar por las cuestas de Sannenzaka y Ninenzaka (tiendas y ambiente tradicional)",
+              "a": "Higashiyama",
+              "kids": true
+            },
+            {
+              "n": "Ver el jardín del templo Kōdai-ji de camino hacia Gion",
+              "a": "Higashiyama",
+              "kids": false
+            }
+          ],
+          "pts": [
+            {
+              "n": "Templo Kiyomizu-dera",
+              "lat": 34.9949,
+              "lng": 135.785
+            },
+            {
+              "n": "Ninenzaka y Sannenzaka (cuestas tradicionales)",
+              "lat": 34.9984,
+              "lng": 135.78084
+            },
+            {
+              "n": "Templo Kodai-ji (y paseo de bambu)",
+              "lat": 35.00077,
+              "lng": 135.78127
+            }
+          ]
         },
         {
-          "n": "Paseo del Filosofo (Tetsugaku-no-michi)",
-          "lat": 35.02662,
-          "lng": 135.79546
-        },
-        {
-          "n": "Honen-in (法然院)",
-          "lat": 35.02258,
-          "lng": 135.79515
-        },
-        {
-          "n": "Templo Nanzen-ji",
-          "lat": 35.0113,
-          "lng": 135.7943
-        },
-        {
-          "n": "Nanzen-ji Tenju-an (南禅寺 天授庵)",
-          "lat": 35.0108,
-          "lng": 135.7935
-        },
-        {
-          "n": "Santuario Heian (Heian-jingu)",
-          "lat": 35.01607,
-          "lng": 135.7829
-        },
-        {
-          "n": "Okazaki-jinja (岡崎神社, santuario de los conejos)",
-          "lat": 35.01733,
-          "lng": 135.78893
+          "titulo": "Opción B · Higashiyama norte (🚲 apto para bici)",
+          "items": [
+            {
+              "n": "Recorrer (andando o en bici) el Paseo del Filósofo, sendero junto a un canal con cerezos, parando en el templo Honen-in (puerta de paja con musgo y arena rastrillada)",
+              "a": "Higashiyama norte",
+              "kids": false
+            },
+            {
+              "n": "Nanzen-ji, con su gran puerta Sanmon y el acueducto de ladrillo de época Meiji; y el subtemplo Tenju-an (jardín de musgo y estanque de koi, poco masificado)",
+              "a": "Higashiyama norte",
+              "kids": false
+            },
+            {
+              "n": "Ver el Heian-jingū (enorme torii naranja y jardín)",
+              "a": "Okazaki",
+              "kids": true
+            },
+            {
+              "n": "Pedir la fortuna con un ema de conejo en el Okazaki-jinja (el 'santuario de los conejos')",
+              "a": "Okazaki",
+              "kids": true
+            }
+          ],
+          "pts": [
+            {
+              "n": "Paseo del Filosofo (Tetsugaku-no-michi)",
+              "lat": 35.02662,
+              "lng": 135.79546
+            },
+            {
+              "n": "Honen-in (法然院)",
+              "lat": 35.02258,
+              "lng": 135.79515
+            },
+            {
+              "n": "Templo Nanzen-ji",
+              "lat": 35.0113,
+              "lng": 135.7943
+            },
+            {
+              "n": "Nanzen-ji Tenju-an (南禅寺 天授庵)",
+              "lat": 35.0108,
+              "lng": 135.7935
+            },
+            {
+              "n": "Santuario Heian (Heian-jingu)",
+              "lat": 35.01607,
+              "lng": 135.7829
+            },
+            {
+              "n": "Okazaki-jinja (岡崎神社, santuario de los conejos)",
+              "lat": 35.01733,
+              "lng": 135.78893
+            }
+          ]
         }
       ]
     },
