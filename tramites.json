@@ -29,12 +29,8 @@
         },
         {
           "id": "vjw_reg",
-          "t": "Visit Japan Web: crear cuenta y añadir a los 4 viajeros",
-          "nota": "https://www.vjw.digital.go.jp/"
-        },
-        {
-          "id": "vjw_datos",
-          "t": "Visit Japan Web: rellenar inmigración/aduanas y guardar el QR"
+          "t": "Visit Japan Web: crear cuenta, añadir a los 4 viajeros y rellenar inmigración/aduanas",
+          "nota": "https://www.vjw.digital.go.jp/ · guardar el QR para enseñar a la llegada."
         },
         {
           "id": "entradas",
