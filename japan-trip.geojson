@@ -178,8 +178,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          135.7958,
-          35.0225
+          135.79546,
+          35.02662
         ]
       },
       "properties": {
@@ -188,9 +188,9 @@
         "city": "Kioto",
         "area": "Higashiyama",
         "station": "Sin estacion cercana; bus urbano (parada Ginkakuji-michi) o Keage (linea Tozai, metro) + paseo -- verificar",
-        "notes": "Sendero peatonal de piedra junto a un canal, bordeado de cerezos (espectacular en sakura y en otono). Va aprox. desde Ginkaku-ji (Pabellon de Plata) hacia la zona de Nanzen-ji. Coordenadas aproximadas (tramo central del paseo).",
+        "notes": "Sendero peatonal de piedra junto a un canal, bordeado de cerezos (espectacular en sakura y en otono). Va aprox. desde Ginkaku-ji (Pabellon de Plata) hacia la zona de Nanzen-ji. Coordenadas exactas (Google Maps).",
         "hours": null,
-        "url": null,
+        "url": "https://maps.app.goo.gl/mNxYxp9VtqCqG4QF7",
         "priority": "media",
         "day": null,
         "marker-color": "#1abc9c",
