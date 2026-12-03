@@ -114,40 +114,57 @@
       },
       "items": [
         {
-          "n": "Subir al atardecer al Umeda Sky Building (común a las dos opciones)",
-          "a": "Umeda",
-          "h": "09:30–22:30",
+          "n": "Comer onigiri en Onigiri Gorichan (Nakazakichō)",
+          "a": "Nakazakichō",
           "kids": true
         },
         {
-          "n": "Comer onigiri en Onigiri Gorichan (Nakazakichō)",
-          "a": "Nakazakichō",
+          "n": "Merendar takoyaki en Hanadako (Umeda)",
+          "a": "Umeda",
+          "kids": true
+        },
+        {
+          "n": "Subir al atardecer al Umeda Sky Building (común a las dos opciones)",
+          "a": "Umeda",
+          "h": "atardecer",
           "kids": true
         }
       ],
       "mediodia": "Opción A (norte): el Cup Noodles Museum (❄️) es buen refugio a mediodía y la montaña de Minoo/Katsuō-ji va más fresca. Opción B (centro): refugio en Daimaru (❄️, Nintendo/Pokémon) y agua en Grand Green/Grand Front u Ogimachi. El Umeda Sky, al atardecer (común).",
-      "pts": [],
+      "pts": [
+        {
+          "n": "Umeda Sky Building (Floating Garden)",
+          "lat": 34.7052,
+          "lng": 135.4897
+        },
+        {
+          "n": "Hanadako (takoyaki) - Umeda",
+          "lat": 34.70316,
+          "lng": 135.49798
+        },
+        {
+          "n": "Onigiri en Nakazakichō (Onigiri Gorichan)",
+          "lat": 34.70712,
+          "lng": 135.50588
+        }
+      ],
       "opciones": [
         {
-          "titulo": "Opción A · Norte fresco",
+          "titulo": "Opción A · Excursión al norte (fresco)",
           "items": [
             {
               "n": "Hacer tu bote de fideos en el Cup Noodles Museum (Ikeda, ❄️)",
               "a": "Ikeda",
-              "h": "09:30–16:30 (abre lunes)",
               "kids": true
             },
             {
               "n": "Ver los miles de darumas del templo Katsuō-ji",
-              "a": "Minoo"
+              "a": "Minoo",
+              "kids": true
             },
             {
               "n": "Pasear hasta la cascada de Minoo",
-              "a": "Minoo"
-            },
-            {
-              "n": "Pasear y comer por Tenjinbashi-suji, la galería comercial cubierta más larga de Japón (~2,6 km, muy local)",
-              "a": "Tenma/Minamimorimachi",
+              "a": "Minoo",
               "kids": true
             }
           ],
@@ -166,22 +183,34 @@
               "n": "Cascada de Minoo (Minoo Falls)",
               "lat": 34.85376,
               "lng": 135.47185
+            }
+          ]
+        },
+        {
+          "titulo": "Opción B · Osaka ciudad + agua",
+          "items": [
+            {
+              "n": "Ver el exterior del Castillo de Osaka",
+              "a": "Osaka-jō",
+              "kids": true
             },
             {
-              "n": "Umeda Sky Building (Floating Garden)",
-              "lat": 34.7052,
-              "lng": 135.4897
+              "n": "Refrescarse en el agua urbana de Grand Green / Grand Front (Umekita) o en el arroyo de verano del Parque Ogimachi",
+              "a": "Umekita/Ogimachi",
+              "kids": true
             },
             {
-              "n": "Hanadako (takoyaki) - Umeda",
-              "lat": 34.70316,
-              "lng": 135.49798
+              "n": "Comer y pasear por Tenjinbashi-suji, la galería cubierta más larga de Japón (alternativa local a Shinsaibashi-suji)",
+              "a": "Tenjinbashi-suji",
+              "kids": true
             },
             {
-              "n": "Onigiri en Nakazakichō (Onigiri Gorichan)",
-              "lat": 34.70712,
-              "lng": 135.50588
-            },
+              "n": "Nintendo y Pokémon en Daimaru Shinsaibashi (❄️) y comer en Dōtonbori (okonomiyaki en Chibo, udon en Dōtonbori Imai)",
+              "a": "Shinsaibashi/Dōtonbori",
+              "kids": true
+            }
+          ],
+          "pts": [
             {
               "n": "Grand Green Osaka (fuentes/agua, Umekita)",
               "lat": 34.70431,
@@ -201,33 +230,7 @@
               "n": "Tenjinbashisuji Shopping Street",
               "lat": 34.70088,
               "lng": 135.51163
-            }
-          ]
-        },
-        {
-          "titulo": "Opción B · Osaka centro",
-          "items": [
-            {
-              "n": "Ver el exterior del Castillo de Osaka",
-              "a": "Chūō-ku"
             },
-            {
-              "n": "Nintendo y Pokémon en Daimaru Shinsaibashi (❄️)",
-              "a": "Shinsaibashi",
-              "kids": true
-            },
-            {
-              "n": "Comer en la zona: depachika y restaurantes del propio Daimaru, o a 5 min en Dōtonbori (okonomiyaki en Chibo, udon en Dōtonbori Imai)",
-              "a": "Shinsaibashi/Dōtonbori",
-              "kids": true
-            },
-            {
-              "n": "Alternativa para comer: en vez de Shinsaibashi-suji, ir a la Tenjinbashi-suji Shopping Street — la galería cubierta más larga de Japón (~2,6 km), muy local y con mucha comida",
-              "a": "Tenjinbashi-suji / Minamimorimachi",
-              "kids": true
-            }
-          ],
-          "pts": [
             {
               "n": "Castillo de Osaka",
               "lat": 34.68726,
@@ -247,11 +250,6 @@
               "n": "Dotonbori Imai (kitsune udon)",
               "lat": 34.66856,
               "lng": 135.50271
-            },
-            {
-              "n": "Tenjinbashisuji Shopping Street",
-              "lat": 34.70088,
-              "lng": 135.51163
             }
           ]
         }
@@ -338,7 +336,7 @@
           "a": "Nara"
         },
         {
-          "n": "🚄 Nara → Kioto por la tarde (Kintetsu); enviar las maletas (takkyubin) Osaka→Kioto para ir ligeros",
+          "n": "🚉 Al llegar a Nara, guardar las maletas en una taquilla de la estación (coin locker) para moverse ligeros; recogerlas por la tarde e ir en tren a Kioto (Kintetsu) y check-in en FUUTEI",
           "h": "tarde"
         }
       ],
@@ -370,7 +368,7 @@
       "d": 6,
       "fecha": "vie 16 jul",
       "ciudad": "Kioto",
-      "titulo": "Higashiyama: sur a pie (Kiyomizu) o norte en bici",
+      "titulo": "Higashiyama sur: Kiyomizu-dera a última hora y cena en Pontocho",
       "alojamiento": {
         "nombre": "FUUTEI (ryokan japonés, Mibu)",
         "maps": "https://maps.app.goo.gl/Ko6XXiFtrykyu2ML7",
@@ -398,6 +396,22 @@
           "a": "Karasuma-Oike",
           "h": "13–16 h",
           "kids": true
+        },
+        {
+          "n": "A última hora de la tarde, subir a Kiyomizu-dera antes de que cierre (menos calor y menos gentío)",
+          "a": "Higashiyama",
+          "h": "~16:30",
+          "kids": true
+        },
+        {
+          "n": "Bajar por las cuestas de Sannenzaka y Ninenzaka (tiendas y ambiente tradicional)",
+          "a": "Higashiyama",
+          "kids": true
+        },
+        {
+          "n": "Ver el jardín del templo Kōdai-ji de camino hacia Gion",
+          "a": "Higashiyama",
+          "kids": false
         },
         {
           "n": "Al atardecer, refrescarse los pies en la orilla del río Kamo (Sanjo/Shijo)",
@@ -445,6 +459,21 @@
           "lng": 135.76211
         },
         {
+          "n": "Templo Kiyomizu-dera",
+          "lat": 34.9949,
+          "lng": 135.785
+        },
+        {
+          "n": "Ninenzaka y Sannenzaka (cuestas tradicionales)",
+          "lat": 34.9984,
+          "lng": 135.78084
+        },
+        {
+          "n": "Templo Kodai-ji (y paseo de bambu)",
+          "lat": 35.00077,
+          "lng": 135.78127
+        },
+        {
           "n": "Río Kamo - orillas de Sanjo/Shijo (refresco al atardecer)",
           "lat": 35.00904,
           "lng": 135.77172
@@ -470,103 +499,7 @@
           "lng": 135.76927
         }
       ],
-      "opciones": [
-        {
-          "titulo": "Opción A · Higashiyama sur (a pie: cuestas y templos)",
-          "items": [
-            {
-              "n": "A última hora de la tarde, subir a Kiyomizu-dera antes de que cierre (menos calor y menos gentío)",
-              "a": "Higashiyama",
-              "h": "~16:30",
-              "kids": true
-            },
-            {
-              "n": "Bajar por las cuestas de Sannenzaka y Ninenzaka (tiendas y ambiente tradicional)",
-              "a": "Higashiyama",
-              "kids": true
-            },
-            {
-              "n": "Ver el jardín del templo Kōdai-ji de camino hacia Gion",
-              "a": "Higashiyama",
-              "kids": false
-            }
-          ],
-          "pts": [
-            {
-              "n": "Templo Kiyomizu-dera",
-              "lat": 34.9949,
-              "lng": 135.785
-            },
-            {
-              "n": "Ninenzaka y Sannenzaka (cuestas tradicionales)",
-              "lat": 34.9984,
-              "lng": 135.78084
-            },
-            {
-              "n": "Templo Kodai-ji (y paseo de bambu)",
-              "lat": 35.00077,
-              "lng": 135.78127
-            }
-          ]
-        },
-        {
-          "titulo": "Opción B · Higashiyama norte (🚲 apto para bici)",
-          "items": [
-            {
-              "n": "Recorrer (andando o en bici) el Paseo del Filósofo, sendero junto a un canal con cerezos, parando en el templo Honen-in (puerta de paja con musgo y arena rastrillada)",
-              "a": "Higashiyama norte",
-              "kids": false
-            },
-            {
-              "n": "Nanzen-ji, con su gran puerta Sanmon y el acueducto de ladrillo de época Meiji; y el subtemplo Tenju-an (jardín de musgo y estanque de koi, poco masificado)",
-              "a": "Higashiyama norte",
-              "kids": false
-            },
-            {
-              "n": "Ver el Heian-jingū (enorme torii naranja y jardín)",
-              "a": "Okazaki",
-              "kids": true
-            },
-            {
-              "n": "Pedir la fortuna con un ema de conejo en el Okazaki-jinja (el 'santuario de los conejos')",
-              "a": "Okazaki",
-              "kids": true
-            }
-          ],
-          "pts": [
-            {
-              "n": "Paseo del Filosofo (Tetsugaku-no-michi)",
-              "lat": 35.02662,
-              "lng": 135.79546
-            },
-            {
-              "n": "Honen-in (法然院)",
-              "lat": 35.02258,
-              "lng": 135.79515
-            },
-            {
-              "n": "Templo Nanzen-ji",
-              "lat": 35.0113,
-              "lng": 135.7943
-            },
-            {
-              "n": "Nanzen-ji Tenju-an (南禅寺 天授庵)",
-              "lat": 35.0108,
-              "lng": 135.7935
-            },
-            {
-              "n": "Santuario Heian (Heian-jingu)",
-              "lat": 35.01607,
-              "lng": 135.7829
-            },
-            {
-              "n": "Okazaki-jinja (岡崎神社, santuario de los conejos)",
-              "lat": 35.01733,
-              "lng": 135.78893
-            }
-          ]
-        }
-      ]
+      "opciones": []
     },
     {
       "d": 7,
@@ -650,92 +583,70 @@
       "d": 8,
       "fecha": "dom 18 jul",
       "ciudad": "Kioto",
-      "titulo": "Oeste por el tranvía Randen · o escapada fresca a Kibune",
+      "titulo": "Higashiyama norte (bici) · o escapada fresca a Kibune",
       "alojamiento": {
         "nombre": "FUUTEI (ryokan japonés, Mibu)",
         "maps": "https://maps.app.goo.gl/Ko6XXiFtrykyu2ML7",
         "horario": ""
       },
       "items": [],
-      "mediodia": "Si aprieta el calor, mejor la OPCIÓN B (Kibune/Kurama: montaña, río, sombra y onsen). En la OPCIÓN A (oeste), los templos a primera hora y, a mediodía, refresco en el río Katsura (pies al agua) y el ashiyu de la estación Randen.",
+      "mediodia": "Calor a mediodía: en la Opción A (Higashiyama norte) alterna templos con sombra y descansos; en la Opción B (Kibune/Kurama) se está fresco en la montaña, junto al río.",
       "pts": [],
       "opciones": [
         {
-          "titulo": "Opción A · Oeste (tranvía Randen)",
+          "titulo": "Opción A · Higashiyama norte (🚲 apto para bici)",
           "items": [
             {
-              "n": "Mañana: bambú tranquilo en Arashiyama/Sagano (Jizō-in o Giō-ji), con refresco en el río Katsura (pies al agua o barca) y el ashiyu de la estación Randen",
-              "a": "Arashiyama/Sagano"
+              "n": "Recorrer (andando o en bici) el Paseo del Filósofo, sendero junto a un canal con cerezos, parando en el templo Honen-in (puerta de paja con musgo y arena rastrillada)",
+              "a": "Higashiyama norte",
+              "kids": false
             },
             {
-              "n": "Sagano con curiosidades: Adashino Nenbutsu-ji (miles de budas de piedra) y Otagi Nenbutsu-ji (1.200 rakan con caras divertidas), el jardín y bambú de Tenryū-ji y la villa-jardín Okōchi-Sansō",
-              "a": "Sagano",
+              "n": "Nanzen-ji, con su gran puerta Sanmon y el acueducto de ladrillo de época Meiji; y el subtemplo Tenju-an (jardín de musgo y estanque de koi, poco masificado)",
+              "a": "Higashiyama norte",
+              "kids": false
+            },
+            {
+              "n": "Ver el Heian-jingū (enorme torii naranja y jardín)",
+              "a": "Okazaki",
               "kids": true
             },
             {
-              "n": "Tarde: tranvía Randen a Kitano → Kinkaku-ji y el barrio de geishas de Kamishichiken",
-              "a": "Kitano (NO)"
-            },
-            {
-              "n": "Bambú aún más vacío (opcional): Take-no-michi, en Muko",
-              "a": "Muko"
+              "n": "Pedir la fortuna con un ema de conejo en el Okazaki-jinja (el 'santuario de los conejos')",
+              "a": "Okazaki",
+              "kids": true
             }
           ],
           "pts": [
             {
-              "n": "Kinkaku-ji (Pabellon Dorado)",
-              "lat": 35.0394,
-              "lng": 135.7292
+              "n": "Paseo del Filosofo (Tetsugaku-no-michi)",
+              "lat": 35.02662,
+              "lng": 135.79546
             },
             {
-              "n": "Giou-ji (templo del musgo y bambu)",
-              "lat": 35.0235,
-              "lng": 135.6675
+              "n": "Honen-in (法然院)",
+              "lat": 35.02258,
+              "lng": 135.79515
             },
             {
-              "n": "Jizo-in (竹の寺, templo de bambú)",
-              "lat": 34.99069,
-              "lng": 135.68622
+              "n": "Templo Nanzen-ji",
+              "lat": 35.0113,
+              "lng": 135.7943
             },
             {
-              "n": "Take-no-michi (竹の径, sendero de bambú)",
-              "lat": 34.96225,
-              "lng": 135.69161
+              "n": "Nanzen-ji Tenju-an (南禅寺 天授庵)",
+              "lat": 35.0108,
+              "lng": 135.7935
             },
             {
-              "n": "Kamishichiken (barrio de geishas)",
-              "lat": 35.03062,
-              "lng": 135.73726
+              "n": "Santuario Heian (Heian-jingu)",
+              "lat": 35.01607,
+              "lng": 135.7829
             },
             {
-              "n": "Río Katsura - orilla del Togetsukyo (pies al agua + barcas)",
-              "lat": 35.01287,
-              "lng": 135.67776
-            },
-            {
-              "n": "Ashiyu estación Randen Arashiyama (baño de pies)",
-              "lat": 35.00985,
-              "lng": 135.67785
-            },
-            {
-              "n": "Adashino Nenbutsu-ji (化野念仏寺)",
-              "lat": 35.02692,
-              "lng": 135.66463
-            },
-            {
-              "n": "Otagi Nenbutsu-ji (愛宕念仏寺)",
-              "lat": 35.03116,
-              "lng": 135.66123
-            },
-            {
-              "n": "Tenryu-ji (templo y bambu)",
-              "lat": 35.0159,
-              "lng": 135.6737
-            },
-            {
-              "n": "Okochi-Sanso (大河内山荘庭園)",
-              "lat": 35.01663,
-              "lng": 135.66959
+              "n": "Okazaki-jinja (岡崎神社, santuario de los conejos)",
+              "lat": 35.01733,
+              "lng": 135.78893
             }
           ]
         },

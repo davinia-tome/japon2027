@@ -651,6 +651,26 @@
         }
       }
 
+      function legInfo(aLat, aLng, bLat, bLng) {
+        const R = 6371, toR = x => x * Math.PI / 180;
+        const dLat = toR(bLat - aLat), dLng = toR(bLng - aLng);
+        const hv = Math.sin(dLat / 2) ** 2 + Math.cos(toR(aLat)) * Math.cos(toR(bLat)) * Math.sin(dLng / 2) ** 2;
+        const km = 2 * R * Math.asin(Math.sqrt(hv)) * 1.3; // factor de recorrido real sobre la línea recta
+        if (km < 1.2) { const min = Math.max(2, Math.round(km / 4.8 * 60)); return `🚶 ~${min} min`; }
+        const min = Math.round(km / 20 * 60) + 7; // transporte ~20 km/h efectivo + esperas
+        return `🚆 ~${min} min aprox.`;
+      }
+      function alojLL(a) {
+        if (!a) return null;
+        const nombre = (typeof a === 'string') ? a : (a.nombre || '');
+        if (typeof a === 'object' && a.maps) { const m = a.maps.match(/query=(-?[0-9.]+),(-?[0-9.]+)/); if (m) return { lat: parseFloat(m[1]), lng: parseFloat(m[2]), nombre: nombre || 'alojamiento' }; }
+        const key = (nombre.split('(')[0].trim().split(/\s+/)[0] || '').toLowerCase();
+        if (key && window.FE) {
+          for (const k in window.FE) { const fe = window.FE[k]; if (fe.props && fe.props.category === 'alojamiento' && k.toLowerCase().includes(key) && fe.lat != null) return { lat: fe.lat, lng: fe.lng, nombre: nombre || k }; }
+        }
+        return null;
+      }
+
       function renderItinerary(data) {
         const meta = document.getElementById('itin-meta');
         if (meta) meta.innerHTML = `✈️ ${data.vuelo || ''}<br><span class="text-slate-400">${data.nota || ''}</span><br><span class="text-slate-400">👍🧒 = actividad que suele gustar a los niños · toca un punto (ⓘ) para ver su ficha</span><br><span class="text-slate-400 text-[11px]">⛩️ santuario · 🛕 templo · 🏯 castillo · 🍜 comida · 🏮 calle/mercado · 🛍️ tienda · 🌳 parque · 🔭 mirador · 🏛️ museo · 🎡 actividad · 🏊 agua</span>`;
@@ -668,14 +688,24 @@
         };
         const days = data.dias || [];
         const MAPSPECS = [];
-        const mlHtml = (mapId, pts, col) => {
+        const mlHtml = (mapId, pts, col, aloj) => {
           if (!pts || !pts.length) return '';
-          MAPSPECS.push({ id: mapId, pts, col });
-          const legend = pts.map((p, i) => `<li><button type="button" class="pt-toggle" data-name="${encodeURIComponent(p.n)}" data-col="${col}" data-det="det-${mapId}-${i}" style="width:100%;text-align:left;display:flex;align-items:flex-start;gap:6px;background:none;border:none;cursor:pointer;padding:2px 0"><span style="flex:0 0 auto;background:${col};color:#fff;width:15px;height:15px;border-radius:50%;display:inline-flex;align-items:center;justify-content:center;font-size:9px;font-weight:700;margin-top:1px">${i + 1}</span><span class="text-[11px] text-slate-600" style="flex:1 1 auto">${p.n}</span><span style="flex:0 0 auto;font-size:12px" title="tipo">${ptIcon(p.n)}</span><span class="text-[10px] text-slate-400" style="flex:0 0 auto">ⓘ</span></button><div class="pt-detail" id="det-${mapId}-${i}" style="display:none;margin:2px 0 6px 21px"></div></li>`).join('');
-          return `<div id="${mapId}" style="height:180px;border-radius:0.75rem;overflow:hidden;z-index:0"></div><ol class="mt-2 space-y-1">${legend}</ol>`;
+          MAPSPECS.push({ id: mapId, pts, col, aloj });
+          const leg = (a, b) => `<li style="list-style:none;margin:0 0 0 7px" class="text-[10px] text-slate-400">↳ ${legInfo(a.lat, a.lng, b.lat, b.lng)}</li>`;
+          const node = txt => `<li style="list-style:none" class="text-[11px] font-bold"><span style="color:${col}">🛏️ ${txt}</span></li>`;
+          let h = '';
+          if (aloj) h += node('Salida del alojamiento');
+          pts.forEach((p, i) => {
+            const prev = i === 0 ? aloj : pts[i - 1];
+            if (prev) h += leg(prev, p);
+            h += `<li><button type="button" class="pt-toggle" data-name="${encodeURIComponent(p.n)}" data-col="${col}" data-det="det-${mapId}-${i}" style="width:100%;text-align:left;display:flex;align-items:flex-start;gap:6px;background:none;border:none;cursor:pointer;padding:2px 0"><span style="flex:0 0 auto;background:${col};color:#fff;width:15px;height:15px;border-radius:50%;display:inline-flex;align-items:center;justify-content:center;font-size:9px;font-weight:700;margin-top:1px">${i + 1}</span><span class="text-[11px] text-slate-600" style="flex:1 1 auto">${p.n}</span><span style="flex:0 0 auto;font-size:12px" title="tipo">${ptIcon(p.n)}</span><span class="text-[10px] text-slate-400" style="flex:0 0 auto">ⓘ</span></button><div class="pt-detail" id="det-${mapId}-${i}" style="display:none;margin:2px 0 6px 21px"></div></li>`;
+          });
+          if (aloj) { h += leg(pts[pts.length - 1], aloj); h += node('Vuelta al alojamiento'); }
+          return `<div id="${mapId}" style="height:180px;border-radius:0.75rem;overflow:hidden;z-index:0"></div><ol class="mt-2 space-y-1">${h}</ol>`;
         };
         el.innerHTML = days.map(day => {
           const col = cityColor(day.ciudad);
+          const aloj = alojLL(day.alojamiento);
           const liItems = arr => (arr || []).map(it => `
             <li class="text-xs text-slate-600 leading-relaxed">
               • <b>${it.n}</b>${it.kids ? ' <span title="A los niños les encanta" style="white-space:nowrap">👍🧒</span>' : ''}${it.a ? ` <span class="text-slate-400">· ${it.a}</span>` : ''}${it.h ? ` <span class="text-rose-500">· 🕒 ${it.h}</span>` : ''}
@@ -684,10 +714,10 @@
           const items = liItems(day.items);
           let mapsSection = '';
           if (day.opciones && day.opciones.some(o => (o.pts || []).length)) {
-            mapsSection = day.opciones.map((op, oi) => `<div style="margin-top:8px"><div style="font-size:10px;font-weight:800;color:${col};margin-bottom:3px">🗺️ ${op.titulo}</div>${mlHtml('mm-' + day.d + '-' + oi, op.pts || [], col)}</div>`).join('');
-            if ((day.pts || []).length) mapsSection += `<div style="margin-top:8px"><div style="font-size:10px;font-weight:800;color:${col};margin-bottom:3px">🗺️ Común a las dos</div>${mlHtml('mm-' + day.d + '-c', day.pts, col)}</div>`;
+            mapsSection = day.opciones.map((op, oi) => `<div style="margin-top:8px"><div style="font-size:10px;font-weight:800;color:${col};margin-bottom:3px">🗺️ ${op.titulo}</div>${mlHtml('mm-' + day.d + '-' + oi, op.pts || [], col, aloj)}</div>`).join('');
+            if ((day.pts || []).length) mapsSection += `<div style="margin-top:8px"><div style="font-size:10px;font-weight:800;color:${col};margin-bottom:3px">🗺️ Común a las dos</div>${mlHtml('mm-' + day.d + '-c', day.pts, col, aloj)}</div>`;
           } else {
-            mapsSection = mlHtml('mm-' + day.d, day.pts || [], col);
+            mapsSection = mlHtml('mm-' + day.d, day.pts || [], col, aloj);
           }
           return `
             <div id="dia-${day.d}" class="section-card p-5" style="border-left:5px solid ${col};scroll-margin-top:80px">
@@ -706,22 +736,27 @@
             </div>`;
         }).join('');
 
-        // Mini-mapas (por día o por opción A/B)
+        // Mini-mapas (por día o por opción A/B) con alojamiento como inicio/fin
         MAPSPECS.forEach(spec => {
-          const pts = spec.pts, col = spec.col;
+          const pts = spec.pts, col = spec.col, aloj = spec.aloj;
           const mp = L.map(spec.id, { zoomControl: false, attributionControl: false, scrollWheelZoom: false });
           L.tileLayer('https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png', { maxZoom: 19 }).addTo(mp);
-          const latlngs = [];
+          const latlngs = [], bounds = [];
+          if (aloj) {
+            L.marker([aloj.lat, aloj.lng], { icon: L.divIcon({ className: '', iconSize: [22, 22], iconAnchor: [11, 11], html: `<div style="background:#1e293b;color:#fff;width:22px;height:22px;border-radius:50%;border:2px solid #fff;box-shadow:0 1px 3px rgba(0,0,0,.4);display:flex;align-items:center;justify-content:center;font-size:12px">🛏️</div>` }) }).bindPopup(`<b>🛏️ ${aloj.nombre}</b>`).addTo(mp);
+            latlngs.push([aloj.lat, aloj.lng]); bounds.push([aloj.lat, aloj.lng]);
+          }
           pts.forEach((p, i) => {
-            latlngs.push([p.lat, p.lng]);
+            latlngs.push([p.lat, p.lng]); bounds.push([p.lat, p.lng]);
             L.marker([p.lat, p.lng], {
               icon: L.divIcon({ className: '', iconSize: [20, 20], iconAnchor: [10, 10],
                 html: `<div style="background:${col};color:#fff;width:20px;height:20px;border-radius:50%;border:2px solid #fff;box-shadow:0 1px 3px rgba(0,0,0,.4);display:flex;align-items:center;justify-content:center;font-size:11px;font-weight:700">${i + 1}</div>` })
             }).bindPopup(`<b>${i + 1}. ${p.n}</b>`).addTo(mp);
           });
+          if (aloj) latlngs.push([aloj.lat, aloj.lng]);
           if (latlngs.length > 1) L.polyline(latlngs, { color: col, weight: 2, opacity: 0.6, dashArray: '4,4' }).addTo(mp);
-          if (latlngs.length === 1) mp.setView(latlngs[0], 15);
-          else mp.fitBounds(latlngs, { padding: [25, 25] });
+          if (bounds.length === 1) mp.setView(bounds[0], 15);
+          else mp.fitBounds(bounds, { padding: [25, 25] });
           setTimeout(() => mp.invalidateSize(), 200);
         });
 
