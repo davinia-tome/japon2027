@@ -4937,30 +4937,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          135.80859,
-          35.06345
-        ]
-      },
-      "properties": {
-        "name": "Ruriko-in (瑠璃光院)",
-        "category": "visita",
-        "city": "Kioto",
-        "area": "Yase (NE, montañas de Hiei)",
-        "station": "Yase-Hieizanguchi (Eizan)",
-        "notes": "Templo poco masificado y de apertura limitada (temporadas de primavera/otono): famoso por el REFLEJO del jardin sobre las mesas laqueadas. Confirmar fechas de apertura y si abre en julio. Coordenadas OSM.",
-        "hours": null,
-        "url": null,
-        "priority": "media",
-        "day": null,
-        "marker-color": "#bc1a1a",
-        "marker-symbol": "religious-shinto"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           135.77374,
           35.00026
         ]
