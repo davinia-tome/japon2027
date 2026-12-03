@@ -210,6 +210,11 @@
               "n": "Comer en la zona: depachika y restaurantes del propio Daimaru, o a 5 min en Dōtonbori (okonomiyaki en Chibo, udon en Dōtonbori Imai)",
               "a": "Shinsaibashi/Dōtonbori",
               "kids": true
+            },
+            {
+              "n": "Alternativa para comer: en vez de Shinsaibashi-suji, ir a la Tenjinbashi-suji Shopping Street — la galería cubierta más larga de Japón (~2,6 km), muy local y con mucha comida",
+              "a": "Tenjinbashi-suji / Minamimorimachi",
+              "kids": true
             }
           ],
           "pts": [
@@ -232,6 +237,11 @@
               "n": "Dotonbori Imai (kitsune udon)",
               "lat": 34.66856,
               "lng": 135.50271
+            },
+            {
+              "n": "Tenjinbashisuji Shopping Street",
+              "lat": 34.70088,
+              "lng": 135.51163
             }
           ]
         }
