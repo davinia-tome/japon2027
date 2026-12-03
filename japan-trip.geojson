@@ -6926,6 +6926,30 @@
         "marker-color": "#3498db",
         "marker-symbol": "shop"
       }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          135.73726,
+          35.03062
+        ]
+      },
+      "properties": {
+        "name": "Kamishichiken (barrio de geishas)",
+        "category": "visita",
+        "city": "Kioto",
+        "area": "Kamigyō-ku (junto al santuario Kitano Tenmangū), NO de Kioto",
+        "station": "Kitano-Hakubaicho (Randen) / bus",
+        "notes": "El distrito de geishas (hanamachi) MAS ANTIGUO de Kioto y mucho MENOS MASIFICADO que Gion: callejuelas tradicionales de casas de te (ochaya) junto al santuario Kitano Tenmangu. Alternativa tranquila para ver el ambiente de geiko/maiko sin las multitudes de Gion. (Respetar: no acosar a las geishas; fotos con discrecion.) Coordenadas exactas (Google Maps).",
+        "hours": null,
+        "url": "https://maps.app.goo.gl/B6rf6SWdbikANJDM6",
+        "priority": "media",
+        "day": null,
+        "marker-color": "#1abc9c",
+        "marker-symbol": "attraction"
+      }
     }
   ]
 }
