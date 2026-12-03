@@ -664,8 +664,8 @@
         },
         {
           "n": "Louis Stage Iriya (alojamiento Tokio - RESERVADO)",
-          "lat": 35.72071,
-          "lng": 139.78458
+          "lat": 35.71979,
+          "lng": 139.78936
         },
         {
           "n": "Animate Ikebukuro (tienda insignia)",
@@ -728,6 +728,11 @@
         },
         {
           "n": "Por la noche (a un paso del alojamiento): Senso-ji iluminado, mucho más tranquilo que de día",
+          "a": "Asakusa",
+          "kids": true
+        },
+        {
+          "n": "Helado de mandarina en I'm mikan (Asakusa, a ~10 min del alojamiento)",
           "a": "Asakusa",
           "kids": true
         }
@@ -803,6 +808,11 @@
           "n": "Parque Sumida (Shinsui Terrace, chorros + Skytree)",
           "lat": 35.71551,
           "lng": 139.80314
+        },
+        {
+          "n": "I'm mikan (heladería de mandarina)",
+          "lat": 35.71509,
+          "lng": 139.79184
         }
       ]
     },

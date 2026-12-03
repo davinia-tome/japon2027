@@ -3169,8 +3169,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          139.78458,
-          35.72071
+          139.78936,
+          35.71979
         ]
       },
       "properties": {
@@ -3179,9 +3179,9 @@
         "city": "Tokio",
         "area": "Iriya, Taito-ku (NE, cerca de Ueno/Asakusa)",
         "station": "Iriya (linea Hibiya, metro); cerca de Uguisudani (JR Yamanote) y Ueno",
-        "notes": "RESERVA (Booking), 2 adultos + 2 ninos. Precio: 1262 EUR. Fechas CONFIRMADAS: 23 jul -> 1 ago (9 noches). En Iriya (Taito-ku), NORESTE de Tokio. UBICACION: EXCELENTE para Asakusa, Ueno/Ameyoko, Yanaka, Kappabashi, Katsushika/Yotsugi y sobre todo el Sumidagawa Hanabi (rio Sumida, al lado); acceso general por Hibiya + Yamanote (Uguisudani/Ueno). Mas lejos del oeste (Shibuya/Harajuku/Setagaya) y de Kawagoe (via Ueno/Ikebukuro). Coordenadas APROXIMADAS (zona Iriya); confirmar direccion exacta. URL: https://www.booking.com/hotel/jp/yi-you-louis-stage-iriya.es.html",
+        "notes": "RESERVA (Booking), 2 adultos + 2 ninos. Precio: 1262 EUR. Fechas CONFIRMADAS: 23 jul -> 1 ago (9 noches). En Iriya (Taito-ku), NORESTE de Tokio. UBICACION: EXCELENTE para Asakusa, Ueno/Ameyoko, Yanaka, Kappabashi, Katsushika/Yotsugi y sobre todo el Sumidagawa Hanabi (rio Sumida, al lado); acceso general por Hibiya + Yamanote (Uguisudani/Ueno). Mas lejos del oeste (Shibuya/Harajuku/Setagaya) y de Kawagoe (via Ueno/Ikebukuro). Coordenadas exactas (Google Maps).",
         "hours": null,
-        "url": "https://www.booking.com/hotel/jp/yi-you-louis-stage-iriya.es.html",
+        "url": "https://maps.app.goo.gl/eusKXT9zxKdyH7q79",
         "priority": "alta",
         "day": null,
         "marker-color": "#9b59b6",
@@ -7120,7 +7120,7 @@
         "name": "I'm mikan (heladería de mandarina)",
         "category": "restaurante",
         "city": "Tokio",
-        "area": "",
+        "area": "Asakusa (a ~10 min a pie del alojamiento de Iriya)",
         "station": null,
         "notes": "Heladeria especializada en MANDARINA (mikan): helados/sorbetes de mandarina japonesa. Dulce y refrescante, planazo para los ninos con el calor. Coordenadas exactas (Google Maps).",
         "hours": null,
