@@ -659,7 +659,10 @@
                 <span class="text-[11px] font-bold px-2 py-0.5 rounded-full text-white" style="background:${col}">${day.ciudad}</span>
               </div>
               <h4 class="font-black text-slate-800 leading-snug mb-1">${day.titulo}</h4>
-              ${day.alojamiento && day.alojamiento !== '—' ? `<div class="text-[11px] text-slate-500 mb-2">🛏️ ${day.alojamiento}</div>` : ''}
+              ${(() => { const a = day.alojamiento; if (!a || a === '—') return '';
+                  if (typeof a === 'string') return `<div class="text-[11px] text-slate-500 mb-2">🛏️ ${a}</div>`;
+                  return `<div class="text-[11px] text-slate-500 mb-2">🛏️ <a href="${a.maps}" target="_blank" rel="noopener" class="text-rose-600 hover:underline font-semibold">${a.nombre}</a>${a.horario ? ` · <span class="text-slate-400">${a.horario}</span>` : ''}</div>`;
+                })()}
               <ul class="space-y-1 mb-3">${items}</ul>
               ${day.mediodia ? `<div style="background:#fff7ed;border:1px solid #fed7aa;border-radius:0.5rem;padding:6px 9px;margin-bottom:10px" class="text-[11px] leading-relaxed"><span style="color:#9a3412"><b>🌞 12–17 h (calor):</b> ${day.mediodia}</span></div>` : ''}
               ${hasMap ? `<div id="mm-${day.d}" style="height:180px;border-radius:0.75rem;overflow:hidden;z-index:0"></div>` : ''}

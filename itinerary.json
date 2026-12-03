@@ -8,24 +8,33 @@
       "fecha": "dom 11 jul",
       "ciudad": "Osaka",
       "titulo": "Llegada a Osaka",
-      "alojamiento": "Sanmi Tsutenkaku 502 — Ebisuchō/Shinsekai (Naniwa-ku)",
+      "alojamiento": {
+        "nombre": "Sanmi Tsutenkaku 502 (Ebisuchō/Shinsekai)",
+        "maps": "https://www.google.com/maps/search/?api=1&query=34.6556,135.50566",
+        "horario": "Check-in (hora por confirmar)"
+      },
       "items": [
         {
-          "n": "Llegada a KIX ~12:40 (11 jul) + trámites de inmigración, sacar ICOCA y 🚄 a Osaka (Nankai → Shin-Imamiya/Namba)",
+          "n": "Llegada a KIX (~12:40): inmigración, sacar las tarjetas ICOCA y tren Nankai a Osaka (Shin-Imamiya/Namba)",
           "h": "mediodía"
         },
         {
-          "n": "Comida al llegar: butaman de 551 Horai",
+          "n": "Comer butaman en 551 Horai",
           "a": "Namba",
           "kids": true
         },
         {
-          "n": "Check-in en el alojamiento (Sanmi Tsutenkaku 502, en Ebisuchō/Shinsekai) y un rato de descanso",
-          "a": "Ebisuchō / Shinsekai"
+          "n": "Check in en el alojamiento y descansar un rato",
+          "a": "Ebisuchō/Shinsekai"
         },
         {
-          "n": "Tarde-noche: paseo por Dōtonbori/Namba (neones, Glico, Don Quijote) y cena — p. ej. kushikatsu (brochetas fritas) en Shinsekai, el barrio retro de la torre Tsūtenkaku",
-          "a": "Dōtonbori / Shinsekai",
+          "n": "Pasear por Dōtonbori/Namba (neones, Glico, Don Quijote)",
+          "a": "Dōtonbori",
+          "kids": true
+        },
+        {
+          "n": "Cenar kushikatsu (brochetas fritas) en Shinsekai, junto a la torre Tsūtenkaku",
+          "a": "Shinsekai",
           "kids": true
         }
       ],
@@ -73,27 +82,43 @@
       "fecha": "lun 12 jul",
       "ciudad": "Osaka",
       "titulo": "Osaka: norte fresco (darumas) · u Osaka centro",
-      "alojamiento": "Sanmi Tsutenkaku 502",
+      "alojamiento": {
+        "nombre": "Sanmi Tsutenkaku 502 (Ebisuchō/Shinsekai)",
+        "maps": "https://www.google.com/maps/search/?api=1&query=34.6556,135.50566",
+        "horario": ""
+      },
       "items": [
         {
-          "n": "Opción A — Norte (Hankyū): Cup Noodles Museum Ikeda (haz tu bote, ❄️) + Templo Katsuō-ji (darumas) + cascada de Minoo",
-          "a": "norte (Ikeda/Minoo)",
-          "h": "Cup Noodles 09:30–16:30 (abre lunes)",
+          "n": "OPCIÓN A · Hacer tu bote de fideos en el Cup Noodles Museum (Ikeda, ❄️)",
+          "a": "Ikeda",
+          "h": "09:30–16:30 (abre lunes)",
           "kids": true
         },
         {
-          "n": "Opción B — Osaka centro: Castillo de Osaka (exterior) + Daimaru Shinsaibashi (Nintendo/Pokémon, ❄️)",
-          "a": "centro",
+          "n": "OPCIÓN A · Ver los miles de darumas del templo Katsuō-ji",
+          "a": "Minoo"
+        },
+        {
+          "n": "OPCIÓN A · Pasear hasta la cascada de Minoo",
+          "a": "Minoo"
+        },
+        {
+          "n": "OPCIÓN B · Ver el exterior del Castillo de Osaka",
+          "a": "Chūō-ku"
+        },
+        {
+          "n": "OPCIÓN B · Nintendo y Pokémon en Daimaru Shinsaibashi (❄️)",
+          "a": "Shinsaibashi",
           "kids": true
         },
         {
-          "n": "Umeda Sky Building — Floating Garden, común a ambas (atardecer)",
+          "n": "Subir al atardecer al Umeda Sky Building (común a las dos opciones)",
           "a": "Umeda",
           "h": "09:30–22:30",
           "kids": true
         },
         {
-          "n": "Comer: Onigiri Gorichan (onigiri en Nakazakichō, de camino en la zona norte)",
+          "n": "Comer onigiri en Onigiri Gorichan (Nakazakichō)",
           "a": "Nakazakichō",
           "kids": true
         }
@@ -162,12 +187,16 @@
       "fecha": "mar 13 jul",
       "ciudad": "Osaka",
       "titulo": "Universal Studios Japan 🎢 (día 1)",
-      "alojamiento": "Sanmi Tsutenkaku 502",
+      "alojamiento": {
+        "nombre": "Sanmi Tsutenkaku 502 (Ebisuchō/Shinsekai)",
+        "maps": "https://www.google.com/maps/search/?api=1&query=34.6556,135.50566",
+        "horario": ""
+      },
       "items": [
         {
-          "n": "USJ — día 1 (Super Nintendo World, Harry Potter, Minions...)",
-          "a": "Universal-City (JR Yumesaki)",
-          "h": "~08:30/09:00–21:00/22:00",
+          "n": "Día completo en Universal Studios Japan (Super Nintendo World, Harry Potter, Minions...)",
+          "a": "Universal-City",
+          "h": "~08:30–21:00",
           "kids": true
         }
       ],
@@ -185,12 +214,16 @@
       "fecha": "mié 14 jul",
       "ciudad": "Osaka",
       "titulo": "Universal Studios Japan 🎢 (día 2)",
-      "alojamiento": "Sanmi Tsutenkaku 502",
+      "alojamiento": {
+        "nombre": "Sanmi Tsutenkaku 502 (Ebisuchō/Shinsekai)",
+        "maps": "https://www.google.com/maps/search/?api=1&query=34.6556,135.50566",
+        "horario": ""
+      },
       "items": [
         {
-          "n": "USJ — día 2 (repetir favoritos y lo que quedó pendiente)",
-          "a": "Universal-City (JR Yumesaki)",
-          "h": "~08:30/09:00–21:00/22:00",
+          "n": "Segundo día en Universal Studios Japan (repetir favoritos y lo que quedó pendiente)",
+          "a": "Universal-City",
+          "h": "~08:30–21:00",
           "kids": true
         }
       ],
@@ -208,16 +241,29 @@
       "fecha": "jue 15 jul",
       "ciudad": "Nara → Kioto",
       "titulo": "Nara (ciervos) + traslado a Kioto",
-      "alojamiento": "Kioto — Mibu-Amagaike 35-53 (Nakagyō-ku)",
+      "alojamiento": {
+        "nombre": "Alojamiento Kioto (Mibu, Nakagyō-ku)",
+        "maps": "https://maps.app.goo.gl/Ko6XXiFtrykyu2ML7",
+        "horario": "Check-out Osaka (mañana) · Check-in Kioto (horas por confirmar)"
+      },
       "items": [
         {
-          "n": "Nara muy temprano: ciervos + Tōdai-ji (Gran Buda) + Kasuga Taisha",
+          "n": "Dar de comer a los ciervos en el Parque de Nara",
           "a": "Nara",
-          "h": "ir a primera hora",
+          "h": "a primera hora",
           "kids": true
         },
         {
-          "n": "🚄 Nara → Kioto por la tarde (Kintetsu). Maletas por consigna/envío (takkyubin) Osaka→Kioto para ir ligeros",
+          "n": "Ver el Gran Buda en el templo Tōdai-ji",
+          "a": "Nara",
+          "kids": true
+        },
+        {
+          "n": "Pasear por Kasuga Taisha y el barrio de Naramachi",
+          "a": "Nara"
+        },
+        {
+          "n": "🚄 Nara → Kioto por la tarde (Kintetsu); enviar las maletas (takkyubin) Osaka→Kioto para ir ligeros",
           "h": "tarde"
         }
       ],
@@ -250,43 +296,55 @@
       "fecha": "vie 16 jul",
       "ciudad": "Kioto",
       "titulo": "Fushimi al amanecer + Higashiyama al atardecer",
-      "alojamiento": "Kioto — Mibu/Nijō",
+      "alojamiento": {
+        "nombre": "Alojamiento Kioto (Mibu, Nakagyō-ku)",
+        "maps": "https://maps.app.goo.gl/Ko6XXiFtrykyu2ML7",
+        "horario": ""
+      },
       "items": [
         {
-          "n": "Fushimi Inari (amanecer) + Tōfuku-ji",
-          "a": "Fushimi (sur)",
-          "h": "Fushimi 24h",
+          "n": "Subir entre los miles de toriis de Fushimi Inari al amanecer",
+          "a": "Fushimi",
           "kids": true
         },
         {
-          "n": "❄️ Mediodía descanso",
-          "h": "mediodía"
+          "n": "Ver la gran puerta Sanmon y los jardines de Tōfuku-ji",
+          "a": "Fushimi"
         },
         {
-          "n": "Kiyomizu-dera + Ninenzaka/Sannenzaka + Kōdai-ji (atardecer)",
-          "a": "Higashiyama sur",
+          "n": "Visitar Kiyomizu-dera y bajar por las cuestas de Ninenzaka y Sannenzaka",
+          "a": "Higashiyama",
           "h": "Kiyomizu 06:00–18:30"
         },
         {
-          "n": "Cena en Pontocho (Hohei Gyoza)",
+          "n": "Ver el jardín del templo Kōdai-ji",
+          "a": "Higashiyama"
+        },
+        {
+          "n": "Refrescarse los pies en la orilla del río Kamo (Sanjo/Shijo) al atardecer",
+          "a": "centro",
+          "kids": true
+        },
+        {
+          "n": "Cenar gyozas en Hohei Gyoza (Pontocho)",
           "a": "Pontocho",
           "kids": true
         },
         {
-          "n": "Cena alternativa: Takeka (Kyo-Chūka en Gion: rollitos + cerdo agridulce, suave para niños)",
+          "n": "Alternativa de cena: Takeka (comida china suave de Kioto en Gion: rollitos y cerdo agridulce)",
           "a": "Gion"
         },
         {
-          "n": "Refugio ❄️ a mediodía: Museo Internacional del Manga (Karasuma-Oike)",
-          "a": "Nakagyō-ku"
-        },
-        {
-          "n": "Paseo/cena: Kiyamachi-dōri (canal y farolillos) — alternativa local a Pontocho",
+          "n": "Alternativa de paseo/cena: Kiyamachi-dōri (calle del canal con farolillos)",
           "a": "centro"
         },
         {
-          "n": "Comida para llevar: Daimaru Kioto depachika (Shijō)",
+          "n": "Comprar comida preparada en la depachika de Daimaru Kioto",
           "a": "Shijō"
+        },
+        {
+          "n": "Refugio de mediodía: Museo Internacional del Manga (❄️)",
+          "a": "Nakagyō-ku"
         }
       ],
       "mediodia": "A cubierto a mediodía (descanso / comida con AC); Fushimi al amanecer. Refresco al atardecer: orillas del río Kamo en Sanjo/Shijo (pies en el agua), junto a Pontocho/Gion.",
@@ -363,19 +421,32 @@
       "fecha": "sáb 17 jul",
       "ciudad": "Kioto",
       "titulo": "🏮 Gion Matsuri (gran desfile)",
-      "alojamiento": "Kioto — Mibu/Nijō",
+      "alojamiento": {
+        "nombre": "Alojamiento Kioto (Mibu, Nakagyō-ku)",
+        "maps": "https://maps.app.goo.gl/Ko6XXiFtrykyu2ML7",
+        "horario": ""
+      },
       "items": [
         {
-          "n": "Desfile Yamahoko Junko",
-          "a": "Shijō/Kawaramachi/Oike",
+          "n": "Ver el gran desfile de carrozas Yamahoko Junko del Gion Matsuri",
+          "a": "Shijō/Kawaramachi",
           "h": "desde ~09:00"
         },
         {
-          "n": "❄️ Mediodía a cubierto",
+          "n": "Comer ramen en Wajōryōmen Sugari (⭐ Tabelog 3,66)",
+          "a": "Shijō"
+        },
+        {
+          "n": "Merendar dónuts artesanales en Hitsuji Doughnuts",
+          "a": "centro",
+          "kids": true
+        },
+        {
+          "n": "Refugio de mediodía a cubierto (grandes almacenes de Shijō o Kyoto Station)",
           "h": "mediodía"
         },
         {
-          "n": "Pontocho / Kamogawa (tarde-noche, al fresco)",
+          "n": "Pasear por Pontocho y la orilla del Kamogawa al fresco (tarde-noche)",
           "a": "centro",
           "kids": true
         }
@@ -391,6 +462,16 @@
           "n": "Pontocho (callejon tradicional)",
           "lat": 35.00393,
           "lng": 135.77104
+        },
+        {
+          "n": "Wajoryomen Sugari (ramen) - Kioto",
+          "lat": 35.00427,
+          "lng": 135.7573
+        },
+        {
+          "n": "Donuts artesanales - Hitsuji Doughnuts (Kioto)",
+          "lat": 35.015,
+          "lng": 135.76494
         }
       ]
     },
@@ -399,28 +480,32 @@
       "fecha": "dom 18 jul",
       "ciudad": "Kioto",
       "titulo": "Oeste por el tranvía Randen · o escapada fresca a Kibune",
-      "alojamiento": "Kioto — Mibu/Nijō",
+      "alojamiento": {
+        "nombre": "Alojamiento Kioto (Mibu, Nakagyō-ku)",
+        "maps": "https://maps.app.goo.gl/Ko6XXiFtrykyu2ML7",
+        "horario": ""
+      },
       "items": [
         {
-          "n": "OPCIÓN A · Oeste (tranvía Randen) — Mañana: bambú tranquilo en Arashiyama/Sagano: Jizō-in (el 'templo del bambú') o Giō-ji + bambú de Adashino; refresco en el río Katsura (pies al agua o barca) y en el ashiyu (baño de pies) de la estación Randen",
-          "a": "Arashiyama / Sagano"
+          "n": "OPCIÓN A · Oeste (tranvía Randen) — Mañana: bambú tranquilo en Arashiyama/Sagano (Jizō-in o Giō-ji + bambú de Adashino), con refresco en el río Katsura (pies al agua/barca) y el ashiyu de la estación Randen",
+          "a": "Arashiyama/Sagano"
         },
         {
-          "n": "OPCIÓN A · Tarde: tranvía Randen hasta Kitano → Kinkaku-ji (Pabellón Dorado, mejor temprano) y Kamishichiken (barrio de geishas tranquilo)",
+          "n": "OPCIÓN A · Tarde: tranvía Randen a Kitano → Kinkaku-ji (Pabellón Dorado) y el barrio de geishas de Kamishichiken",
           "a": "Kitano (NO)"
         },
         {
-          "n": "OPCIÓN A · Bambú aún más vacío (opcional): Take-no-michi, sendero de bambú en Muko",
+          "n": "OPCIÓN A · Bambú aún más vacío (opcional): Take-no-michi, en Muko",
           "a": "Muko"
         },
         {
-          "n": "OPCIÓN B · Norte fresco (línea Eizan) — Kibune: nagashi sōmen en Hirobun (pescar los fideos que bajan por el bambú) + Kifune-jinja (santuario del agua)",
+          "n": "OPCIÓN B · Norte fresco (línea Eizan) — Kibune: pescar los fideos de nagashi sōmen en Hirobun y ver el santuario del agua Kifune-jinja",
           "a": "Kibune",
           "kids": true
         },
         {
-          "n": "OPCIÓN B · Sendero de Kibune a Kurama-dera y baño en Kurama Onsen; de camino en la línea Eizan, parada de ramen en Ichijōji Ramen Street",
-          "a": "Kurama / Ichijōji",
+          "n": "OPCIÓN B · Sendero a Kurama-dera y baño en Kurama Onsen; de camino, ramen en Ichijōji Ramen Street",
+          "a": "Kurama/Ichijōji",
           "kids": true
         }
       ],
@@ -503,14 +588,21 @@
       "fecha": "lun 19 jul",
       "ciudad": "Nagoya",
       "titulo": "Kioto → Nagoya + 🏯 Sumo (tarde)",
-      "alojamiento": "Kuretake Inn Premium Meieki-minami — Nakamura-ku (19–23 jul · 282 €)",
+      "alojamiento": {
+        "nombre": "Kuretake Inn Premium Meieki-minami",
+        "maps": "https://maps.app.goo.gl/ouMLtPyShboqSDDf7",
+        "horario": "Check-out Kioto · Check-in Nagoya (horas por confirmar)"
+      },
       "items": [
         {
-          "n": "Check-out en Kioto + 🚄 Kioto → Nagoya (~40 min, shinkansen)",
+          "n": "Check out en Kioto + 🚄 Kioto → Nagoya (~40 min, shinkansen)",
           "h": "mañana"
         },
         {
-          "n": "Sumo de Nagoya — Makuuchi ~15:30–18:00 (entradas desde 15 may, sumo.pia.jp)",
+          "n": "Check in en el alojamiento de Nagoya"
+        },
+        {
+          "n": "Ver el torneo de sumo de Nagoya (división Makuuchi ~15:30–18:00; entradas a la venta desde el 15 may)",
           "a": "IG Arena",
           "kids": true
         }
@@ -534,10 +626,14 @@
       "fecha": "mar 20 jul",
       "ciudad": "Nagoya",
       "titulo": "💦 Nagashima: parque acuático (excursión)",
-      "alojamiento": "Kuretake Inn Premium Meieki-minami — Nakamura-ku (19–23 jul · 282 €)",
+      "alojamiento": {
+        "nombre": "Kuretake Inn Premium Meieki-minami",
+        "maps": "https://maps.app.goo.gl/ouMLtPyShboqSDDf7",
+        "horario": ""
+      },
       "items": [
         {
-          "n": "Excursión a Nagashima (~30 min en bus): Jumbo Seawater Park + Nagashima Spa Land (atracciones) y onsen",
+          "n": "Excursión a Nagashima (~30 min en bus): parque acuático Jumbo Seawater Park + atracciones de Spa Land",
           "a": "Kuwana (Mie)",
           "h": "día completo",
           "kids": true
@@ -567,19 +663,27 @@
       "fecha": "mié 21 jul",
       "ciudad": "Nagoya",
       "titulo": "🥷 Iga: los ninjas (excursión)",
-      "alojamiento": "Kuretake Inn Premium Meieki-minami — Nakamura-ku (19–23 jul · 282 €)",
+      "alojamiento": {
+        "nombre": "Kuretake Inn Premium Meieki-minami",
+        "maps": "https://maps.app.goo.gl/ouMLtPyShboqSDDf7",
+        "horario": ""
+      },
       "items": [
         {
           "n": "🚄 Nagoya → Iga (~1,5 h, Kintetsu)",
           "h": "mañana"
         },
         {
-          "n": "Iga-ryū Ninja Museum (casa ninja, show de armas, lanzar shuriken) + castillo de Iga-Ueno",
-          "a": "Ueno Park, Iga",
+          "n": "Entrar en la casa ninja del Iga-ryū Ninja Museum: show de armas y lanzar shuriken",
+          "a": "Iga",
           "kids": true
         },
         {
-          "n": "Vuelta a Nagoya por la tarde-noche",
+          "n": "Ver el castillo de Iga-Ueno",
+          "a": "Iga"
+        },
+        {
+          "n": "Volver a Nagoya por la tarde-noche",
           "h": "tarde"
         }
       ],
@@ -602,16 +706,20 @@
       "fecha": "jue 22 jul",
       "ciudad": "Nagoya",
       "titulo": "Nagoya: Parque Ghibli (tentativo)",
-      "alojamiento": "Kuretake Inn Premium Meieki-minami — Nakamura-ku (19–23 jul · 282 €)",
+      "alojamiento": {
+        "nombre": "Kuretake Inn Premium Meieki-minami",
+        "maps": "https://maps.app.goo.gl/ouMLtPyShboqSDDf7",
+        "horario": ""
+      },
       "items": [
         {
           "n": "Parque Ghibli (Moricoro Park, ~1 h en Linimo) — TENTATIVO: requiere entradas por sorteo con antelación",
-          "a": "Nagakute (Aichi)",
+          "a": "Nagakute",
           "h": "10:00–17:00 aprox",
           "kids": true
         },
         {
-          "n": "Si no hay entradas: día libre en Nagoya (Legoland/Hisaya Odori) o repetir Nagashima",
+          "n": "Plan B si no hay entradas: día libre en Nagoya (Legoland o Parque Hisaya Odori) o repetir Nagashima",
           "a": "Nagoya"
         }
       ],
@@ -639,20 +747,27 @@
       "fecha": "vie 23 jul",
       "ciudad": "Tokio",
       "titulo": "Traslado a Tokio + Ikebukuro otaku (si da la tarde)",
-      "alojamiento": "Louis Stage Iriya — Iriya, Taitō-ku (1.262 €)",
+      "alojamiento": {
+        "nombre": "Louis Stage Iriya (Iriya, Taitō-ku)",
+        "maps": "https://maps.app.goo.gl/eusKXT9zxKdyH7q79",
+        "horario": "Check-out Nagoya · Check-in Tokio (horas por confirmar)"
+      },
       "items": [
         {
-          "n": "Mañana en Nagoya + 🚄 Nagoya → Tokio (~1h40, shinkansen)",
+          "n": "Check out en Nagoya + 🚄 Nagoya → Tokio (~1h40, shinkansen)",
           "h": "mediodía"
         },
         {
-          "n": "Instalación en Iriya. Si llegáis con tarde: Ikebukuro (~15-20 min por Yamanote desde Ueno) — Animate, Otome Road, Sunshine City (❄️: Namja Town, Pokémon Center), Mandarake",
+          "n": "Check in en el alojamiento (Iriya)"
+        },
+        {
+          "n": "Si llegáis con tarde: Ikebukuro otaku — Animate, Otome Road, Mandarake y Sunshine City (Namja Town + Pokémon Center, ❄️)",
           "a": "Ikebukuro",
           "kids": true
         },
         {
-          "n": "Si llegáis tarde: paseo suave por Yanaka Ginza, cerca de casa",
-          "a": "Yanaka/Iriya"
+          "n": "Si llegáis tarde: paseo tranquilo por Yanaka Ginza, cerca de casa",
+          "a": "Yanaka"
         }
       ],
       "mediodia": "Tren a Tokio con AC a mediodía; por la tarde Sunshine City/Ikebukuro, todo cubierto. Agua en Ikebukuro: fuente de chorros del Global Ring (Parque Ikebukuro Nishiguchi) y césped de Minami-Ikebukuro.",
@@ -704,35 +819,63 @@
       "fecha": "sáb 24 jul",
       "ciudad": "Tokio",
       "titulo": "Asakusa, Ueno y Yanaka (día tranquilo, cerca de casa)",
-      "alojamiento": "Louis Stage Iriya — Iriya, Taitō-ku (1.262 €)",
+      "alojamiento": {
+        "nombre": "Louis Stage Iriya (Iriya, Taitō-ku)",
+        "maps": "https://maps.app.goo.gl/eusKXT9zxKdyH7q79",
+        "horario": ""
+      },
       "items": [
         {
-          "n": "Asakusa de día: Asakusa Culture Center 8F (vistas gratis del templo) + Kagetsudō (melon pan)",
-          "a": "Asakusa",
+          "n": "Visitar el templo de los toriis y las tortugas del Nezu-jinja",
+          "a": "Nezu",
           "kids": true
         },
         {
-          "n": "Kappabashi (❄️) + Ueno / Ameyoko",
+          "n": "Pasar por el estanque de Shinobazu (barcas cisne)",
           "a": "Ueno",
           "kids": true
         },
         {
-          "n": "Nezu Shrine, Shinobazu, Yushima Tenjin + Yanaka Ginza",
-          "a": "Yanaka/Nezu",
+          "n": "Pedir por la fortuna de los estudiantes en el templo de Yushima Tenjin",
+          "a": "Yushima"
+        },
+        {
+          "n": "Pasear por Yanaka Ginza (comida callejera)",
+          "a": "Yanaka",
           "kids": true
         },
         {
-          "n": "Daruma Land: pintar tu propio daruma + gachapon (a 2 min de Senso-ji)",
+          "n": "Ver las vistas gratis del templo desde el Asakusa Culture Center (8ª planta)",
           "a": "Asakusa",
           "kids": true
         },
         {
-          "n": "Por la noche (a un paso del alojamiento): Senso-ji iluminado, mucho más tranquilo que de día",
+          "n": "Probar el melon pan de Kagetsudō",
           "a": "Asakusa",
           "kids": true
         },
         {
-          "n": "Helado de mandarina en I'm mikan (Asakusa, a ~10 min del alojamiento)",
+          "n": "Comprar un daruma en la tienda Daruma Land",
+          "a": "Asakusa",
+          "kids": true
+        },
+        {
+          "n": "Tomar un helado de mandarina en I'm mikan",
+          "a": "Asakusa",
+          "kids": true
+        },
+        {
+          "n": "Curiosear las vitrinas de comida de plástico en Kappabashi (❄️)",
+          "a": "Kappabashi",
+          "kids": true
+        },
+        {
+          "n": "Picar algo en el mercado de Ameyoko",
+          "a": "Ueno",
+          "kids": true
+        },
+        {
+          "n": "Por la noche: ver el Senso-ji iluminado (a un paso del alojamiento)",
           "a": "Asakusa",
           "kids": true
         }
@@ -821,12 +964,34 @@
       "fecha": "dom 25 jul",
       "ciudad": "Tokio",
       "titulo": "🚃 Excursión a Kawagoe (día completo)",
-      "alojamiento": "Louis Stage Iriya — Iriya, Taitō-ku (1.262 €)",
+      "alojamiento": {
+        "nombre": "Louis Stage Iriya (Iriya, Taitō-ku)",
+        "maps": "https://maps.app.goo.gl/eusKXT9zxKdyH7q79",
+        "horario": ""
+      },
       "items": [
         {
-          "n": "Kurazukuri, Toki no Kane, Hikawa (omikuji de pesca + fūrin), Kashiya Yokocho (dulces de batata)",
-          "a": "Kawagoe (Saitama)",
-          "h": "bus de día Koedo Loop",
+          "n": "Pasear por el barrio histórico de Kurazukuri y la torre Toki no Kane",
+          "a": "Kawagoe",
+          "kids": true
+        },
+        {
+          "n": "Pescar la fortuna (tai-mikuji) y ver el túnel de campanillas en el santuario Hikawa",
+          "a": "Kawagoe",
+          "kids": true
+        },
+        {
+          "n": "Comprar chuches en la calle Kashiya Yokocho",
+          "a": "Kawagoe",
+          "kids": true
+        },
+        {
+          "n": "Moverse con el bus de día Koedo Loop",
+          "h": "bus de día"
+        },
+        {
+          "n": "Tarde de agua: Kawagoe Aquatic Park (piscinas de olas y toboganes; abre a mediados de julio)",
+          "a": "Kawagoe",
           "kids": true
         }
       ],
@@ -869,27 +1034,35 @@
       "fecha": "lun 26 jul",
       "ciudad": "Tokio",
       "titulo": "teamLab + Akihabara (día inmersivo, casi todo ❄️)",
-      "alojamiento": "Louis Stage Iriya — Iriya, Taitō-ku (1.262 €)",
+      "alojamiento": {
+        "nombre": "Louis Stage Iriya (Iriya, Taitō-ku)",
+        "maps": "https://maps.app.goo.gl/eusKXT9zxKdyH7q79",
+        "horario": ""
+      },
       "items": [
         {
-          "n": "teamLab Borderless (reservar franja)",
+          "n": "Perderse en el arte digital de teamLab Borderless (reservar franja)",
           "a": "Azabudai Hills",
-          "h": "abre lunes (confirmar cierre) · ~08:30–21:00",
+          "h": "abre lunes · ~08:30–21:00",
           "kids": true
         },
         {
-          "n": "Tokyo Station Character Street (Dragon Ball, Jump, Pokémon) + Ginza/Itoya",
-          "a": "Tokyo/Ginza",
+          "n": "Tiendas de personajes en la Character Street de Tokyo Station (Dragon Ball, Jump, Pokémon)",
+          "a": "Tokyo",
           "kids": true
         },
         {
-          "n": "Akihabara (tarde ❄️): Electric Town, Radio Kaikan, Super Potato, Yodobashi, gachapon, Mandarake, Animate",
-          "a": "Akihabara (1 parada de Tokyo Station)",
-          "kids": true
+          "n": "Papelería gigante en Itoya (Ginza)",
+          "a": "Ginza"
         },
         {
-          "n": "Comer (Akihabara): Hotate Biyori — tsukemen de vieira premiado (cola; solo efectivo; cierra miércoles)",
-          "a": "Kanda/Akihabara"
+          "n": "Comer tsukemen de vieira en Hotate Biyori (hay cola; solo efectivo; cierra miércoles)",
+          "a": "Akihabara"
+        },
+        {
+          "n": "Akihabara (tarde ❄️): Electric Town, Radio Kaikan, Super Potato (retro), Yodobashi, gachapon, Mandarake y Animate",
+          "a": "Akihabara",
+          "kids": true
         }
       ],
       "mediodia": "El día entero ES el refugio: teamLab + Akihabara, casi todo bajo techo con AC. Agua/sombra: arroyo 'Ashimizu' de Hinokicho Park (Tokyo Midtown, junto a Azabudai) y, en Akihabara, Parque Sakuma o las terrazas sobre el río de mAAch ecute Kanda Manseibashi.",
@@ -976,25 +1149,48 @@
       "fecha": "mar 27 jul",
       "ciudad": "Tokio",
       "titulo": "Shinjuku + Shibuya/Harajuku (día completo)",
-      "alojamiento": "Louis Stage Iriya — Iriya, Taitō-ku (1.262 €)",
+      "alojamiento": {
+        "nombre": "Louis Stage Iriya (Iriya, Taitō-ku)",
+        "maps": "https://maps.app.goo.gl/eusKXT9zxKdyH7q79",
+        "horario": ""
+      },
       "items": [
         {
-          "n": "Shinjuku Gyoen (abre martes) + mirador gratis del Tōchō + One Piece Base (Marui)",
+          "n": "Pasear por el jardín Shinjuku Gyoen (abre martes)",
           "a": "Shinjuku",
           "kids": true
         },
         {
-          "n": "Harajuku (Kiddy Land, Yoyogi Park) + Shibuya Sky/Hikarie 11F (atardecer)",
+          "n": "Subir al mirador gratuito del Tōchō (Gobierno Metropolitano)",
+          "a": "Shinjuku",
+          "kids": true
+        },
+        {
+          "n": "Tienda One Piece Base (Marui, Shinjuku)",
+          "a": "Shinjuku",
+          "kids": true
+        },
+        {
+          "n": "Juguetes en Kiddy Land (Harajuku) y paseo por el Parque Yoyogi",
+          "a": "Harajuku",
+          "kids": true
+        },
+        {
+          "n": "Nintendo Tokyo, Pokémon, Capcom y Jump Shop en el 6F de Shibuya Parco",
           "a": "Shibuya",
           "kids": true
         },
         {
-          "n": "Shibuya Parco 6F: Nintendo Tokyo, Pokémon Center, Capcom, Jump Shop",
+          "n": "Ver el atardecer desde Shibuya Sky o el Hikarie 11F",
           "a": "Shibuya",
           "kids": true
         },
         {
-          "n": "Mirador nocturno GRATIS: Yebisu Garden Place Sky Lounge (Ebisu) — alternativa al Skytree",
+          "n": "Cenar yakitori en el callejón Omoide Yokocho (Shinjuku; ir temprano con niños)",
+          "a": "Shinjuku"
+        },
+        {
+          "n": "Mirador nocturno gratis en el Yebisu Garden Place Sky Lounge (Ebisu)",
           "a": "Ebisu"
         }
       ],
@@ -1107,16 +1303,30 @@
       "fecha": "mié 28 jul",
       "ciudad": "Tokio",
       "titulo": "Katsushika (Oliver y Benji) + Shibamata (día tranquilo)",
-      "alojamiento": "Louis Stage Iriya — Iriya, Taitō-ku (1.262 €)",
+      "alojamiento": {
+        "nombre": "Louis Stage Iriya (Iriya, Taitō-ku)",
+        "maps": "https://maps.app.goo.gl/eusKXT9zxKdyH7q79",
+        "horario": ""
+      },
       "items": [
         {
-          "n": "Ruta de 9 estatuas de Captain Tsubasa",
-          "a": "Yotsugi/Shin-Koiwa (Katsushika)",
+          "n": "Buscar las 9 estatuas de Oliver y Benji (Captain Tsubasa) por Yotsugi/Shin-Koiwa",
+          "a": "Katsushika",
           "kids": true
         },
         {
-          "n": "Shibamata: Taishakuten, calle de dulces (Taishakuten Sando)",
+          "n": "Pasear por Shibamata: templo Taishakuten y su calle de dulces (Sandō)",
           "a": "Shibamata",
+          "kids": true
+        },
+        {
+          "n": "Cruzar el río Edo en la barca tradicional Yagiri no Watashi",
+          "a": "Shibamata",
+          "kids": true
+        },
+        {
+          "n": "Buscar peces y cangrejos con redes en los arroyos del Parque Mizumoto",
+          "a": "Mizumoto",
           "kids": true
         }
       ],
@@ -1209,16 +1419,20 @@
       "fecha": "jue 29 jul",
       "ciudad": "Tokio",
       "titulo": "🚃 Excursión a Kawasaki (museos)",
-      "alojamiento": "Louis Stage Iriya — Iriya, Taitō-ku (1.262 €)",
+      "alojamiento": {
+        "nombre": "Louis Stage Iriya (Iriya, Taitō-ku)",
+        "maps": "https://maps.app.goo.gl/eusKXT9zxKdyH7q79",
+        "horario": ""
+      },
       "items": [
         {
-          "n": "Museo Fujiko F. Fujio (Doraemon, reserva de hora)",
+          "n": "Museo Fujiko F. Fujio (Doraemon) — reservar hora",
           "a": "Mukōgaoka-Yūen",
           "h": "10:00–18:00 (cierra martes)",
           "kids": true
         },
         {
-          "n": "Nihon Minka-en (casas tradicionales al aire libre)",
+          "n": "Ver las casas tradicionales al aire libre de Nihon Minka-en",
           "a": "Ikuta Ryokuchi",
           "h": "09:30–17:00 (cierra lunes)"
         }
@@ -1242,30 +1456,49 @@
       "fecha": "vie 30 jul",
       "ciudad": "Tokio",
       "titulo": "Oeste por la línea Chūō: Kichijōji + Nakano Broadway (día tranquilo)",
-      "alojamiento": "Louis Stage Iriya — Iriya, Taitō-ku (1.262 €)",
+      "alojamiento": {
+        "nombre": "Louis Stage Iriya (Iriya, Taitō-ku)",
+        "maps": "https://maps.app.goo.gl/eusKXT9zxKdyH7q79",
+        "horario": ""
+      },
       "items": [
         {
-          "n": "Kichijōji (mañana, exterior temprano): Inokashira Park, Shiro-Hige's (Totoro), Petit Mura, Satou (menchi-katsu), Harmonica Yokocho",
+          "n": "Barcas y ardillas en el Parque Inokashira (a primera hora)",
           "a": "Kichijōji",
           "kids": true
         },
         {
-          "n": "Kōenji (opcional, de paso en la Chūō): santuario Hikawa/Kishōjin (del buen tiempo), ambiente retro",
+          "n": "Probar los bollos de nata con forma de Totoro en Shiro-Hige's (sucursal de Kichijōji)",
+          "a": "Kichijōji",
+          "kids": true
+        },
+        {
+          "n": "Ver el pueblecito de hadas de Kichijōji Petit Mura",
+          "a": "Kichijōji",
+          "kids": true
+        },
+        {
+          "n": "Comer menchi-katsu en Satou (Kichijōji)",
+          "a": "Kichijōji",
+          "kids": true
+        },
+        {
+          "n": "Nakano Broadway (tarde ❄️): Mandarake y plantas de figuras y retro",
+          "a": "Nakano",
+          "kids": true
+        },
+        {
+          "n": "Comer sashimi de atún de todas las partes en Maguro Mart — REQUIERE RESERVA",
+          "a": "Nakano",
+          "kids": true
+        },
+        {
+          "n": "Opción de paso en la Chūō: Kōenji (santuario Hikawa/Kishōjin, ambiente retro)",
           "a": "Kōenji"
         },
         {
-          "n": "Nakano Broadway (tarde ❄️): Mandarake y plantas de figuras/retro (muchas tiendas abren ~mediodía)",
-          "a": "Nakano",
-          "kids": true
-        },
-        {
-          "n": "Opción: Gotokuji (maneki-neko), desvío por la línea Setagaya",
+          "n": "Opción: templo Gotokuji (maneki-neko), por la línea Setagaya",
           "a": "Setagaya"
-        },
-        {
-          "n": "Comer: Maguro Mart (sashimi de atún de todas las partes) — REQUIERE RESERVA",
-          "a": "Nakano",
-          "kids": true
         }
       ],
       "mediodia": "Nakano Broadway (❄️) a mediodía; Inokashira a primera hora (barcas cisne y arroyo Gotenyama). Agua: jabujabu-ike gratuito del Parque Heiwa-no-Mori (abre en julio), a 10 min de Nakano Broadway.",
@@ -1332,14 +1565,21 @@
       "fecha": "sáb 31 jul",
       "ciudad": "Tokio",
       "titulo": "🎆 Sumidagawa Hanabi",
-      "alojamiento": "Louis Stage Iriya — Iriya, Taitō-ku (1.262 €)",
+      "alojamiento": {
+        "nombre": "Louis Stage Iriya (Iriya, Taitō-ku)",
+        "maps": "https://maps.app.goo.gl/eusKXT9zxKdyH7q79",
+        "horario": ""
+      },
       "items": [
         {
-          "n": "Día ligero; por la tarde pronto al río Sumida a coger sitio",
-          "a": "río Sumida (al lado de Iriya)"
+          "n": "Día ligero / descanso (estáis al lado del río)"
         },
         {
-          "n": "Fuegos artificiales (confirmar fecha, último sábado de julio)",
+          "n": "Por la tarde, ir pronto al río Sumida para coger sitio",
+          "a": "río Sumida"
+        },
+        {
+          "n": "Ver los fuegos artificiales del Sumidagawa Hanabi (confirmar fecha)",
           "h": "~19:00–20:30",
           "kids": true
         }
@@ -1358,14 +1598,21 @@
       "fecha": "dom 1 ago",
       "ciudad": "Tokio → ✈",
       "titulo": "Salida",
-      "alojamiento": "—",
+      "alojamiento": {
+        "nombre": "Louis Stage Iriya (Iriya, Taitō-ku)",
+        "maps": "https://maps.app.goo.gl/eusKXT9zxKdyH7q79",
+        "horario": "Check-out (hora por confirmar)"
+      },
       "items": [
         {
-          "n": "Mañana de compras cerca (Ueno/Asakusa/Tokyo Station) + maletas",
+          "n": "Compras de última hora cerca (Ueno/Asakusa/Tokyo Station) y maletas",
           "h": "mañana"
         },
         {
-          "n": "A Haneda ~18:00 — vuelo 21:10",
+          "n": "Check out del alojamiento"
+        },
+        {
+          "n": "A Haneda (~18:00) — vuelo 21:10",
           "a": "Haneda"
         }
       ],
