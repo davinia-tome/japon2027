@@ -7210,14 +7210,16 @@
         "city": "Osaka",
         "area": "Shinsekai (Jan-Jan Yokocho)",
         "station": "Dobutsuen-mae / Ebisuchō",
-        "notes": "Restaurante veterano de UDON (fideos gruesos) en el callejón Jan-Jan Yokocho de Shinsekai. Casero y popular. Coordenadas APROX (Jan-Jan Yokocho); pasar enlace para fijar.",
+        "notes": "Restaurante veterano de UDON (fideos gruesos) en el callejón Jan-Jan Yokocho de Shinsekai. Casero y popular.",
         "hours": null,
-        "url": null,
+        "url": "https://share.google/PtGZ9t5VcPHc5XM3W",
         "priority": "media",
         "day": null,
         "marker-color": "#e74c3c",
         "marker-symbol": "restaurant",
-        "plato": "Udon"
+        "plato": "Udon",
+        "tabelog": "https://tabelog.com/en/osaka/A2701/A270206/27042610/",
+        "tabelog_score": "⭐ 3.49"
       }
     }
   ]
