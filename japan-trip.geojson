@@ -7052,6 +7052,33 @@
         "marker-color": "#1abc9c",
         "marker-symbol": "attraction"
       }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          139.6995,
+          35.69307
+        ]
+      },
+      "properties": {
+        "name": "Omoide Yokocho (callejón de yakitori) - Shinjuku",
+        "category": "restaurante",
+        "city": "Tokio",
+        "area": "Shinjuku (salida oeste), Nishi-Shinjuku",
+        "station": "Shinjuku",
+        "notes": "Callejuela estrecha y nostalgica (ambiente del Tokio de los anos 50) junto a la salida oeste de Shinjuku, llena de barcos de YAKITORI (brochetas) e izakayas diminutas. Muy atmosferica, sobre todo de noche. OJO: locales minusculos, con humo y algo 'de adultos'; con ninos, mejor ir TEMPRANO (18:00) y a un sitio con mesas. Coordenadas OSM.",
+        "hours": null,
+        "url": "https://japonismo.com/blog/viajar-a-tokio-omoide-yokocho-shinjuku",
+        "priority": "media",
+        "day": null,
+        "marker-color": "#e74c3c",
+        "marker-symbol": "restaurant",
+        "plato": "Izakaya / yakitori",
+        "tabelog": "https://tabelog.com/rst/rstsearch/?sw=%E6%80%9D%E3%81%84%E5%87%BA%E6%A8%AA%E4%B8%81",
+        "tabelog_score": null
+      }
     }
   ]
 }
