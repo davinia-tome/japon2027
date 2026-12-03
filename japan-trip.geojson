@@ -7079,6 +7079,33 @@
         "tabelog": "https://tabelog.com/rst/rstsearch/?sw=%E6%80%9D%E3%81%84%E5%87%BA%E6%A8%AA%E4%B8%81",
         "tabelog_score": null
       }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          139.7707,
+          35.7272
+        ]
+      },
+      "properties": {
+        "name": "Hotate Biyori (ramen de vieira)",
+        "category": "restaurante",
+        "city": "Tokio",
+        "area": "Tokio (zona Ueno/Nippori-Arakawa)",
+        "station": null,
+        "notes": "Ramen de VIEIRA (hotate): caldo con sabor intenso a vieira. Ganador de un Gran Prix de ramen. Suele haber cola; mirar horario y sistema de ticket. Coordenadas APROX; pasar enlace para fijar.",
+        "hours": null,
+        "url": "https://share.google/vgmOV6JHHDz6jP1iP",
+        "priority": "media",
+        "day": null,
+        "marker-color": "#e74c3c",
+        "marker-symbol": "restaurant",
+        "plato": "Ramen",
+        "tabelog": "https://tabelog.com/en/tokyo/A1310/A131001/13280086/",
+        "tabelog_score": null
+      }
     }
   ]
 }
