@@ -24,9 +24,7 @@
         "day": null,
         "marker-color": "#e74c3c",
         "marker-symbol": "restaurant",
-        "plato": "Sushi (kaiten/barato)",
-        "tabelog": "https://tabelog.com/rst/rstsearch/?sw=Kura%20Sushi%20Tokio",
-        "tabelog_score": null
+        "plato": "Sushi (kaiten/barato)"
       }
     },
     {
@@ -267,9 +265,7 @@
         "day": null,
         "marker-color": "#e74c3c",
         "marker-symbol": "restaurant",
-        "plato": "Ramen",
-        "tabelog": "https://tabelog.com/rst/rstsearch/?sw=Engine%20Ramen%20Kioto",
-        "tabelog_score": null
+        "plato": "Ramen"
       }
     },
     {
@@ -486,9 +482,7 @@
         "day": null,
         "marker-color": "#e74c3c",
         "marker-symbol": "restaurant",
-        "plato": "Tonkatsu",
-        "tabelog": "https://tabelog.com/rst/rstsearch/?sw=Tonkatsu%20Kiniro",
-        "tabelog_score": null
+        "plato": "Tonkatsu"
       }
     },
     {
@@ -537,9 +531,7 @@
         "day": null,
         "marker-color": "#e74c3c",
         "marker-symbol": "restaurant",
-        "plato": "Sushi",
-        "tabelog": "https://tabelog.com/rst/rstsearch/?sw=Itamae%20Sushi%20Shinbashi%20Tokio",
-        "tabelog_score": null
+        "plato": "Sushi"
       }
     },
     {
@@ -1143,9 +1135,7 @@
         "day": null,
         "marker-color": "#e74c3c",
         "marker-symbol": "restaurant",
-        "plato": "Dulces / postres",
-        "tabelog": "https://tabelog.com/rst/rstsearch/?sw=Sankaku%20Chitai%20Tokio",
-        "tabelog_score": null
+        "plato": "Dulces / postres"
       }
     },
     {
@@ -1170,9 +1160,7 @@
         "day": null,
         "marker-color": "#e74c3c",
         "marker-symbol": "restaurant",
-        "plato": "Ramen",
-        "tabelog": "https://tabelog.com/rst/rstsearch/?sw=Ippudo",
-        "tabelog_score": null
+        "plato": "Ramen"
       }
     },
     {
@@ -1197,9 +1185,7 @@
         "day": null,
         "marker-color": "#e74c3c",
         "marker-symbol": "restaurant",
-        "plato": "Ramen",
-        "tabelog": "https://tabelog.com/rst/rstsearch/?sw=Machida%20Shoten",
-        "tabelog_score": null
+        "plato": "Ramen"
       }
     },
     {
@@ -1224,9 +1210,7 @@
         "day": null,
         "marker-color": "#e74c3c",
         "marker-symbol": "restaurant",
-        "plato": "Tempura / tendon",
-        "tabelog": "https://tabelog.com/rst/rstsearch/?sw=Tenya",
-        "tabelog_score": null
+        "plato": "Tempura / tendon"
       }
     },
     {
@@ -1251,9 +1235,7 @@
         "day": null,
         "marker-color": "#e74c3c",
         "marker-symbol": "restaurant",
-        "plato": "Udon",
-        "tabelog": "https://tabelog.com/rst/rstsearch/?sw=Matsuya",
-        "tabelog_score": null
+        "plato": "Udon"
       }
     },
     {
@@ -1278,9 +1260,7 @@
         "day": null,
         "marker-color": "#e74c3c",
         "marker-symbol": "restaurant",
-        "plato": "Udon",
-        "tabelog": "https://tabelog.com/rst/rstsearch/?sw=Nakau",
-        "tabelog_score": null
+        "plato": "Udon"
       }
     },
     {
@@ -1353,9 +1333,7 @@
         "day": null,
         "marker-color": "#e74c3c",
         "marker-symbol": "restaurant",
-        "plato": "Tonkatsu",
-        "tabelog": "https://tabelog.com/rst/rstsearch/?sw=Tonkatsu%20Maruichi%20Tokio",
-        "tabelog_score": null
+        "plato": "Tonkatsu"
       }
     },
     {
@@ -1692,9 +1670,7 @@
         "day": null,
         "marker-color": "#e74c3c",
         "marker-symbol": "restaurant",
-        "plato": "Gyoza",
-        "tabelog": "https://tabelog.com/rst/rstsearch/?sw=%E9%A4%83%E5%AD%90%E6%AD%A9%E5%85%B5",
-        "tabelog_score": null
+        "plato": "Gyoza"
       }
     },
     {
@@ -1743,9 +1719,7 @@
         "day": null,
         "marker-color": "#e74c3c",
         "marker-symbol": "restaurant",
-        "plato": "Butaman (bollo de cerdo)",
-        "tabelog": "https://tabelog.com/rst/rstsearch/?sw=Tokyo%20Butaman",
-        "tabelog_score": null
+        "plato": "Butaman (bollo de cerdo)"
       }
     },
     {
@@ -1794,9 +1768,7 @@
         "day": null,
         "marker-color": "#e74c3c",
         "marker-symbol": "restaurant",
-        "plato": "Tonkatsu",
-        "tabelog": "https://tabelog.com/rst/rstsearch/?sw=Katsukura",
-        "tabelog_score": null
+        "plato": "Tonkatsu"
       }
     },
     {
@@ -1821,9 +1793,7 @@
         "day": null,
         "marker-color": "#e74c3c",
         "marker-symbol": "restaurant",
-        "plato": "Konbini",
-        "tabelog": "https://tabelog.com/rst/rstsearch/?sw=Onigirazu",
-        "tabelog_score": null
+        "plato": "Konbini"
       }
     },
     {
@@ -1848,9 +1818,7 @@
         "day": null,
         "marker-color": "#e74c3c",
         "marker-symbol": "restaurant",
-        "plato": "Butaman (bollo de cerdo)",
-        "tabelog": "https://tabelog.com/rst/rstsearch/?sw=551%20Horai%20Osaka",
-        "tabelog_score": null
+        "plato": "Butaman (bollo de cerdo)"
       }
     },
     {
@@ -1875,9 +1843,7 @@
         "day": null,
         "marker-color": "#e74c3c",
         "marker-symbol": "restaurant",
-        "plato": "Tonkatsu",
-        "tabelog": "https://tabelog.com/rst/rstsearch/?sw=CoCo%20Ichibanya",
-        "tabelog_score": null
+        "plato": "Tonkatsu"
       }
     },
     {
@@ -1902,9 +1868,7 @@
         "day": null,
         "marker-color": "#e74c3c",
         "marker-symbol": "restaurant",
-        "plato": "Tonkatsu",
-        "tabelog": "https://tabelog.com/rst/rstsearch/?sw=Go%21%20Go%21%20Curry",
-        "tabelog_score": null
+        "plato": "Tonkatsu"
       }
     },
     {
@@ -1929,9 +1893,7 @@
         "day": null,
         "marker-color": "#e74c3c",
         "marker-symbol": "restaurant",
-        "plato": "Tonkatsu",
-        "tabelog": "https://tabelog.com/rst/rstsearch/?sw=Hinoya%20Curry",
-        "tabelog_score": null
+        "plato": "Tonkatsu"
       }
     },
     {
@@ -2124,9 +2086,7 @@
         "day": null,
         "marker-color": "#e74c3c",
         "marker-symbol": "restaurant",
-        "plato": "Dulces / postres",
-        "tabelog": "https://tabelog.com/rst/rstsearch/?sw=Shiro-Hige%27s%20Cream%20Puff%20Factory%20Tokio",
-        "tabelog_score": null
+        "plato": "Dulces / postres"
       }
     },
     {
@@ -2151,9 +2111,7 @@
         "day": null,
         "marker-color": "#e74c3c",
         "marker-symbol": "restaurant",
-        "plato": "Sushi (kaiten/barato)",
-        "tabelog": "https://tabelog.com/rst/rstsearch/?sw=Hama%20Sushi",
-        "tabelog_score": null
+        "plato": "Sushi (kaiten/barato)"
       }
     },
     {
@@ -2442,9 +2400,7 @@
         "day": null,
         "marker-color": "#e74c3c",
         "marker-symbol": "restaurant",
-        "plato": "Melon pan",
-        "tabelog": "https://tabelog.com/rst/rstsearch/?sw=Kagetsudo%20Tokio",
-        "tabelog_score": null
+        "plato": "Melon pan"
       }
     },
     {
@@ -2469,9 +2425,7 @@
         "day": null,
         "marker-color": "#e74c3c",
         "marker-symbol": "restaurant",
-        "plato": "Sushi",
-        "tabelog": "https://tabelog.com/rst/rstsearch/?sw=Tsukiji%20Uogashi%20Tokio",
-        "tabelog_score": null
+        "plato": "Sushi"
       }
     },
     {
@@ -2592,9 +2546,7 @@
         "day": null,
         "marker-color": "#e74c3c",
         "marker-symbol": "restaurant",
-        "plato": "Konbini",
-        "tabelog": "https://tabelog.com/rst/rstsearch/?sw=Kakigori",
-        "tabelog_score": null
+        "plato": "Konbini"
       }
     },
     {
@@ -2619,9 +2571,7 @@
         "day": null,
         "marker-color": "#e74c3c",
         "marker-symbol": "restaurant",
-        "plato": "Konbini",
-        "tabelog": "https://tabelog.com/rst/rstsearch/?sw=Ramune",
-        "tabelog_score": null
+        "plato": "Konbini"
       }
     },
     {
@@ -2646,9 +2596,7 @@
         "day": null,
         "marker-color": "#e74c3c",
         "marker-symbol": "restaurant",
-        "plato": "Konbini",
-        "tabelog": "https://tabelog.com/rst/rstsearch/?sw=Mugicha",
-        "tabelog_score": null
+        "plato": "Konbini"
       }
     },
     {
@@ -2673,9 +2621,7 @@
         "day": null,
         "marker-color": "#e74c3c",
         "marker-symbol": "restaurant",
-        "plato": "Mercado",
-        "tabelog": "https://tabelog.com/rst/rstsearch/?sw=Hiyashi%20kyuri",
-        "tabelog_score": null
+        "plato": "Mercado"
       }
     },
     {
@@ -2940,9 +2886,7 @@
         "day": null,
         "marker-color": "#e74c3c",
         "marker-symbol": "restaurant",
-        "plato": "Menchi-katsu",
-        "tabelog": "https://tabelog.com/rst/rstsearch/?sw=Yanaka%20Ginza%20Tokio",
-        "tabelog_score": null
+        "plato": "Menchi-katsu"
       }
     },
     {
@@ -3039,9 +2983,7 @@
         "day": null,
         "marker-color": "#e74c3c",
         "marker-symbol": "restaurant",
-        "plato": "Sushi",
-        "tabelog": "https://tabelog.com/rst/rstsearch/?sw=Kuroshio%20Market%20Wakayama",
-        "tabelog_score": null
+        "plato": "Sushi"
       }
     },
     {
@@ -3186,9 +3128,7 @@
         "day": null,
         "marker-color": "#e74c3c",
         "marker-symbol": "restaurant",
-        "plato": "Konbini",
-        "tabelog": "https://tabelog.com/rst/rstsearch/?sw=7-Eleven",
-        "tabelog_score": null
+        "plato": "Konbini"
       }
     },
     {
@@ -3213,9 +3153,7 @@
         "day": null,
         "marker-color": "#e74c3c",
         "marker-symbol": "restaurant",
-        "plato": "Konbini",
-        "tabelog": "https://tabelog.com/rst/rstsearch/?sw=FamilyMart",
-        "tabelog_score": null
+        "plato": "Konbini"
       }
     },
     {
@@ -3240,9 +3178,7 @@
         "day": null,
         "marker-color": "#e74c3c",
         "marker-symbol": "restaurant",
-        "plato": "Konbini",
-        "tabelog": "https://tabelog.com/rst/rstsearch/?sw=Lawson",
-        "tabelog_score": null
+        "plato": "Konbini"
       }
     },
     {
@@ -3267,9 +3203,7 @@
         "day": null,
         "marker-color": "#e74c3c",
         "marker-symbol": "restaurant",
-        "plato": "Konbini",
-        "tabelog": "https://tabelog.com/rst/rstsearch/?sw=Ministop",
-        "tabelog_score": null
+        "plato": "Konbini"
       }
     },
     {
@@ -3294,9 +3228,7 @@
         "day": null,
         "marker-color": "#e74c3c",
         "marker-symbol": "restaurant",
-        "plato": "Konbini",
-        "tabelog": "https://tabelog.com/rst/rstsearch/?sw=Daily%20Yamazaki",
-        "tabelog_score": null
+        "plato": "Konbini"
       }
     },
     {
@@ -3345,9 +3277,7 @@
         "day": null,
         "marker-color": "#e74c3c",
         "marker-symbol": "restaurant",
-        "plato": "Tonkatsu",
-        "tabelog": "https://tabelog.com/rst/rstsearch/?sw=%E6%A0%84%E5%90%89",
-        "tabelog_score": null
+        "plato": "Tonkatsu"
       }
     },
     {
@@ -3396,9 +3326,7 @@
         "day": null,
         "marker-color": "#e74c3c",
         "marker-symbol": "restaurant",
-        "plato": "Sushi (kaiten/barato)",
-        "tabelog": "https://tabelog.com/rst/rstsearch/?sw=%E5%90%8D%E5%89%8D%E3%81%AE%E3%81%AA%E3%81%84%E5%AF%BF%E5%8F%B8%E5%B1%8B",
-        "tabelog_score": null
+        "plato": "Sushi (kaiten/barato)"
       }
     },
     {
@@ -3423,9 +3351,7 @@
         "day": null,
         "marker-color": "#e74c3c",
         "marker-symbol": "restaurant",
-        "plato": "Dulces / postres",
-        "tabelog": "https://tabelog.com/rst/rstsearch/?sw=Jiyugaoka%20%2B%20pasteleria%20Aka%20Tokio",
-        "tabelog_score": null
+        "plato": "Dulces / postres"
       }
     },
     {
@@ -3594,9 +3520,7 @@
         "day": null,
         "marker-color": "#e74c3c",
         "marker-symbol": "restaurant",
-        "plato": "Ramen (tsukemen)",
-        "tabelog": "https://tabelog.com/rst/rstsearch/?sw=Ichiryumanbai%20Kioto",
-        "tabelog_score": null
+        "plato": "Ramen (tsukemen)"
       }
     },
     {
@@ -3741,9 +3665,7 @@
         "day": null,
         "marker-color": "#e74c3c",
         "marker-symbol": "restaurant",
-        "plato": "Ramen",
-        "tabelog": "https://tabelog.com/rst/rstsearch/?sw=Teuchi%20Mensai%20Kamei%20Tokio",
-        "tabelog_score": null
+        "plato": "Ramen"
       }
     },
     {
@@ -3768,9 +3690,7 @@
         "day": null,
         "marker-color": "#e74c3c",
         "marker-symbol": "restaurant",
-        "plato": "Ramen",
-        "tabelog": "https://tabelog.com/rst/rstsearch/?sw=Sosakumen%20Hitosuji%20Tokio",
-        "tabelog_score": null
+        "plato": "Ramen"
       }
     },
     {
@@ -3795,9 +3715,7 @@
         "day": null,
         "marker-color": "#e74c3c",
         "marker-symbol": "restaurant",
-        "plato": "Ramen",
-        "tabelog": "https://tabelog.com/rst/rstsearch/?sw=%E4%B8%AD%E8%8F%AF%E3%81%9D%E3%81%B0",
-        "tabelog_score": null
+        "plato": "Ramen"
       }
     },
     {
@@ -3918,9 +3836,7 @@
         "day": null,
         "marker-color": "#e74c3c",
         "marker-symbol": "restaurant",
-        "plato": "Menchi-katsu",
-        "tabelog": "https://tabelog.com/rst/rstsearch/?sw=Satou%20Tokio",
-        "tabelog_score": null
+        "plato": "Menchi-katsu"
       }
     },
     {
@@ -3945,9 +3861,7 @@
         "day": null,
         "marker-color": "#e74c3c",
         "marker-symbol": "restaurant",
-        "plato": "Kakigori (hielo raspado)",
-        "tabelog": "https://tabelog.com/rst/rstsearch/?sw=Kooriya%20Peace",
-        "tabelog_score": null
+        "plato": "Kakigori (hielo raspado)"
       }
     },
     {
@@ -3972,9 +3886,7 @@
         "day": null,
         "marker-color": "#e74c3c",
         "marker-symbol": "restaurant",
-        "plato": "Dulces / postres",
-        "tabelog": "https://tabelog.com/rst/rstsearch/?sw=Harmonica%20Yokocho%20Tokio",
-        "tabelog_score": null
+        "plato": "Dulces / postres"
       }
     },
     {
@@ -4047,9 +3959,7 @@
         "day": null,
         "marker-color": "#e74c3c",
         "marker-symbol": "restaurant",
-        "plato": "Kushikatsu / fritos",
-        "tabelog": "https://tabelog.com/rst/rstsearch/?sw=Niku%20no%20Ohyama%20Tokio",
-        "tabelog_score": null
+        "plato": "Kushikatsu / fritos"
       }
     },
     {
@@ -4194,9 +4104,7 @@
         "day": null,
         "marker-color": "#e74c3c",
         "marker-symbol": "restaurant",
-        "plato": "Café / lounge",
-        "tabelog": "https://tabelog.com/rst/rstsearch/?sw=Share%20Lounge%20Shibuya%20Tokio",
-        "tabelog_score": null
+        "plato": "Café / lounge"
       }
     },
     {
@@ -4293,9 +4201,7 @@
         "day": null,
         "marker-color": "#e74c3c",
         "marker-symbol": "restaurant",
-        "plato": "Sushi (kaiten/barato)",
-        "tabelog": "https://tabelog.com/rst/rstsearch/?sw=Mawari%20Sushi%20Tokio",
-        "tabelog_score": null
+        "plato": "Sushi (kaiten/barato)"
       }
     },
     {
@@ -4320,9 +4226,7 @@
         "day": null,
         "marker-color": "#e74c3c",
         "marker-symbol": "restaurant",
-        "plato": "Dulces / postres",
-        "tabelog": "https://tabelog.com/rst/rstsearch/?sw=Nonbei%20Yokocho%20Tokio",
-        "tabelog_score": null
+        "plato": "Dulces / postres"
       }
     },
     {
@@ -4347,9 +4251,7 @@
         "day": null,
         "marker-color": "#e74c3c",
         "marker-symbol": "restaurant",
-        "plato": "Teishoku (comida casera)",
-        "tabelog": "https://tabelog.com/rst/rstsearch/?sw=Shinpachi%20Shokudo",
-        "tabelog_score": null
+        "plato": "Teishoku (comida casera)"
       }
     },
     {
@@ -4374,9 +4276,7 @@
         "day": null,
         "marker-color": "#e74c3c",
         "marker-symbol": "restaurant",
-        "plato": "Tempura / tendon",
-        "tabelog": "https://tabelog.com/rst/rstsearch/?sw=Ginza%20Tendon%20Itsuki%20Tokio",
-        "tabelog_score": null
+        "plato": "Tempura / tendon"
       }
     },
     {
@@ -4401,9 +4301,7 @@
         "day": null,
         "marker-color": "#e74c3c",
         "marker-symbol": "restaurant",
-        "plato": "Ramen",
-        "tabelog": "https://tabelog.com/rst/rstsearch/?sw=%E5%92%8C%E7%89%9B%E3%83%A9%E3%83%BC%E3%83%A1%E3%83%B3",
-        "tabelog_score": null
+        "plato": "Ramen"
       }
     },
     {
@@ -4428,9 +4326,7 @@
         "day": null,
         "marker-color": "#e74c3c",
         "marker-symbol": "restaurant",
-        "plato": "Okonomiyaki",
-        "tabelog": "https://tabelog.com/rst/rstsearch/?sw=Okonomiyaki%20YaiYai%20Tokio",
-        "tabelog_score": null
+        "plato": "Okonomiyaki"
       }
     },
     {
@@ -4455,9 +4351,7 @@
         "day": null,
         "marker-color": "#e74c3c",
         "marker-symbol": "restaurant",
-        "plato": "Udon",
-        "tabelog": "https://tabelog.com/rst/rstsearch/?sw=Yamashita%20Honki%20Udon%20Tokio",
-        "tabelog_score": null
+        "plato": "Udon"
       }
     },
     {
@@ -4482,9 +4376,7 @@
         "day": null,
         "marker-color": "#e74c3c",
         "marker-symbol": "restaurant",
-        "plato": "Tonkatsu",
-        "tabelog": "https://tabelog.com/rst/rstsearch/?sw=Katsuya",
-        "tabelog_score": null
+        "plato": "Tonkatsu"
       }
     },
     {
@@ -4533,9 +4425,7 @@
         "day": null,
         "marker-color": "#e74c3c",
         "marker-symbol": "restaurant",
-        "plato": "Gyoza",
-        "tabelog": "https://tabelog.com/rst/rstsearch/?sw=Gyoza%20Dokoro%20Tachibana%20Tokio",
-        "tabelog_score": null
+        "plato": "Gyoza"
       }
     },
     {
@@ -5136,9 +5026,7 @@
         "day": null,
         "marker-color": "#e74c3c",
         "marker-symbol": "restaurant",
-        "plato": "Kawadoko (comida sobre el río)",
-        "tabelog": "https://tabelog.com/rst/rstsearch/?sw=Kibune%20Kawadoko%20Kioto",
-        "tabelog_score": null
+        "plato": "Kawadoko (comida sobre el río)"
       }
     },
     {
@@ -5499,9 +5387,7 @@
         "day": null,
         "marker-color": "#e74c3c",
         "marker-symbol": "restaurant",
-        "plato": "Nagashi sōmen (fideos fríos)",
-        "tabelog": "https://tabelog.com/rst/rstsearch/?sw=Hirobun%20Kioto",
-        "tabelog_score": null
+        "plato": "Nagashi sōmen (fideos fríos)"
       }
     },
     {
@@ -5598,9 +5484,7 @@
         "day": null,
         "marker-color": "#e74c3c",
         "marker-symbol": "restaurant",
-        "plato": "Takoyaki",
-        "tabelog": "https://tabelog.com/rst/rstsearch/?sw=Hanadako%20Osaka",
-        "tabelog_score": null
+        "plato": "Takoyaki"
       }
     },
     {
@@ -5625,9 +5509,7 @@
         "day": null,
         "marker-color": "#e74c3c",
         "marker-symbol": "restaurant",
-        "plato": "Okonomiyaki",
-        "tabelog": "https://tabelog.com/rst/rstsearch/?sw=Chibo%20Osaka",
-        "tabelog_score": null
+        "plato": "Okonomiyaki"
       }
     },
     {
@@ -5652,9 +5534,7 @@
         "day": null,
         "marker-color": "#e74c3c",
         "marker-symbol": "restaurant",
-        "plato": "Kushikatsu / fritos",
-        "tabelog": "https://tabelog.com/rst/rstsearch/?sw=Kushikatsu%20Daruma%20Osaka",
-        "tabelog_score": null
+        "plato": "Kushikatsu / fritos"
       }
     },
     {
@@ -5679,9 +5559,7 @@
         "day": null,
         "marker-color": "#e74c3c",
         "marker-symbol": "restaurant",
-        "plato": "Udon",
-        "tabelog": "https://tabelog.com/rst/rstsearch/?sw=Dotonbori%20Imai%20Osaka",
-        "tabelog_score": null
+        "plato": "Udon"
       }
     },
     {
@@ -5706,9 +5584,7 @@
         "day": null,
         "marker-color": "#e74c3c",
         "marker-symbol": "restaurant",
-        "plato": "Cadenas (plan B niños)",
-        "tabelog": "https://tabelog.com/rst/rstsearch/?sw=Cadenas%20%27a%20prueba%20de%20ni%C3%B1os%27%20Osaka",
-        "tabelog_score": null
+        "plato": "Cadenas (plan B niños)"
       }
     },
     {
@@ -6693,9 +6569,7 @@
         "day": null,
         "marker-color": "#e74c3c",
         "marker-symbol": "restaurant",
-        "plato": "Kyo-Chūka (chino de Kioto)",
-        "tabelog": "https://tabelog.com/rst/rstsearch/?sw=%E5%BA%83%E6%9D%B1%E6%96%99%E7%90%86%E7%AB%B9%E9%A6%99",
-        "tabelog_score": null
+        "plato": "Kyo-Chūka (chino de Kioto)"
       }
     },
     {
@@ -6769,9 +6643,7 @@
         "day": null,
         "marker-color": "#e74c3c",
         "marker-symbol": "restaurant",
-        "plato": "Dulces / postres",
-        "tabelog": "https://tabelog.com/rst/rstsearch/?sw=%E7%99%BD%E9%AB%AD%E3%81%AE%E3%82%B7%E3%83%A5%E3%83%BC%E3%82%AF%E3%83%AA%E3%83%BC%E3%83%A0%E5%B7%A5%E6%88%BF",
-        "tabelog_score": null
+        "plato": "Dulces / postres"
       }
     },
     {
@@ -6796,9 +6668,7 @@
         "day": null,
         "marker-color": "#e74c3c",
         "marker-symbol": "restaurant",
-        "plato": "Onigiri",
-        "tabelog": "https://tabelog.com/rst/rstsearch/?sw=Onigiri%20Gorichan",
-        "tabelog_score": null
+        "plato": "Onigiri"
       }
     },
     {
@@ -6847,9 +6717,7 @@
         "day": null,
         "marker-color": "#e74c3c",
         "marker-symbol": "restaurant",
-        "plato": "Sushi / sashimi (atún)",
-        "tabelog": "https://tabelog.com/rst/rstsearch/?sw=Maguro%20Mart",
-        "tabelog_score": null
+        "plato": "Sushi / sashimi (atún)"
       }
     },
     {
@@ -6922,9 +6790,7 @@
         "day": null,
         "marker-color": "#e74c3c",
         "marker-symbol": "restaurant",
-        "plato": "Ramen",
-        "tabelog": "https://tabelog.com/rst/rstsearch/?sw=Ichij%C5%8Dji%20Ramen%20Street",
-        "tabelog_score": null
+        "plato": "Ramen"
       }
     },
     {
@@ -6949,9 +6815,7 @@
         "day": null,
         "marker-color": "#e74c3c",
         "marker-symbol": "restaurant",
-        "plato": "Depachika (comida para llevar)",
-        "tabelog": "https://tabelog.com/rst/rstsearch/?sw=Daimaru%20Kioto%20-%20Depachika",
-        "tabelog_score": null
+        "plato": "Depachika (comida para llevar)"
       }
     },
     {
@@ -7000,9 +6864,7 @@
         "day": null,
         "marker-color": "#e74c3c",
         "marker-symbol": "restaurant",
-        "plato": "Mercado",
-        "tabelog": "https://tabelog.com/rst/rstsearch/?sw=Mercado%20Kizu",
-        "tabelog_score": null
+        "plato": "Mercado"
       }
     },
     {
@@ -7051,9 +6913,7 @@
         "day": null,
         "marker-color": "#e74c3c",
         "marker-symbol": "restaurant",
-        "plato": "Izakaya / yakitori",
-        "tabelog": "https://tabelog.com/rst/rstsearch/?sw=%E6%80%9D%E3%81%84%E5%87%BA%E6%A8%AA%E4%B8%81",
-        "tabelog_score": null
+        "plato": "Izakaya / yakitori"
       }
     },
     {
@@ -7105,9 +6965,7 @@
         "day": null,
         "marker-color": "#e74c3c",
         "marker-symbol": "restaurant",
-        "plato": "Dulces / postres",
-        "tabelog": "https://tabelog.com/rst/rstsearch/?sw=I%E2%80%99m%20mikan",
-        "tabelog_score": null
+        "plato": "Dulces / postres"
       }
     },
     {
@@ -7132,9 +6990,7 @@
         "day": null,
         "marker-color": "#e74c3c",
         "marker-symbol": "restaurant",
-        "plato": "Dulces / postres",
-        "tabelog": "https://tabelog.com/rst/rstsearch/?sw=Hitsuji%20Doughnuts",
-        "tabelog_score": null
+        "plato": "Dulces / postres"
       }
     },
     {
