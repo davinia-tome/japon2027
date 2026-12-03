@@ -7095,6 +7095,31 @@
         "marker-symbol": "restaurant",
         "plato": "Ramen (tsukemen)"
       }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          null,
+          null
+        ]
+      },
+      "properties": {
+        "name": "Gyukatsu (cadena) - ternera empanada a la piedra",
+        "category": "restaurante",
+        "city": null,
+        "area": "cadena (varias sedes: Motomura, Katsugyu, etc.)",
+        "station": null,
+        "notes": "GYUKATSU: filete de TERNERA empanado y frito por fuera pero muy poco hecho por dentro, que terminas de cocinar TÚ a tu gusto en una PIEDRA caliente en la mesa. Se sirve como teishoku/shokudo (menú con arroz, sopa de miso y acompañamientos). Cadenas conocidas: Gyukatsu Motomura y Katsugyu, con sedes en Osaka, Kioto y Tokio (suele haber cola). Buscar la sucursal más cercana.",
+        "hours": null,
+        "url": null,
+        "priority": "media",
+        "day": null,
+        "marker-color": "#e74c3c",
+        "marker-symbol": "restaurant",
+        "plato": "Gyukatsu (ternera empanada)"
+      }
     }
   ]
 }
