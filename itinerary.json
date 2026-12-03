@@ -328,6 +328,11 @@
           "a": "Higashiyama"
         },
         {
+          "n": "Comer ramen casero en Ramen Mugyu (Karasuma; ⭐ Tabelog 3,56; cierra dom y lun)",
+          "a": "Karasuma",
+          "kids": true
+        },
+        {
           "n": "Refrescarse los pies en la orilla del río Kamo (Sanjo/Shijo) al atardecer",
           "a": "centro",
           "kids": true
@@ -462,6 +467,11 @@
           "n": "Paseo del Filosofo (Tetsugaku-no-michi)",
           "lat": 35.02662,
           "lng": 135.79546
+        },
+        {
+          "n": "Ramen Mugyu Vol. 2 Karasuma Takoyakushi (ramen) - Kioto",
+          "lat": 35.00655,
+          "lng": 135.76029
         }
       ]
     },
