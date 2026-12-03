@@ -979,26 +979,26 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          null,
-          null
+          135.49804,
+          34.67874
         ]
       },
       "properties": {
         "name": "Kuse ga Tsuyoi Menya Reiwa (ramen)",
         "category": "restaurante",
         "city": "Osaka",
-        "area": null,
+        "area": "Shinsaibashi/Yotsubashi (Minami)",
         "station": "Pendiente de geocodificar",
-        "notes": "Restaurante de ramen en Osaka. Enlace de Google Maps guardado (abre el local correcto). COORDENADAS AUN PENDIENTES: el enlace usa un CID que necesita JavaScript para dar lat/lng y el local no esta en OSM, asi que no sale como pin todavia. Para fijarlo: abrir el enlace en Google Maps y pasar la URL que incluya '@lat,lng' (sale al cargar el mapa), o la direccion/barrio.",
+        "notes": "Ramen con decoración súper OTAKU del local (anime/manga por todas partes) y un cocinero conocido; muy recomendado. SOLO EFECTIVO. Coordenadas exactas (Google Maps).",
         "hours": null,
-        "url": "https://www.google.com/maps/place//data=!4m2!3m1!1s0x6000e78efdb058cf:0xf0d78a813ca146e3?sa=X&ved=1t:8290&ictx=111",
+        "url": "https://maps.app.goo.gl/ew4jEMiiz65F46GbA",
         "priority": "media",
         "day": null,
         "marker-color": "#e74c3c",
         "marker-symbol": "restaurant",
         "plato": "Ramen",
-        "tabelog": "https://tabelog.com/rst/rstsearch/?sw=Kuse%20ga%20Tsuyoi%20Menya%20Reiwa%20Osaka",
-        "tabelog_score": null
+        "tabelog": "https://tabelog.com/en/osaka/A2701/A270201/27110897/",
+        "tabelog_score": "⭐ 3.33"
       }
     },
     {
