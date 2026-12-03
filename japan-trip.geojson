@@ -200,8 +200,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          135.7943,
-          35.0113
+          135.792721,
+          35.011525
         ]
       },
       "properties": {
@@ -210,7 +210,7 @@
         "city": "Kioto",
         "area": "Higashiyama",
         "station": "Keage (linea Tozai, metro de Kioto)",
-        "notes": "Gran templo zen con la imponente puerta Sanmon (se puede subir) y el acueducto de ladrillo Suirokaku (epoca Meiji), muy fotogenico. En el extremo sur del Paseo del Filosofo: combinan bien el mismo dia. Coordenadas aproximadas.",
+        "notes": "Gran templo zen con la imponente puerta Sanmon (se puede subir) y el acueducto de ladrillo Suirokaku (epoca Meiji), muy fotogenico. En el extremo sur del Paseo del Filosofo: combinan bien el mismo dia. Coordenadas OSM (geocodificado).",
         "hours": "08:40-17:00 (ultima entrada 16:40). Abierto a diario.",
         "url": null,
         "priority": "media",
@@ -369,8 +369,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          139.71,
-          35.6852
+          139.709547,
+          35.685072
         ]
       },
       "properties": {
@@ -379,7 +379,7 @@
         "city": "Tokio",
         "area": "Shinjuku",
         "station": "Shinjuku-gyoemmae (linea Marunouchi, metro) / Sendagaya (JR) / Shinjuku",
-        "notes": "Gran jardin nacional que combina estilos japones, ingles y frances; de los mejores de Tokio para sakura y otono. Entrada de pago y CIERRA LOS LUNES. Estaciones Shinjukugyoemmae / Shinjuku. Coordenadas aproximadas.",
+        "notes": "Gran jardin nacional que combina estilos japones, ingles y frances; de los mejores de Tokio para sakura y otono. Entrada de pago y CIERRA LOS LUNES. Estaciones Shinjukugyoemmae / Shinjuku. Coordenadas OSM (geocodificado).",
         "hours": "09:00-19:00 (ultima entrada 18:30, horario extendido de verano). Cierra lunes.",
         "url": null,
         "priority": "media",
@@ -417,8 +417,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          139.76721,
-          35.67313
+          139.767425,
+          35.672957
         ]
       },
       "properties": {
@@ -427,7 +427,7 @@
         "city": "Tokio",
         "area": "Ginza",
         "station": "Ginza (lineas Ginza/Marunouchi/Hibiya, metro)",
-        "notes": "Papeleria historica flagship de Ginza: varias plantas de material de escritura, papel japones, articulos de regalo. Direccion aprox.: 2-7-15 Ginza, Chuo-ku. Coordenadas exactas (Google Maps).",
+        "notes": "Papeleria historica flagship de Ginza: varias plantas de material de escritura, papel japones, articulos de regalo. Direccion aprox.: 2-7-15 Ginza, Chuo-ku. Coordenadas exactas (Google Maps). Coordenadas OSM (geocodificado).",
         "hours": null,
         "url": null,
         "priority": "media",
@@ -803,8 +803,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          135.8483,
-          34.6817
+          135.846075,
+          34.680506
         ]
       },
       "properties": {
@@ -813,7 +813,7 @@
         "city": "Nara",
         "area": "Parque de Nara",
         "station": "Kintetsu-Nara (linea Kintetsu Nara) + bus/paseo",
-        "notes": "Santuario sintoista principal de Nara, famoso por sus miles de farolillos: de bronce colgados en los pasillos y de piedra en los caminos de acceso por el bosque. Patrimonio de la Humanidad. En el extremo este del Parque de Nara. Coordenadas aproximadas.",
+        "notes": "Santuario sintoista principal de Nara, famoso por sus miles de farolillos: de bronce colgados en los pasillos y de piedra en los caminos de acceso por el bosque. Patrimonio de la Humanidad. En el extremo este del Parque de Nara. Coordenadas OSM (geocodificado).",
         "hours": "06:30-17:30 (horario de verano). La zona de culto especial abre 09:00-16:00.",
         "url": null,
         "priority": "media",
@@ -827,8 +827,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          135.829,
-          34.678
+          135.837091,
+          34.678357
         ]
       },
       "properties": {
@@ -837,7 +837,7 @@
         "city": "Nara",
         "area": "Naramachi",
         "station": "Kintetsu-Nara (linea Kintetsu Nara) / JR Nara + paseo",
-        "notes": "Antiguo barrio de comerciantes de Nara: calles con casas tradicionales machiya reconvertidas en tiendas, cafes, pequenos museos y talleres de artesania. Al sur del estanque Sarusawa / Kofuku-ji. Ideal para pasear tras ver el parque. Coordenadas aproximadas.",
+        "notes": "Antiguo barrio de comerciantes de Nara: calles con casas tradicionales machiya reconvertidas en tiendas, cafes, pequenos museos y talleres de artesania. Al sur del estanque Sarusawa / Kofuku-ji. Ideal para pasear tras ver el parque. Coordenadas OSM (geocodificado).",
         "hours": null,
         "url": null,
         "priority": "media",
@@ -1046,8 +1046,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          135.4323,
-          34.6654
+          135.432453,
+          34.665639
         ]
       },
       "properties": {
@@ -1056,7 +1056,7 @@
         "city": "Osaka",
         "area": "Konohana-ku",
         "station": "Universal-City (linea JR Yumesaki/Sakurajima)",
-        "notes": "Parque tematico con Super Nintendo World y The Wizarding World of Harry Potter. Se llena mucho: comprar entrada con fecha por adelantado y valorar Express Pass; Super Nintendo World puede requerir Area Timed Entry. Estacion Universal-City (linea JR Yumesaki). Coordenadas aproximadas.",
+        "notes": "Parque tematico con Super Nintendo World y The Wizarding World of Harry Potter. Se llena mucho: comprar entrada con fecha por adelantado y valorar Express Pass; Super Nintendo World puede requerir Area Timed Entry. Estacion Universal-City (linea JR Yumesaki). Coordenadas OSM (geocodificado).",
         "hours": "~08:30/09:00-21:00/22:00 (varia segun el dia). Abierto a diario; confirmar el calendario oficial unas semanas antes.",
         "url": null,
         "priority": "media",
@@ -1268,8 +1268,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          139.7016,
-          35.658
+          139.702262,
+          35.658286
         ]
       },
       "properties": {
@@ -1278,7 +1278,7 @@
         "city": "Tokio",
         "area": "Shibuya",
         "station": "Shibuya (JR Yamanote y varias lineas de metro)",
-        "notes": "Mirador de pago en la azotea del rascacielos Shibuya Scramble Square (piso ~230 m, terraza al aire libre). Vistas espectaculares del cruce de Shibuya y, con buen dia, del monte Fuji. Entrada con fecha/hora: reservar online, el atardecer vuela. Sobre la estacion de Shibuya. Coordenadas aproximadas.",
+        "notes": "Mirador de pago en la azotea del rascacielos Shibuya Scramble Square (piso ~230 m, terraza al aire libre). Vistas espectaculares del cruce de Shibuya y, con buen dia, del monte Fuji. Entrada con fecha/hora: reservar online, el atardecer vuela. Sobre la estacion de Shibuya. Coordenadas OSM (geocodificado).",
         "hours": "10:00-22:30 (ultima entrada 21:20). Abierto a diario; la azotea puede cerrar por mal tiempo.",
         "url": null,
         "priority": "media",
@@ -1292,8 +1292,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          139.6917,
-          35.6896
+          139.691709,
+          35.689496
         ]
       },
       "properties": {
@@ -1302,7 +1302,7 @@
         "city": "Tokio",
         "area": "Nishi-Shinjuku",
         "station": "Tochomae (linea Oedo, metro) / Shinjuku",
-        "notes": "Sede del gobierno metropolitano ('Tocho'). Miradores GRATUITOS en la planta 45 (~202 m) de las dos torres, con vistas de Tokio y del Fuji con buen tiempo. Alternativa gratis al Shibuya Sky. En Nishi-Shinjuku, cerca de Shinjuku Gyoen. Coordenadas aproximadas.",
+        "notes": "Sede del gobierno metropolitano ('Tocho'). Miradores GRATUITOS en la planta 45 (~202 m) de las dos torres, con vistas de Tokio y del Fuji con buen tiempo. Alternativa gratis al Shibuya Sky. En Nishi-Shinjuku, cerca de Shinjuku Gyoen. Coordenadas OSM (geocodificado).",
         "hours": "Torre Sur 09:30-22:00; Torre Norte 09:30-17:30 (hasta 22:00 si la Sur cierra). Ultima entrada 30 min antes. Sur cierra 1er y 3er martes (6 y 20 jul); Norte cierra 2o y 4o lunes (12 y 26 jul).",
         "url": null,
         "priority": "media",
@@ -1341,8 +1341,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          135.785,
-          34.9949
+          135.784439,
+          34.994303
         ]
       },
       "properties": {
@@ -1351,7 +1351,7 @@
         "city": "Kioto",
         "area": "Higashiyama sur",
         "station": "Kiyomizu-Gojo (linea Keihan) + paseo, o bus -- verificar",
-        "notes": "Templo budista Patrimonio de la Humanidad, famoso por su gran escenario de madera sobre la ladera, con vistas de Kioto. Muy concurrido: ir temprano. Se sube por las cuestas Ninenzaka/Sannenzaka (tiendas y casas tradicionales) y combina con Kodai-ji y Gion el mismo dia. Coordenadas aproximadas.",
+        "notes": "Templo budista Patrimonio de la Humanidad, famoso por su gran escenario de madera sobre la ladera, con vistas de Kioto. Muy concurrido: ir temprano. Se sube por las cuestas Ninenzaka/Sannenzaka (tiendas y casas tradicionales) y combina con Kodai-ji y Gion el mismo dia. Coordenadas OSM (geocodificado).",
         "hours": "06:00-18:30 (horario extendido de verano). Abierto a diario.",
         "url": null,
         "priority": "media",
@@ -1389,8 +1389,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          139.74,
-          35.6605
+          139.743418,
+          35.662002
         ]
       },
       "properties": {
@@ -1399,7 +1399,7 @@
         "city": "Tokio",
         "area": "Azabudai Hills, Minato-ku",
         "station": "Kamiyacho (linea Hibiya, metro) / Roppongi-itchome -- Azabudai Hills",
-        "notes": "Museo de arte digital inmersivo de teamLab. Desde 2024 esta en AZABUDAI HILLS (Minato-ku), ya NO en Odaiba. Requiere entrada con fecha/hora comprada por adelantado (se agota). No confundir con teamLab Planets (que esta en Toyosu). Coordenadas aproximadas.",
+        "notes": "Museo de arte digital inmersivo de teamLab. Desde 2024 esta en AZABUDAI HILLS (Minato-ku), ya NO en Odaiba. Requiere entrada con fecha/hora comprada por adelantado (se agota). No confundir con teamLab Planets (que esta en Toyosu). Coordenadas OSM (geocodificado).",
         "hours": "08:30-21:00 (ultima entrada 20:00). Cierra algunos martes (irregular). Requiere reserva anticipada.",
         "url": "https://www.teamlab.art/e/borderless-azabudai/",
         "priority": "media",
@@ -1413,8 +1413,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          135.4897,
-          34.7052
+          135.490535,
+          34.705293
         ]
       },
       "properties": {
@@ -1423,7 +1423,7 @@
         "city": "Osaka",
         "area": "Kita-ku (Umeda)",
         "station": "Osaka/Umeda (JR y Hankyu/Hanshin/metro) + paseo",
-        "notes": "Rascacielos con el mirador 'Floating Garden Observatory' en la azotea (~170 m), con terraza circular al aire libre; muy bonito al atardecer y de noche. Mirador de pago. En Umeda, cerca de Nakazakicho y Tenjinbashisuji. Coordenadas aproximadas. Tiene una RUTA DE SELLOS por capas/etapas (ir juntando sellos por el recorrido del mirador). RECOMENDADO IR AL ATARDECER: las vistas del Floating Garden son espectaculares con la puesta de sol y las luces de Osaka de noche.",
+        "notes": "Rascacielos con el mirador 'Floating Garden Observatory' en la azotea (~170 m), con terraza circular al aire libre; muy bonito al atardecer y de noche. Mirador de pago. En Umeda, cerca de Nakazakicho y Tenjinbashisuji. Coordenadas OSM (geocodificado). Tiene una RUTA DE SELLOS por capas/etapas (ir juntando sellos por el recorrido del mirador). RECOMENDADO IR AL ATARDECER: las vistas del Floating Garden son espectaculares con la puesta de sol y las luces de Osaka de noche.",
         "hours": "Observatorio Kuchu Teien 09:30-22:30 (ultima entrada 22:00). Abierto a diario.",
         "url": null,
         "priority": "media",
@@ -1901,8 +1901,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          139.4857,
-          35.9289
+          139.488551,
+          35.92756
         ]
       },
       "properties": {
@@ -1911,7 +1911,7 @@
         "city": "Kawagoe",
         "area": "Kawagoe (Saitama)",
         "station": "Hon-Kawagoe (linea Seibu Shinjuku) / Kawagoe (JR Kawagoe y Tobu Tojo) + bus",
-        "notes": "Santuario sintoista famoso por el enmusubi (buena suerte en el amor/relaciones) y por su tunel de furin (campanillas de viento) en verano, ademas del torii de madera gigante. En Kawagoe ('Pequena Edo'), Saitama, al NORTE de Tokio: excursion de dia desde Tokio (~30-60 min, linea Tobu Tojo o Seibu Shinjuku). Se combina con el barrio historico de Kurazukuri y la calle de dulces. Coordenadas APROXIMADAS; pasar enlace de Google Maps para fijar el local. ATRACCION PARA NINOS: los omikuji (oraculos) en forma de PEZ que se 'PESCAN' con una cana: el 'tai-mikuji' (besugo rojo de la suerte / ippon-zuri mikuji) y el 'aya-mikuji' (pececillo azul) - sacas tu fortuna pescando un pez de ceramica. Divertido y muy fotogenico. TRANSPORTE EN KAWAGOE: hay un AUTOBUS CIRCULAR turistico ('Koedo Loop Bus' / bus de Koedo) con BONO DE DIA de TARIFA PLANA que para en todos los puntos de interes del pueblo y se puede usar las veces que quieras. Comprar el bono de 1 dia al llegar; verificar ruta/horarios (ver pendientes). ESPECIALIDAD LOCAL: la BATATA/boniato (satsumaimo) es el producto estrella de Kawagoe: helados y tartas de boniato morado, chips, korokke, dulces y hasta cerveza de batata; probarlo sobre todo en la calle de dulces (Kashiya Yokocho) y el barrio Kurazukuri.",
+        "notes": "Santuario sintoista famoso por el enmusubi (buena suerte en el amor/relaciones) y por su tunel de furin (campanillas de viento) en verano, ademas del torii de madera gigante. En Kawagoe ('Pequena Edo'), Saitama, al NORTE de Tokio: excursion de dia desde Tokio (~30-60 min, linea Tobu Tojo o Seibu Shinjuku). Se combina con el barrio historico de Kurazukuri y la calle de dulces. Coordenadas OSM (geocodificado). ATRACCION PARA NINOS: los omikuji (oraculos) en forma de PEZ que se 'PESCAN' con una cana: el 'tai-mikuji' (besugo rojo de la suerte / ippon-zuri mikuji) y el 'aya-mikuji' (pececillo azul) - sacas tu fortuna pescando un pez de ceramica. Divertido y muy fotogenico. TRANSPORTE EN KAWAGOE: hay un AUTOBUS CIRCULAR turistico ('Koedo Loop Bus' / bus de Koedo) con BONO DE DIA de TARIFA PLANA que para en todos los puntos de interes del pueblo y se puede usar las veces que quieras. Comprar el bono de 1 dia al llegar; verificar ruta/horarios (ver pendientes). ESPECIALIDAD LOCAL: la BATATA/boniato (satsumaimo) es el producto estrella de Kawagoe: helados y tartas de boniato morado, chips, korokke, dulces y hasta cerveza de batata; probarlo sobre todo en la calle de dulces (Kashiya Yokocho) y el barrio Kurazukuri.",
         "hours": "Recinto 24h; oficina de amuletos 08:00-16:30/18:00. Abierto a diario. En julio suele instalarse el festival de campanillas de viento (Enmusubi Furin).",
         "url": null,
         "priority": "media",
@@ -1949,8 +1949,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          139.4838,
-          35.9257
+          139.483339,
+          35.923484
         ]
       },
       "properties": {
@@ -1959,7 +1959,7 @@
         "city": "Kawagoe",
         "area": "Kurazukuri, Kawagoe (Saitama)",
         "station": "Hon-Kawagoe (Seibu Shinjuku) / Kawagoe (JR/Tobu Tojo) + bus/paseo",
-        "notes": "Torre de madera con campana, simbolo de Kawagoe (la actual es una reconstruccion de finales del s. XIX). Toca varias veces al dia. A un par de minutos de la calle principal de Kurazukuri. Coordenadas APROXIMADAS. TRANSPORTE EN KAWAGOE: hay un AUTOBUS CIRCULAR turistico ('Koedo Loop Bus' / bus de Koedo) con BONO DE DIA de TARIFA PLANA que para en todos los puntos de interes del pueblo y se puede usar las veces que quieras. Comprar el bono de 1 dia al llegar; verificar ruta/horarios (ver pendientes). ESPECIALIDAD LOCAL: la BATATA/boniato (satsumaimo) es el producto estrella de Kawagoe: helados y tartas de boniato morado, chips, korokke, dulces y hasta cerveza de batata; probarlo sobre todo en la calle de dulces (Kashiya Yokocho) y el barrio Kurazukuri.",
+        "notes": "Torre de madera con campana, simbolo de Kawagoe (la actual es una reconstruccion de finales del s. XIX). Toca varias veces al dia. A un par de minutos de la calle principal de Kurazukuri. Coordenadas OSM (geocodificado). TRANSPORTE EN KAWAGOE: hay un AUTOBUS CIRCULAR turistico ('Koedo Loop Bus' / bus de Koedo) con BONO DE DIA de TARIFA PLANA que para en todos los puntos de interes del pueblo y se puede usar las veces que quieras. Comprar el bono de 1 dia al llegar; verificar ruta/horarios (ver pendientes). ESPECIALIDAD LOCAL: la BATATA/boniato (satsumaimo) es el producto estrella de Kawagoe: helados y tartas de boniato morado, chips, korokke, dulces y hasta cerveza de batata; probarlo sobre todo en la calle de dulces (Kashiya Yokocho) y el barrio Kurazukuri.",
         "hours": "Exterior 24h; campanadas 06:00, 12:00, 15:00 y 18:00. Sin acceso interior al publico; se visita desde la calle.",
         "url": null,
         "priority": "media",
@@ -1973,8 +1973,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          139.482,
-          35.9267
+          139.481124,
+          35.924605
         ]
       },
       "properties": {
@@ -1983,7 +1983,7 @@
         "city": "Kawagoe",
         "area": "Kawagoe (Saitama)",
         "station": "Hon-Kawagoe (Seibu Shinjuku) / Kawagoe (JR/Tobu Tojo) + bus/paseo",
-        "notes": "'Callejon de las tiendas de dulces' (Penny Candy Alley): callecita empedrada con tiendas tradicionales de dagashi (chuches a la antigua) y especialidades de Kawagoe como dulces y helado de boniato morado (satsumaimo), senbei gigantes, dango y karinto. Ambiente retro, ideal con ninos. Junto a Kurazukuri / Toki no Kane. Coordenadas APROXIMADAS. TRANSPORTE EN KAWAGOE: hay un AUTOBUS CIRCULAR turistico ('Koedo Loop Bus' / bus de Koedo) con BONO DE DIA de TARIFA PLANA que para en todos los puntos de interes del pueblo y se puede usar las veces que quieras. Comprar el bono de 1 dia al llegar; verificar ruta/horarios (ver pendientes).",
+        "notes": "'Callejon de las tiendas de dulces' (Penny Candy Alley): callecita empedrada con tiendas tradicionales de dagashi (chuches a la antigua) y especialidades de Kawagoe como dulces y helado de boniato morado (satsumaimo), senbei gigantes, dango y karinto. Ambiente retro, ideal con ninos. Junto a Kurazukuri / Toki no Kane. Coordenadas OSM (geocodificado). TRANSPORTE EN KAWAGOE: hay un AUTOBUS CIRCULAR turistico ('Koedo Loop Bus' / bus de Koedo) con BONO DE DIA de TARIFA PLANA que para en todos los puntos de interes del pueblo y se puede usar las veces que quieras. Comprar el bono de 1 dia al llegar; verificar ruta/horarios (ver pendientes).",
         "hours": null,
         "url": null,
         "priority": "media",
@@ -1997,8 +1997,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          135.7785,
-          35.0036
+          135.776634,
+          35.003587
         ]
       },
       "properties": {
@@ -2007,7 +2007,7 @@
         "city": "Kioto",
         "area": "Centro de Kioto (Yasaka-jinja / Shijo-Karasuma)",
         "station": "Shijo (linea Karasuma, metro) y Karasuma (Hankyu); Gion-Shijo (Keihan)",
-        "notes": "El gran festival de Kioto, durante TODO julio. Puntos fuertes: los desfiles de carrozas yamaboko (Yamaboko Junko) ~17 jul (Saki Matsuri) y ~24 jul (Ato Matsuri), y las noches 'yoiyama' previas (14-16 y 21-23 jul) con las carrozas iluminadas y puestos de comida en el centro. COINCIDE con las fechas del viaje (jul 2027) - VERIFICAR fechas exactas del ano. Origen en el santuario Yasaka; las carrozas se concentran en la zona Shijo-Karasuma. Coordenadas APROXIMADAS (Yasaka-jinja).",
+        "notes": "El gran festival de Kioto, durante TODO julio. Puntos fuertes: los desfiles de carrozas yamaboko (Yamaboko Junko) ~17 jul (Saki Matsuri) y ~24 jul (Ato Matsuri), y las noches 'yoiyama' previas (14-16 y 21-23 jul) con las carrozas iluminadas y puestos de comida en el centro. COINCIDE con las fechas del viaje (jul 2027) - VERIFICAR fechas exactas del ano. Origen en el santuario Yasaka; las carrozas se concentran en la zona Shijo-Karasuma. Coordenadas OSM (geocodificado).",
         "hours": "Todo julio. Yoiyama (Saki) 14-16 jul 18:00-23:00 (carrozas iluminadas, calles peatonales); Desfile Yamahoko Junko (Saki) sab 17 jul desde 09:00 (~hasta 11:30-13:00), 23 carrozas por Shijo/Kawaramachi/Oike; Yoiyama (Ato) 21-23 jul tarde-noche (sin puestos); Desfile (Ato) sab 24 jul desde 09:30 (~hasta 11:50), 11 carrozas en sentido inverso.",
         "url": "https://kyoto.travel/en/travel-inspiration/gion-matsuri-festival/",
         "priority": "alta",

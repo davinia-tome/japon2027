@@ -52,8 +52,8 @@
         },
         {
           "n": "Sanmi Tsutenkaku 502 (alojamiento Osaka - RESERVA TEMPORAL)",
-          "lat": 34.6556,
-          "lng": 135.50566
+          "lat": 34.654009,
+          "lng": 135.508692
         },
         {
           "n": "Chibo (okonomiyaki) - Dotonbori",
@@ -140,8 +140,8 @@
       "pts": [
         {
           "n": "Umeda Sky Building (Floating Garden)",
-          "lat": 34.7052,
-          "lng": 135.4897
+          "lat": 34.705293,
+          "lng": 135.490535
         },
         {
           "n": "Hanadako (takoyaki) - Umeda",
@@ -283,8 +283,8 @@
       "pts": [
         {
           "n": "Universal Studios Japan (USJ)",
-          "lat": 34.6654,
-          "lng": 135.4323
+          "lat": 34.665639,
+          "lng": 135.432453
         }
       ]
     },
@@ -310,8 +310,8 @@
       "pts": [
         {
           "n": "Universal Studios Japan (USJ)",
-          "lat": 34.6654,
-          "lng": 135.4323
+          "lat": 34.665639,
+          "lng": 135.432453
         }
       ]
     },
@@ -355,18 +355,18 @@
         },
         {
           "n": "Santuario Kasuga Taisha",
-          "lat": 34.6817,
-          "lng": 135.8483
+          "lat": 34.680506,
+          "lng": 135.846075
         },
         {
           "n": "Naramachi (barrio antiguo)",
-          "lat": 34.678,
-          "lng": 135.829
+          "lat": 34.678357,
+          "lng": 135.837091
         },
         {
           "n": "FUUTEI (ryokan japonés) - Kioto (Mibu)",
-          "lat": 35.00806,
-          "lng": 135.74008
+          "lat": 35.008059,
+          "lng": 135.740078
         }
       ]
     },
@@ -466,8 +466,8 @@
         },
         {
           "n": "Templo Kiyomizu-dera",
-          "lat": 34.9949,
-          "lng": 135.785
+          "lat": 34.994303,
+          "lng": 135.784439
         },
         {
           "n": "Ninenzaka y Sannenzaka (cuestas tradicionales)",
@@ -555,8 +555,8 @@
       "pts": [
         {
           "n": "Gion Matsuri (festival de julio)",
-          "lat": 35.0036,
-          "lng": 135.7785
+          "lat": 35.003587,
+          "lng": 135.776634
         },
         {
           "n": "Pontocho (callejon tradicional)",
@@ -636,8 +636,8 @@
             },
             {
               "n": "Templo Nanzen-ji",
-              "lat": 35.0113,
-              "lng": 135.7943
+              "lat": 35.011525,
+              "lng": 135.792721
             },
             {
               "n": "Nanzen-ji Tenju-an (南禅寺 天授庵)",
@@ -911,8 +911,8 @@
         },
         {
           "n": "Louis Stage Iriya (alojamiento Tokio - RESERVADO)",
-          "lat": 35.71979,
-          "lng": 139.78936
+          "lat": 35.719794,
+          "lng": 139.789363
         },
         {
           "n": "Animate Ikebukuro (tienda insignia)",
@@ -1151,8 +1151,8 @@
       "pts": [
         {
           "n": "Kawagoe Hikawa Shrine",
-          "lat": 35.9289,
-          "lng": 139.4857
+          "lat": 35.92756,
+          "lng": 139.488551
         },
         {
           "n": "Kurazukuri (barrio historico de Kawagoe)",
@@ -1161,13 +1161,13 @@
         },
         {
           "n": "Toki no Kane (Torre de la Campana)",
-          "lat": 35.9257,
-          "lng": 139.4838
+          "lat": 35.923484,
+          "lng": 139.483339
         },
         {
           "n": "Kashiya Yokocho (calle de dulces)",
-          "lat": 35.9267,
-          "lng": 139.482
+          "lat": 35.924605,
+          "lng": 139.481124
         },
         {
           "n": "Ameya (tienda de dulces) - Kawagoe",
@@ -1221,13 +1221,13 @@
       "pts": [
         {
           "n": "Itoya Ginza (G.Itoya) - papeleria",
-          "lat": 35.67313,
-          "lng": 139.76721
+          "lat": 35.672957,
+          "lng": 139.767425
         },
         {
           "n": "teamLab Borderless (museo de arte digital)",
-          "lat": 35.6605,
-          "lng": 139.74
+          "lat": 35.662002,
+          "lng": 139.743418
         },
         {
           "n": "Dragon Ball Store (Tokyo Station)",
@@ -1350,18 +1350,18 @@
       "pts": [
         {
           "n": "Shinjuku Gyoen",
-          "lat": 35.6852,
-          "lng": 139.71
+          "lat": 35.685072,
+          "lng": 139.709547
         },
         {
           "n": "Shibuya Sky (mirador)",
-          "lat": 35.658,
-          "lng": 139.7016
+          "lat": 35.658286,
+          "lng": 139.702262
         },
         {
           "n": "Tokyo Metropolitan Government Building (mirador gratuito)",
-          "lat": 35.6896,
-          "lng": 139.6917
+          "lat": 35.689496,
+          "lng": 139.691709
         },
         {
           "n": "Kiddy Land Harajuku (juguetes)",
@@ -1516,48 +1516,48 @@
         },
         {
           "n": "Estatua de Tsubasa Ozora (Oliver Atom)",
-          "lat": 35.73415,
-          "lng": 139.83411
+          "lat": 35.734146,
+          "lng": 139.834115
         },
         {
           "n": "Estatua de Ryo Ishizaki (Bruce Harper)",
-          "lat": 35.73239,
-          "lng": 139.8358
+          "lat": 35.732395,
+          "lng": 139.835802
         },
         {
           "n": "Estatua de Kojiro Hyuga (Mark Lenders)",
-          "lat": 35.73325,
-          "lng": 139.83616
+          "lat": 35.733249,
+          "lng": 139.836158
         },
         {
           "n": "Estatua de Roberto Hongo y Tsubasa Ozora",
-          "lat": 35.73625,
-          "lng": 139.83531
+          "lat": 35.736247,
+          "lng": 139.835307
         },
         {
           "n": "Estatua de Sanae Nakazawa (Patty)",
-          "lat": 35.73576,
+          "lat": 35.735762,
           "lng": 139.83936
         },
         {
           "n": "Estatua de Taro Misaki (Tom Misaki)",
-          "lat": 35.7351,
-          "lng": 139.84296
+          "lat": 35.735104,
+          "lng": 139.842956
         },
         {
           "n": "Estatua de Genzo Wakabayashi (Benji Price)",
-          "lat": 35.73992,
-          "lng": 139.84874
+          "lat": 35.739925,
+          "lng": 139.848737
         },
         {
           "n": "Estatua de Tsubasa Ozora (Oliver) - junto a Yotsugi",
-          "lat": 35.7378,
-          "lng": 139.84981
+          "lat": 35.737801,
+          "lng": 139.849806
         },
         {
           "n": "Estatua de Tsubasa Ozora 'Twin Shoot'",
           "lat": 35.74468,
-          "lng": 139.84742
+          "lng": 139.847421
         },
         {
           "n": "Yagiri no Watashi + Parque Shibamata (río Edo)",
