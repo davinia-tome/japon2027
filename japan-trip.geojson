@@ -725,7 +725,7 @@
         "city": "Osaka",
         "area": "Kita-ku",
         "station": "Tenjinbashisuji 6-chome (lineas Tanimachi/Sakaisuji + Hankyu) / Minami-morimachi",
-        "notes": "La galeria comercial cubierta mas larga de Japon (~2,6 km): tiendas de todo tipo, comida callejera y ambiente local autentico. Muy cerca de Nakazakicho (combinan). Estaciones Tenjinbashisuji 6-chome / Minami-morimachi. Coordenadas exactas (Google Maps).",
+        "notes": "La galeria comercial cubierta mas larga de Japon (~2,6 km): tiendas de todo tipo, comida callejera y ambiente local autentico. Muy cerca de Nakazakicho (combinan). Estaciones Tenjinbashisuji 6-chome / Minami-morimachi. Coordenadas exactas (Google Maps). Es la galeria comercial mas larga de Japon (~2,6 km), muy LOCAL: alternativa menos turistica a Shinsaibashi-suji.",
         "hours": null,
         "url": null,
         "priority": "media",
@@ -6945,6 +6945,135 @@
         "notes": "El distrito de geishas (hanamachi) MAS ANTIGUO de Kioto y mucho MENOS MASIFICADO que Gion: callejuelas tradicionales de casas de te (ochaya) junto al santuario Kitano Tenmangu. Alternativa tranquila para ver el ambiente de geiko/maiko sin las multitudes de Gion. (Respetar: no acosar a las geishas; fotos con discrecion.) Coordenadas exactas (Google Maps).",
         "hours": null,
         "url": "https://maps.app.goo.gl/B6rf6SWdbikANJDM6",
+        "priority": "media",
+        "day": null,
+        "marker-color": "#1abc9c",
+        "marker-symbol": "attraction"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          135.78742,
+          35.04421
+        ]
+      },
+      "properties": {
+        "name": "Ichijōji Ramen Street (calle del ramen)",
+        "category": "restaurante",
+        "city": "Kioto",
+        "area": "Ichijōji (Sakyō-ku, norte), línea Eizan",
+        "station": "Ichijoji (Eizan)",
+        "notes": "Calle con decenas de ramen-ya donde va el LOCAL (la 'meca del ramen' de Kioto), al norte por la linea Eizan. Alternativa autentica y sin colas de turistas al Menbaka Fire Ramen. Coordenadas exactas (Google Maps).",
+        "hours": null,
+        "url": null,
+        "priority": "media",
+        "day": null,
+        "marker-color": "#e74c3c",
+        "marker-symbol": "restaurant",
+        "plato": "Ramen",
+        "tabelog": "https://tabelog.com/rst/rstsearch/?sw=Ichij%C5%8Dji%20Ramen%20Street",
+        "tabelog_score": null
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          135.7619,
+          35.00437
+        ]
+      },
+      "properties": {
+        "name": "Daimaru Kioto - Depachika (comida para llevar)",
+        "category": "restaurante",
+        "city": "Kioto",
+        "area": "Shijō (Shimogyo-ku)",
+        "station": "Karasuma / Shijo",
+        "notes": "Planta de alimentacion (depachika) de los grandes almacenes Daimaru en Shijo: comida preparada japonesa de calidad para LLEVAR (bento, tempura, dulces wagashi...). Alternativa comoda y menos agobiante que el mercado Nishiki. Coordenadas exactas (Google Maps).",
+        "hours": null,
+        "url": null,
+        "priority": "media",
+        "day": null,
+        "marker-color": "#e74c3c",
+        "marker-symbol": "restaurant",
+        "plato": "Depachika (comida para llevar)",
+        "tabelog": "https://tabelog.com/rst/rstsearch/?sw=Daimaru%20Kioto%20-%20Depachika",
+        "tabelog_score": null
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          135.76927,
+          35.00085
+        ]
+      },
+      "properties": {
+        "name": "Kiyamachi-dōri (calle junto al canal)",
+        "category": "visita",
+        "city": "Kioto",
+        "area": "Centro (junto al canal Takase, paralela a Pontocho)",
+        "station": "Gion-Shijo / Sanjo",
+        "notes": "Calle con canal (Takase-gawa) bordeada de sauces, farolillos, restaurantes e izakayas; mas local y relajada que el estrecho Pontocho. Preciosa de noche. Alternativa a Pontocho. Coordenadas exactas (Google Maps).",
+        "hours": null,
+        "url": "https://maps.app.goo.gl/vqXdSu7LrvsBfU44A",
+        "priority": "media",
+        "day": null,
+        "marker-color": "#1abc9c",
+        "marker-symbol": "attraction"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          135.50017,
+          34.65733
+        ]
+      },
+      "properties": {
+        "name": "Mercado Kizu (Kizu Ichiba)",
+        "category": "restaurante",
+        "city": "Osaka",
+        "area": "Naniwa-ku (cerca de Namba/Daikokucho)",
+        "station": "Daikokucho / Namba",
+        "notes": "Mercado mayorista de Osaka (pescado, marisco, verdura) con puestos de comida; MUY local y sin turistas. Alternativa al abarrotado mercado Kuromon. Mejor por la manana. Coordenadas exactas (Google Maps).",
+        "hours": null,
+        "url": "https://maps.app.goo.gl/jEkvqsvHZXSk13YL8",
+        "priority": "media",
+        "day": null,
+        "marker-color": "#e74c3c",
+        "marker-symbol": "restaurant",
+        "plato": "Mercado",
+        "tabelog": "https://tabelog.com/rst/rstsearch/?sw=Mercado%20Kizu",
+        "tabelog_score": null
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          139.71347,
+          35.64216
+        ]
+      },
+      "properties": {
+        "name": "Yebisu Garden Place - Sky Lounge (mirador gratis)",
+        "category": "visita",
+        "city": "Tokio",
+        "area": "Ebisu (Shibuya-ku), planta 38-39",
+        "station": "Ebisu",
+        "notes": "Mirador GRATUITO en la planta 38-39 de la Yebisu Garden Place Tower, en Ebisu: vistas de Tokio de noche (se ve la Tokyo Tower). Mucho mas tranquilo y sin colas que el Skytree. Alternativa gratis al Skytree. Coordenadas exactas (Google Maps).",
+        "hours": null,
+        "url": "https://maps.app.goo.gl/pN42DaZkRhjbFGNS8",
         "priority": "media",
         "day": null,
         "marker-color": "#1abc9c",
