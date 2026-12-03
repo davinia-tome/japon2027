@@ -7133,6 +7133,33 @@
         "tabelog": "https://tabelog.com/rst/rstsearch/?sw=I%E2%80%99m%20mikan",
         "tabelog_score": null
       }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          135.76494,
+          35.015
+        ]
+      },
+      "properties": {
+        "name": "Donuts artesanales - Hitsuji Doughnuts (Kioto)",
+        "category": "restaurante",
+        "city": "Kioto",
+        "area": "",
+        "station": null,
+        "notes": "Sitio de DONUTS ARTESANALES en Kioto. Dulce para merendar con los ninos. Coordenadas exactas (Google Maps).",
+        "hours": null,
+        "url": "https://maps.app.goo.gl/nbiA3V8H3AHziYvo8",
+        "priority": "media",
+        "day": null,
+        "marker-color": "#e74c3c",
+        "marker-symbol": "restaurant",
+        "plato": "Dulces / postres",
+        "tabelog": "https://tabelog.com/rst/rstsearch/?sw=Hitsuji%20Doughnuts",
+        "tabelog_score": null
+      }
     }
   ]
 }
