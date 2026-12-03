@@ -74,6 +74,11 @@
           "n": "Tennoji Park / Tenshiba (césped y juegos)",
           "lat": 34.64854,
           "lng": 135.51105
+        },
+        {
+          "n": "Dōtonbori (calle de comida / kuidaore)",
+          "lat": 34.66873,
+          "lng": 135.50098
         }
       ]
     },
@@ -166,6 +171,11 @@
           "n": "Dotonbori Imai (kitsune udon)",
           "lat": 34.66856,
           "lng": 135.50271
+        },
+        {
+          "n": "Tenjinbashisuji Shopping Street",
+          "lat": 34.70088,
+          "lng": 135.51163
         }
       ],
       "opciones": [
@@ -185,6 +195,11 @@
             {
               "n": "Pasear hasta la cascada de Minoo",
               "a": "Minoo"
+            },
+            {
+              "n": "Pasear y comer por Tenjinbashi-suji, la galería comercial cubierta más larga de Japón (~2,6 km, muy local)",
+              "a": "Tenma/Minamimorimachi",
+              "kids": true
             }
           ]
         },

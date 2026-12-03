@@ -7145,6 +7145,30 @@
         "marker-symbol": "restaurant",
         "plato": "Hitsumabushi (anguila)"
       }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          135.50098,
+          34.66873
+        ]
+      },
+      "properties": {
+        "name": "Dōtonbori (calle de comida / kuidaore)",
+        "category": "visita",
+        "city": "Osaka",
+        "area": "Namba/Minami (canal de Dōtonbori, puente Ebisubashi)",
+        "station": "Namba / Nippombashi",
+        "notes": "LA calle gastronómica de Osaka ('kuidaore', comer hasta reventar): neones y carteles gigantes (el corredor Glico, el cangrejo de Kani Doraku, el pulpo de takoyaki), a lo largo del canal de Dōtonbori. Para cenar callejeando: takoyaki, okonomiyaki, kushikatsu... Espectacular de noche y muy del gusto de los niños. Coordenadas exactas (Google Maps).",
+        "hours": null,
+        "url": null,
+        "priority": "alta",
+        "day": null,
+        "marker-color": "#bc1a1a",
+        "marker-symbol": "star"
+      }
     }
   ]
 }
