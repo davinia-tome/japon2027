@@ -350,17 +350,13 @@
       "d": 6,
       "fecha": "vie 16 jul",
       "ciudad": "Kioto",
-      "titulo": "Higashiyama: Tōfuku-ji y el sur al atardecer",
+      "titulo": "Higashiyama sur: Kiyomizu-dera y las cuestas al atardecer",
       "alojamiento": {
         "nombre": "FUUTEI (ryokan japonés, Mibu)",
         "maps": "https://maps.app.goo.gl/Ko6XXiFtrykyu2ML7",
         "horario": ""
       },
       "items": [
-        {
-          "n": "Ver la gran puerta Sanmon y los jardines de Tōfuku-ji",
-          "a": "Fushimi"
-        },
         {
           "n": "Visitar Kiyomizu-dera y bajar por las cuestas de Ninenzaka y Sannenzaka",
           "a": "Higashiyama",
@@ -435,11 +431,6 @@
           "n": "Hohei Gyoza (餃子歩兵)",
           "lat": 35.0052,
           "lng": 135.77452
-        },
-        {
-          "n": "Templo Tofuku-ji",
-          "lat": 34.97608,
-          "lng": 135.77369
         },
         {
           "n": "Pontocho (callejon tradicional)",

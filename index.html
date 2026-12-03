@@ -269,6 +269,28 @@
           </div>`;
       }
 
+      function ptIcon(name) {
+        const fe = (window.FE || {})[name];
+        if (!fe) return '📍';
+        const p = fe.props || {}, cat = p.category || '', sym = p['marker-symbol'] || '', n = (name || '').toLowerCase();
+        const has = (...k) => k.some(x => n.includes(x));
+        if (cat === 'restaurante' || sym === 'restaurant') return '🍜';
+        if (cat === 'tienda' || sym === 'shop') return '🛍️';
+        if (cat === 'alojamiento' || sym === 'lodging') return '🛏️';
+        if (cat === 'museo' || sym === 'museum') return '🏛️';
+        if (cat === 'transporte' || sym === 'rail') return '🚃';
+        if (sym === 'religious-shinto' || has('jinja', 'jingu', 'jingū', 'taisha', 'shrine', 'santuario', 'torii')) return '⛩️';
+        if (sym === 'religious-buddhist' || has('templo', 'temple', '-dera', 'nenbutsu', 'kannon')) return '🛕';
+        if (sym === 'castle' || has('castillo', 'castle')) return '🏯';
+        if (has('mirador', 'sky', 'observ', 'skytree', '展望', 'government building', 'hikarie', 'tower', 'torre')) return '🔭';
+        if (sym === 'park' || sym === 'garden' || has('parque', 'park', 'jardín', 'jardin', 'garden', 'gyoen')) return '🌳';
+        if (sym === 'swimming' || has('piscina', 'pool', 'seawater')) return '🏊';
+        if (has('calle', 'street', 'yokocho', '横丁', 'pontocho', 'dōtonbori', 'dotonbori', 'galería', 'galeria', 'shopping', 'arcade', 'mercado', 'market', 'naramachi', 'barrio', 'road', '-dori', '-dōri', 'ruta')) return '🏮';
+        if (has('cascada', 'falls', 'bosque', 'bambú', 'bamboo', 'río ', 'river', 'monte', 'sendero')) return '🌿';
+        if (cat === 'actividad' || sym === 'star') return '🎡';
+        return '📍';
+      }
+
       function mapsLink(f) {
         const p = f.properties, g = f.geometry.coordinates;
         if (p.url) return p.url;
@@ -631,7 +653,7 @@
 
       function renderItinerary(data) {
         const meta = document.getElementById('itin-meta');
-        if (meta) meta.innerHTML = `✈️ ${data.vuelo || ''}<br><span class="text-slate-400">${data.nota || ''}</span><br><span class="text-slate-400">👍🧒 = actividad que suele gustar a los niños · toca un punto (ⓘ) para ver su ficha</span>`;
+        if (meta) meta.innerHTML = `✈️ ${data.vuelo || ''}<br><span class="text-slate-400">${data.nota || ''}</span><br><span class="text-slate-400">👍🧒 = actividad que suele gustar a los niños · toca un punto (ⓘ) para ver su ficha</span><br><span class="text-slate-400 text-[11px]">⛩️ santuario · 🛕 templo · 🏯 castillo · 🍜 comida · 🏮 calle/mercado · 🛍️ tienda · 🌳 parque · 🔭 mirador · 🏛️ museo · 🎡 actividad · 🏊 agua</span>`;
         const el = document.getElementById('itinerary');
         if (!el) return;
         const cityColor = c => {
@@ -649,7 +671,7 @@
         const mlHtml = (mapId, pts, col) => {
           if (!pts || !pts.length) return '';
           MAPSPECS.push({ id: mapId, pts, col });
-          const legend = pts.map((p, i) => `<li><button type="button" class="pt-toggle" data-name="${encodeURIComponent(p.n)}" data-col="${col}" data-det="det-${mapId}-${i}" style="width:100%;text-align:left;display:flex;align-items:flex-start;gap:6px;background:none;border:none;cursor:pointer;padding:2px 0"><span style="flex:0 0 auto;background:${col};color:#fff;width:15px;height:15px;border-radius:50%;display:inline-flex;align-items:center;justify-content:center;font-size:9px;font-weight:700;margin-top:1px">${i + 1}</span><span class="text-[11px] text-slate-600" style="flex:1 1 auto">${p.n}</span><span class="text-[10px] text-slate-400" style="flex:0 0 auto">ⓘ</span></button><div class="pt-detail" id="det-${mapId}-${i}" style="display:none;margin:2px 0 6px 21px"></div></li>`).join('');
+          const legend = pts.map((p, i) => `<li><button type="button" class="pt-toggle" data-name="${encodeURIComponent(p.n)}" data-col="${col}" data-det="det-${mapId}-${i}" style="width:100%;text-align:left;display:flex;align-items:flex-start;gap:6px;background:none;border:none;cursor:pointer;padding:2px 0"><span style="flex:0 0 auto;background:${col};color:#fff;width:15px;height:15px;border-radius:50%;display:inline-flex;align-items:center;justify-content:center;font-size:9px;font-weight:700;margin-top:1px">${i + 1}</span><span class="text-[11px] text-slate-600" style="flex:1 1 auto">${p.n}</span><span style="flex:0 0 auto;font-size:12px" title="tipo">${ptIcon(p.n)}</span><span class="text-[10px] text-slate-400" style="flex:0 0 auto">ⓘ</span></button><div class="pt-detail" id="det-${mapId}-${i}" style="display:none;margin:2px 0 6px 21px"></div></li>`).join('');
           return `<div id="${mapId}" style="height:180px;border-radius:0.75rem;overflow:hidden;z-index:0"></div><ol class="mt-2 space-y-1">${legend}</ol>`;
         };
         el.innerHTML = days.map(day => {
@@ -713,18 +735,12 @@
         }));
       }
 
-      fetch('itinerary.json?v=' + Date.now())
-        .then(r => r.json())
-        .then(data => { renderItinerary(data); renderCalendario(data); })
-        .catch(e => {
-          const el = document.getElementById('itinerary');
-          if (el) el.innerHTML = `<p class="text-slate-400 text-sm">Itinerario no disponible: ${e}</p>`;
-        });
-
-      fetch('japan-trip.geojson?v=' + Date.now())
-        .then(r => r.json())
-        .then(data => {
-          const feats = data.features || [];
+      Promise.all([
+        fetch('japan-trip.geojson?v=' + Date.now()).then(r => r.json()),
+        fetch('itinerary.json?v=' + Date.now()).then(r => r.json())
+      ])
+        .then(([geo, itin]) => {
+          const feats = geo.features || [];
           window.FE = {};
           feats.forEach(f => { const c = f.geometry.coordinates || []; window.FE[f.properties.name] = { props: f.properties, lat: (c[1] != null ? c[1] : null), lng: (c[0] != null ? c[0] : null) }; });
           renderStats(feats);
@@ -732,10 +748,14 @@
           initMap(feats);
           renderPlaces(feats);
           renderGastronomia(feats);
+          renderItinerary(itin);
+          renderCalendario(itin);
         })
         .catch(e => {
-          document.getElementById('places').innerHTML =
-            `<p class="text-red-600">No se pudo cargar japan-trip.geojson: ${e}</p>`;
+          const el = document.getElementById('itinerary');
+          if (el) el.innerHTML = `<p class="text-slate-400 text-sm">Datos no disponibles: ${e}</p>`;
+          const pl = document.getElementById('places');
+          if (pl) pl.innerHTML = `<p class="text-red-600">No se pudieron cargar los datos: ${e}</p>`;
         });
     </script>
   </body>
