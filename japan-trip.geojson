@@ -7120,6 +7120,31 @@
         "marker-symbol": "restaurant",
         "plato": "Gyukatsu (ternera empanada)"
       }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          null,
+          null
+        ]
+      },
+      "properties": {
+        "name": "Hitsumabushi (plato típico de Nagoya)",
+        "category": "restaurante",
+        "city": "Nagoya",
+        "area": "Nagoya (varias casas: Atsuta Horaiken, Maruya, Ibasho...)",
+        "station": null,
+        "notes": "HITSUMABUSHI: el plato tradicional de NAGOYA. Anguila (unagi) a la parrilla GLASEADA sobre arroz, que se come en 3 pasos: tal cual; luego con condimentos (cebolleta, wasabi, alga); y al final como OCHAZUKE, echandole caldo/té por encima. Hay version MODERNA con entrecot de ternera (gyu). Casas famosas: Atsuta Horaiken, Maruya Honten, Ibasho. Puede haber cola; mirar horarios.",
+        "hours": null,
+        "url": null,
+        "priority": "media",
+        "day": null,
+        "marker-color": "#e74c3c",
+        "marker-symbol": "restaurant",
+        "plato": "Hitsumabushi (anguila)"
+      }
     }
   ]
 }
