@@ -7160,6 +7160,33 @@
         "tabelog": "https://tabelog.com/rst/rstsearch/?sw=Hitsuji%20Doughnuts",
         "tabelog_score": null
       }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          135.7573,
+          35.00427
+        ]
+      },
+      "properties": {
+        "name": "Wajoryomen Sugari (ramen) - Kioto",
+        "category": "restaurante",
+        "city": "Kioto",
+        "area": "",
+        "station": null,
+        "notes": "Sitio de RAMEN en Kioto (recomendado). Coordenadas exactas (Google Maps).",
+        "hours": null,
+        "url": "https://maps.app.goo.gl/8258mVBMEMntPd2F9",
+        "priority": "media",
+        "day": null,
+        "marker-color": "#e74c3c",
+        "marker-symbol": "restaurant",
+        "plato": "Ramen",
+        "tabelog": "https://tabelog.com/rst/rstsearch/?sw=Wajoryomen%20Sugari",
+        "tabelog_score": null
+      }
     }
   ]
 }
