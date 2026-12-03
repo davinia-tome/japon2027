@@ -656,9 +656,9 @@
         const dLat = toR(bLat - aLat), dLng = toR(bLng - aLng);
         const hv = Math.sin(dLat / 2) ** 2 + Math.cos(toR(aLat)) * Math.cos(toR(bLat)) * Math.sin(dLng / 2) ** 2;
         const km = 2 * R * Math.asin(Math.sqrt(hv)) * 1.3; // factor de recorrido real sobre la línea recta
-        if (km < 1.2) { const min = Math.max(2, Math.round(km / 4.8 * 60)); return `🚶 ~${min} min`; }
+        if (km < 1.2) { const min = Math.max(2, Math.round(km / 4.8 * 60)); return { txt: `🚶 ~${min} min`, mode: 'walking' }; }
         const min = Math.round(km / 20 * 60) + 7; // transporte ~20 km/h efectivo + esperas
-        return `🚆 ~${min} min aprox.`;
+        return { txt: `🚆 ~${min} min aprox.`, mode: 'transit' };
       }
       function alojLL(a) {
         if (!a) return null;
@@ -691,7 +691,7 @@
         const mlHtml = (mapId, pts, col, aloj) => {
           if (!pts || !pts.length) return '';
           MAPSPECS.push({ id: mapId, pts, col, aloj });
-          const leg = (a, b) => `<li style="list-style:none;margin:0 0 0 7px" class="text-[10px] text-slate-400">↳ ${legInfo(a.lat, a.lng, b.lat, b.lng)}</li>`;
+          const leg = (a, b) => { const L = legInfo(a.lat, a.lng, b.lat, b.lng); const url = `https://www.google.com/maps/dir/?api=1&origin=${a.lat},${a.lng}&destination=${b.lat},${b.lng}&travelmode=${L.mode}`; return `<li style="list-style:none;margin:0 0 0 7px"><a href="${url}" target="_blank" rel="noopener" style="text-decoration:none" class="text-[10px] text-slate-400">↳ ${L.txt} · <span class="text-rose-500">ver ruta ↗</span></a></li>`; };
           const node = txt => `<li style="list-style:none" class="text-[11px] font-bold"><span style="color:${col}">🛏️ ${txt}</span></li>`;
           let h = '';
           if (aloj) h += node('Salida del alojamiento');
