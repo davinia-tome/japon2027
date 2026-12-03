@@ -645,6 +645,13 @@
           return '#64748b';
         };
         const days = data.dias || [];
+        const MAPSPECS = [];
+        const mlHtml = (mapId, pts, col) => {
+          if (!pts || !pts.length) return '';
+          MAPSPECS.push({ id: mapId, pts, col });
+          const legend = pts.map((p, i) => `<li><button type="button" class="pt-toggle" data-name="${encodeURIComponent(p.n)}" data-col="${col}" data-det="det-${mapId}-${i}" style="width:100%;text-align:left;display:flex;align-items:flex-start;gap:6px;background:none;border:none;cursor:pointer;padding:2px 0"><span style="flex:0 0 auto;background:${col};color:#fff;width:15px;height:15px;border-radius:50%;display:inline-flex;align-items:center;justify-content:center;font-size:9px;font-weight:700;margin-top:1px">${i + 1}</span><span class="text-[11px] text-slate-600" style="flex:1 1 auto">${p.n}</span><span class="text-[10px] text-slate-400" style="flex:0 0 auto">ⓘ</span></button><div class="pt-detail" id="det-${mapId}-${i}" style="display:none;margin:2px 0 6px 21px"></div></li>`).join('');
+          return `<div id="${mapId}" style="height:180px;border-radius:0.75rem;overflow:hidden;z-index:0"></div><ol class="mt-2 space-y-1">${legend}</ol>`;
+        };
         el.innerHTML = days.map(day => {
           const col = cityColor(day.ciudad);
           const liItems = arr => (arr || []).map(it => `
@@ -653,7 +660,13 @@
             </li>`).join('');
           const opcHtml = (day.opciones && day.opciones.length) ? `<div style="display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;margin-bottom:10px">${day.opciones.map(op => `<div style="background:#f8fafc;border:1px solid #e2e8f0;border-radius:8px;padding:8px"><div style="font-weight:800;font-size:11px;color:${col};margin-bottom:4px">${op.titulo}</div><ul class="space-y-1">${liItems(op.items)}</ul></div>`).join('')}</div>` : '';
           const items = liItems(day.items);
-          const hasMap = (day.pts || []).length > 0;
+          let mapsSection = '';
+          if (day.opciones && day.opciones.some(o => (o.pts || []).length)) {
+            mapsSection = day.opciones.map((op, oi) => `<div style="margin-top:8px"><div style="font-size:10px;font-weight:800;color:${col};margin-bottom:3px">🗺️ ${op.titulo}</div>${mlHtml('mm-' + day.d + '-' + oi, op.pts || [], col)}</div>`).join('');
+            if ((day.pts || []).length) mapsSection += `<div style="margin-top:8px"><div style="font-size:10px;font-weight:800;color:${col};margin-bottom:3px">🗺️ Común a las dos</div>${mlHtml('mm-' + day.d + '-c', day.pts, col)}</div>`;
+          } else {
+            mapsSection = mlHtml('mm-' + day.d, day.pts || [], col);
+          }
           return `
             <div id="dia-${day.d}" class="section-card p-5" style="border-left:5px solid ${col};scroll-margin-top:80px">
               <div class="flex items-center justify-between gap-2 mb-1">
@@ -667,26 +680,14 @@
                 })()}
               ${opcHtml}<ul class="space-y-1 mb-3">${items}</ul>
               ${day.mediodia ? `<div style="background:#fff7ed;border:1px solid #fed7aa;border-radius:0.5rem;padding:6px 9px;margin-bottom:10px" class="text-[11px] leading-relaxed"><span style="color:#9a3412"><b>🌞 12–17 h (calor):</b> ${day.mediodia}</span></div>` : ''}
-              ${hasMap ? `<div id="mm-${day.d}" style="height:180px;border-radius:0.75rem;overflow:hidden;z-index:0"></div>` : ''}
-              ${hasMap ? `<ol class="mt-2 space-y-1">${day.pts.map((p, i) => `
-                <li>
-                  <button type="button" class="pt-toggle" data-name="${encodeURIComponent(p.n)}" data-col="${col}" data-det="det-${day.d}-${i}"
-                    style="width:100%;text-align:left;display:flex;align-items:flex-start;gap:6px;background:none;border:none;cursor:pointer;padding:2px 0">
-                    <span style="flex:0 0 auto;background:${col};color:#fff;width:15px;height:15px;border-radius:50%;display:inline-flex;align-items:center;justify-content:center;font-size:9px;font-weight:700;margin-top:1px">${i + 1}</span>
-                    <span class="text-[11px] text-slate-600" style="flex:1 1 auto">${p.n}</span>
-                    <span class="text-[10px] text-slate-400" style="flex:0 0 auto">ⓘ</span>
-                  </button>
-                  <div class="pt-detail" id="det-${day.d}-${i}" style="display:none;margin:2px 0 6px 21px"></div>
-                </li>`).join('')}</ol>` : ''}
+              ${mapsSection}
             </div>`;
         }).join('');
 
-        // Mini-mapas por día
-        days.forEach(day => {
-          const pts = day.pts || [];
-          if (!pts.length) return;
-          const col = cityColor(day.ciudad);
-          const mp = L.map(`mm-${day.d}`, { zoomControl: false, attributionControl: false, scrollWheelZoom: false });
+        // Mini-mapas (por día o por opción A/B)
+        MAPSPECS.forEach(spec => {
+          const pts = spec.pts, col = spec.col;
+          const mp = L.map(spec.id, { zoomControl: false, attributionControl: false, scrollWheelZoom: false });
           L.tileLayer('https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png', { maxZoom: 19 }).addTo(mp);
           const latlngs = [];
           pts.forEach((p, i) => {
