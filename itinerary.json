@@ -398,43 +398,33 @@
       "d": 8,
       "fecha": "dom 18 jul",
       "ciudad": "Kioto",
-      "titulo": "Oeste tranquilo: Jizō-in (bambú sin masas) + Kinkaku-ji · o Kibune (fresco)",
+      "titulo": "Oeste por el tranvía Randen · o escapada fresca a Kibune",
       "alojamiento": "Kioto — Mibu/Nijō",
       "items": [
         {
-          "n": "Jizō-in (竹の寺): bambú tranquilo y poco masificado (alternativa serena a Arashiyama)",
-          "a": "Nishikyō-ku",
-          "h": "09:00–16:30 (confirmar)"
+          "n": "OPCIÓN A · Oeste (tranvía Randen) — Mañana: bambú tranquilo en Arashiyama/Sagano: Jizō-in (el 'templo del bambú') o Giō-ji + bambú de Adashino; refresco en el río Katsura (pies al agua o barca) y en el ashiyu (baño de pies) de la estación Randen",
+          "a": "Arashiyama / Sagano"
         },
         {
-          "n": "Kinkaku-ji (Pabellón Dorado) — ir temprano",
-          "a": "Kita-ku (NO)",
-          "h": "09:00–17:00"
+          "n": "OPCIÓN A · Tarde: tranvía Randen hasta Kitano → Kinkaku-ji (Pabellón Dorado, mejor temprano) y Kamishichiken (barrio de geishas tranquilo)",
+          "a": "Kitano (NO)"
         },
         {
-          "n": "Opción Sagano tranquila: Giō-ji (templo del musgo) + bambú de Adashino",
-          "a": "Sagano"
-        },
-        {
-          "n": "Alternativa anti-calor: Kibune (nagashi somen + Kifune-jinja + Kurama-dera)",
-          "a": "norte (Eizan)",
-          "kids": true
-        },
-        {
-          "n": "Bambú tranquilo alternativo: Take-no-michi (sendero de bambú en Muko, casi vacío)",
+          "n": "OPCIÓN A · Bambú aún más vacío (opcional): Take-no-michi, sendero de bambú en Muko",
           "a": "Muko"
         },
         {
-          "n": "Barrio de geishas tranquilo: Kamishichiken (NO, cerca de Kinkaku-ji)",
-          "a": "Kamigyō-ku"
+          "n": "OPCIÓN B · Norte fresco (línea Eizan) — Kibune: nagashi sōmen en Hirobun (pescar los fideos que bajan por el bambú) + Kifune-jinja (santuario del agua)",
+          "a": "Kibune",
+          "kids": true
         },
         {
-          "n": "Ramen local: Ichijōji Ramen Street (línea Eizan, de camino a Kibune/Kurama)",
-          "a": "Ichijōji",
+          "n": "OPCIÓN B · Sendero de Kibune a Kurama-dera y baño en Kurama Onsen; de camino en la línea Eizan, parada de ramen en Ichijōji Ramen Street",
+          "a": "Kurama / Ichijōji",
           "kids": true
         }
       ],
-      "mediodia": "Mejor la opción de KIBUNE (montaña, río y sombra). Si hacéis Sagano/oeste: refresco en la orilla del río Katsura (Togetsukyo: pies al agua o barca) y el ashiyu (baño de pies) de la estación Randen.",
+      "mediodia": "Si aprieta el calor, mejor la OPCIÓN B (Kibune/Kurama: montaña, río, sombra y onsen). En la OPCIÓN A (oeste), los templos a primera hora y, a mediodía, refresco en el río Katsura (pies al agua) y el ashiyu de la estación Randen.",
       "pts": [
         {
           "n": "Kinkaku-ji (Pabellon Dorado)",
