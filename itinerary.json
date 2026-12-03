@@ -345,6 +345,10 @@
         {
           "n": "Refugio de mediodía: Museo Internacional del Manga (❄️)",
           "a": "Nakagyō-ku"
+        },
+        {
+          "n": "Higashiyama norte (alternativa de otra mañana): Paseo del Filósofo con Honen-in, Nanzen-ji y su acueducto, el jardín de koi de Tenju-an, la Keage Incline, el Heian-jingū y el Okazaki-jinja (santuario de los conejos, con ema de conejo)",
+          "a": "Higashiyama norte"
         }
       ],
       "mediodia": "A cubierto a mediodía (descanso / comida con AC); Fushimi al amanecer. Refresco al atardecer: orillas del río Kamo en Sanjo/Shijo (pies en el agua), junto a Pontocho/Gion.",
@@ -413,6 +417,41 @@
           "n": "Río Kamo - orillas de Sanjo/Shijo (refresco al atardecer)",
           "lat": 35.00904,
           "lng": 135.77172
+        },
+        {
+          "n": "Templo Nanzen-ji",
+          "lat": 35.0113,
+          "lng": 135.7943
+        },
+        {
+          "n": "Nanzen-ji Tenju-an (南禅寺 天授庵)",
+          "lat": 35.0108,
+          "lng": 135.7935
+        },
+        {
+          "n": "Keage Incline (蹴上インクライン)",
+          "lat": 35.00944,
+          "lng": 135.78962
+        },
+        {
+          "n": "Honen-in (法然院)",
+          "lat": 35.02258,
+          "lng": 135.79515
+        },
+        {
+          "n": "Santuario Heian (Heian-jingu)",
+          "lat": 35.01607,
+          "lng": 135.7829
+        },
+        {
+          "n": "Okazaki-jinja (岡崎神社, santuario de los conejos)",
+          "lat": 35.01733,
+          "lng": 135.78893
+        },
+        {
+          "n": "Paseo del Filosofo (Tetsugaku-no-michi)",
+          "lat": 35.02662,
+          "lng": 135.79546
         }
       ]
     },
@@ -449,6 +488,15 @@
           "n": "Pasear por Pontocho y la orilla del Kamogawa al fresco (tarde-noche)",
           "a": "centro",
           "kids": true
+        },
+        {
+          "n": "Picar por el Mercado Nishiki ('la cocina de Kioto')",
+          "a": "Nishiki",
+          "kids": true
+        },
+        {
+          "n": "Ver el techo del dragón gemelo del templo zen Kennin-ji (en Gion)",
+          "a": "Gion"
         }
       ],
       "mediodia": "A cubierto: grandes almacenes de Shijō (Daimaru/Takashimaya) o Kyoto Station; el desfile es por la mañana.",
@@ -472,6 +520,16 @@
           "n": "Donuts artesanales - Hitsuji Doughnuts (Kioto)",
           "lat": 35.015,
           "lng": 135.76494
+        },
+        {
+          "n": "Mercado Nishiki (Nishiki Ichiba)",
+          "lat": 35.00502,
+          "lng": 135.76557
+        },
+        {
+          "n": "Kennin-ji (建仁寺)",
+          "lat": 35.00026,
+          "lng": 135.77374
         }
       ]
     },
@@ -493,6 +551,11 @@
         {
           "n": "OPCIÓN A · Tarde: tranvía Randen a Kitano → Kinkaku-ji (Pabellón Dorado) y el barrio de geishas de Kamishichiken",
           "a": "Kitano (NO)"
+        },
+        {
+          "n": "OPCIÓN A · Sagano con curiosidades: Adashino Nenbutsu-ji (miles de budas de piedra) y Otagi Nenbutsu-ji (1.200 rakan con caras divertidas), el jardín y bambú de Tenryū-ji y la villa-jardín Okōchi-Sansō",
+          "a": "Sagano",
+          "kids": true
         },
         {
           "n": "OPCIÓN A · Bambú aún más vacío (opcional): Take-no-michi, en Muko",
@@ -580,6 +643,31 @@
           "n": "Ashiyu estación Randen Arashiyama (baño de pies)",
           "lat": 35.00985,
           "lng": 135.67785
+        },
+        {
+          "n": "Kurama Onsen (baño al aire libre)",
+          "lat": 35.11924,
+          "lng": 135.77654
+        },
+        {
+          "n": "Adashino Nenbutsu-ji (化野念仏寺)",
+          "lat": 35.02692,
+          "lng": 135.66463
+        },
+        {
+          "n": "Otagi Nenbutsu-ji (愛宕念仏寺)",
+          "lat": 35.03116,
+          "lng": 135.66123
+        },
+        {
+          "n": "Tenryu-ji (templo y bambu)",
+          "lat": 35.0159,
+          "lng": 135.6737
+        },
+        {
+          "n": "Okochi-Sanso (大河内山荘庭園)",
+          "lat": 35.01663,
+          "lng": 135.66959
         }
       ]
     },
@@ -1295,6 +1383,11 @@
           "n": "Miyashita Park (azotea, niebla)",
           "lat": 35.66196,
           "lng": 139.70193
+        },
+        {
+          "n": "Omoide Yokocho (callejón de yakitori) - Shinjuku",
+          "lat": 35.69307,
+          "lng": 139.6995
         }
       ]
     },
