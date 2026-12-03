@@ -1050,6 +1050,11 @@
         {
           "n": "Opción: Gotokuji (maneki-neko), desvío por la línea Setagaya",
           "a": "Setagaya"
+        },
+        {
+          "n": "Comer: Maguro Mart (sashimi de atún de todas las partes) — REQUIERE RESERVA",
+          "a": "Nakano",
+          "kids": true
         }
       ],
       "mediodia": "Nakano Broadway (❄️) a mediodía; Inokashira a primera hora (barcas cisne y arroyo Gotenyama). Agua: jabujabu-ike gratuito del Parque Heiwa-no-Mori (abre en julio), a 10 min de Nakano Broadway.",
@@ -1098,6 +1103,11 @@
           "n": "Gyoza Dokoro Tachibana (gyozas) - Koenji",
           "lat": 35.70148,
           "lng": 139.64623
+        },
+        {
+          "n": "Sashimi de atún (todas las partes) - Maguro Mart",
+          "lat": 35.70955,
+          "lng": 139.6665
         }
       ]
     },
