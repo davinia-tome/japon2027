@@ -6875,6 +6875,33 @@
         "marker-color": "#3498db",
         "marker-symbol": "shop"
       }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          139.6665,
+          35.70955
+        ]
+      },
+      "properties": {
+        "name": "Sashimi de atún (todas las partes) - Maguro Mart",
+        "category": "restaurante",
+        "city": "Tokio",
+        "area": "",
+        "station": "",
+        "notes": "Restaurante para comer SASHIMI de ATUN de todas sus partes (distintos cortes del maguro: akami, chutoro, otoro...). Coordenadas exactas (Google Maps).",
+        "hours": null,
+        "url": "https://maps.app.goo.gl/t6KY6ZcP3YDssyGn6",
+        "priority": "media",
+        "day": null,
+        "marker-color": "#e74c3c",
+        "marker-symbol": "restaurant",
+        "plato": "Sushi / sashimi (atún)",
+        "tabelog": "https://tabelog.com/rst/rstsearch/?sw=Maguro%20Mart",
+        "tabelog_score": null
+      }
     }
   ]
 }
