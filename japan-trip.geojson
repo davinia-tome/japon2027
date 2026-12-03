@@ -7221,6 +7221,31 @@
         "tabelog": "https://tabelog.com/en/osaka/A2701/A270206/27042610/",
         "tabelog_score": "⭐ 3.49"
       }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          135.50233,
+          34.66557
+        ]
+      },
+      "properties": {
+        "name": "Rikuro's (tarta de queso) - Namba Honten",
+        "category": "restaurante",
+        "city": "Osaka",
+        "area": "Namba (local principal, junto a Ebisubashi)",
+        "station": "Namba",
+        "notes": "Famosísima TARTA DE QUESO JAPONESA temblorosa y esponjosa de Osaka (りくろーおじさんの店), recién horneada y marcada con la cara del 'tío Rikuro'. Barata y para llevar; suele haber cola pero va rápida. A los niños les encanta verla salir del horno dando botes. Coordenadas APROX (Namba).",
+        "hours": null,
+        "url": null,
+        "priority": "alta",
+        "day": null,
+        "marker-color": "#e74c3c",
+        "marker-symbol": "restaurant",
+        "plato": "Dulces (tarta de queso)"
+      }
     }
   ]
 }

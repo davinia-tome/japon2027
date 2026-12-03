@@ -36,6 +36,11 @@
           "n": "Cenar callejeando por Shinsekai y el callejón Jan-Jan Yokocho: kushikatsu, tonpeiyaki (tortilla de cerdo) o udon en Masuya, junto a la torre Tsūtenkaku",
           "a": "Shinsekai",
           "kids": true
+        },
+        {
+          "n": "Comprar la tarta de queso temblorosa de Rikuro's (recién horneada, en Namba)",
+          "a": "Namba",
+          "kids": true
         }
       ],
       "mediodia": "Llegáis a mediodía (KIX ~12:40): las horas de más calor pasan entre el aeropuerto, el tren (con AC) y el check-in. Si por la tarde aprieta, refresco en Spa World (piscinas cubiertas, al lado de la base) o la explanada de Tenshiba.",
@@ -89,6 +94,11 @@
           "n": "Masuya (udon) - Shinsekai",
           "lat": 34.65043,
           "lng": 135.50628
+        },
+        {
+          "n": "Rikuro's (tarta de queso) - Namba Honten",
+          "lat": 34.66557,
+          "lng": 135.50233
         }
       ]
     },
