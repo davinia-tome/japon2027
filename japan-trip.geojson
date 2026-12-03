@@ -6902,6 +6902,30 @@
         "tabelog": "https://tabelog.com/rst/rstsearch/?sw=Maguro%20Mart",
         "tabelog_score": null
       }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          139.69878,
+          35.66205
+        ]
+      },
+      "properties": {
+        "name": "Shibuya Parco (Nintendo Tokyo, Pokémon, Capcom, Jump)",
+        "category": "tienda",
+        "city": "Tokio",
+        "area": "Shibuya (6F 'Cyberspace Shibuya')",
+        "station": "Shibuya",
+        "notes": "Centro comercial Parco de Shibuya; su 6ª planta ('Cyberspace Shibuya') es un pisazo friki: NINTENDO TOKYO (la 1ª tienda oficial de Nintendo en Japón), POKEMON CENTER SHIBUYA + Pokémon Card Station, CAPCOM STORE, JUMP SHOP y mas tiendas de videojuegos/anime. Iman para los niños. (Tambien tiene azotea con mirador gratis.) Coordenadas exactas (Google Maps).",
+        "hours": "11:00-21:00 aprox (confirmar)",
+        "url": "https://maps.app.goo.gl/kaLJFDQt5g4zStjD7",
+        "priority": "alta",
+        "day": null,
+        "marker-color": "#3498db",
+        "marker-symbol": "shop"
+      }
     }
   ]
 }

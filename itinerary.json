@@ -867,6 +867,11 @@
           "n": "Harajuku (Kiddy Land, Yoyogi Park) + Shibuya Sky/Hikarie 11F (atardecer)",
           "a": "Shibuya",
           "kids": true
+        },
+        {
+          "n": "Shibuya Parco 6F: Nintendo Tokyo, Pokémon Center, Capcom, Jump Shop",
+          "a": "Shibuya",
+          "kids": true
         }
       ],
       "mediodia": "A cubierto: grandes almacenes de Shinjuku o One Piece Base (Marui); Gyoen temprano y azoteas al atardecer. Frescor: bosque del Santuario Meiji y Parque Yoyogi; jabujabu-ike (chapoteo infantil) del Parque Shinjuku Chuo y niebla de la azotea de Miyashita Park.",
@@ -945,6 +950,11 @@
           "n": "Namae-no-nai Sushiya (名前のない寿司屋) - 10 yen sushi, Shinjuku",
           "lat": 35.69495,
           "lng": 139.70244
+        },
+        {
+          "n": "Shibuya Parco (Nintendo Tokyo, Pokémon, Capcom, Jump)",
+          "lat": 35.66205,
+          "lng": 139.69878
         }
       ]
     },
