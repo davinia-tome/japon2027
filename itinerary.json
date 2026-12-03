@@ -11,7 +11,7 @@
       "alojamiento": {
         "nombre": "Sanmi Tsutenkaku 502 (Ebisuchō/Shinsekai)",
         "maps": "https://www.google.com/maps/search/?api=1&query=34.6556,135.50566",
-        "horario": "Check-in (hora por confirmar)"
+        "horario": "Check-in desde las 16:00"
       },
       "items": [
         {
@@ -242,9 +242,9 @@
       "ciudad": "Nara → Kioto",
       "titulo": "Nara (ciervos) + traslado a Kioto",
       "alojamiento": {
-        "nombre": "Alojamiento Kioto (Mibu, Nakagyō-ku)",
+        "nombre": "FUUTEI (ryokan japonés, Mibu)",
         "maps": "https://maps.app.goo.gl/Ko6XXiFtrykyu2ML7",
-        "horario": "Check-out Osaka (mañana) · Check-in Kioto (horas por confirmar)"
+        "horario": "Check-out Osaka hasta 11:00 · Check-in Kioto (FUUTEI) desde 15:00"
       },
       "items": [
         {
@@ -285,7 +285,7 @@
           "lng": 135.829
         },
         {
-          "n": "Alojamiento Kioto (Mibu, Nakagyo-ku - RESERVA cancelable)",
+          "n": "FUUTEI (ryokan japonés) - Kioto (Mibu)",
           "lat": 35.00806,
           "lng": 135.74008
         }
@@ -297,7 +297,7 @@
       "ciudad": "Kioto",
       "titulo": "Fushimi al amanecer + Higashiyama al atardecer",
       "alojamiento": {
-        "nombre": "Alojamiento Kioto (Mibu, Nakagyō-ku)",
+        "nombre": "FUUTEI (ryokan japonés, Mibu)",
         "maps": "https://maps.app.goo.gl/Ko6XXiFtrykyu2ML7",
         "horario": ""
       },
@@ -347,8 +347,21 @@
           "a": "Nakagyō-ku"
         },
         {
-          "n": "Higashiyama norte (alternativa de otra mañana): Paseo del Filósofo con Honen-in, Nanzen-ji y su acueducto, el jardín de koi de Tenju-an, la Keage Incline, el Heian-jingū y el Okazaki-jinja (santuario de los conejos, con ema de conejo)",
+          "n": "Alternativa de otra mañana (Higashiyama norte): pasear el Paseo del Filósofo, un sendero tranquilo junto a un canal con cerezos, parando en el templo Honen-in (puerta de paja con musgo y túmulos de arena rastrillada)",
           "a": "Higashiyama norte"
+        },
+        {
+          "n": "Alternativa: Nanzen-ji, con su gran puerta Sanmon y el acueducto de ladrillo de época Meiji; y el subtemplo Tenju-an (jardín de musgo y estanque de koi, poco masificado)",
+          "a": "Higashiyama norte"
+        },
+        {
+          "n": "Alternativa: subir la Keage Incline (antiguas vías de tren arboladas, foto bonita) y ver el Heian-jingū (enorme torii naranja y jardín)",
+          "a": "Higashiyama norte"
+        },
+        {
+          "n": "Alternativa: pedir la fortuna con un ema de conejo en el Okazaki-jinja (el 'santuario de los conejos')",
+          "a": "Higashiyama norte",
+          "kids": true
         }
       ],
       "mediodia": "A cubierto a mediodía (descanso / comida con AC); Fushimi al amanecer. Refresco al atardecer: orillas del río Kamo en Sanjo/Shijo (pies en el agua), junto a Pontocho/Gion.",
@@ -461,7 +474,7 @@
       "ciudad": "Kioto",
       "titulo": "🏮 Gion Matsuri (gran desfile)",
       "alojamiento": {
-        "nombre": "Alojamiento Kioto (Mibu, Nakagyō-ku)",
+        "nombre": "FUUTEI (ryokan japonés, Mibu)",
         "maps": "https://maps.app.goo.gl/Ko6XXiFtrykyu2ML7",
         "horario": ""
       },
@@ -539,7 +552,7 @@
       "ciudad": "Kioto",
       "titulo": "Oeste por el tranvía Randen · o escapada fresca a Kibune",
       "alojamiento": {
-        "nombre": "Alojamiento Kioto (Mibu, Nakagyō-ku)",
+        "nombre": "FUUTEI (ryokan japonés, Mibu)",
         "maps": "https://maps.app.goo.gl/Ko6XXiFtrykyu2ML7",
         "horario": ""
       },
@@ -679,7 +692,7 @@
       "alojamiento": {
         "nombre": "Kuretake Inn Premium Meieki-minami",
         "maps": "https://maps.app.goo.gl/ouMLtPyShboqSDDf7",
-        "horario": "Check-out Kioto · Check-in Nagoya (horas por confirmar)"
+        "horario": "Check-out Kioto hasta 12:00 · Check-in Nagoya desde 15:00"
       },
       "items": [
         {
@@ -836,9 +849,9 @@
       "ciudad": "Tokio",
       "titulo": "Traslado a Tokio + Ikebukuro otaku (si da la tarde)",
       "alojamiento": {
-        "nombre": "Louis Stage Iriya (Iriya, Taitō-ku)",
+        "nombre": "Louis Stage Iriya",
         "maps": "https://maps.app.goo.gl/eusKXT9zxKdyH7q79",
-        "horario": "Check-out Nagoya · Check-in Tokio (horas por confirmar)"
+        "horario": "Check-out Nagoya hasta 10:00 · Check-in Tokio desde 16:00"
       },
       "items": [
         {
@@ -908,7 +921,7 @@
       "ciudad": "Tokio",
       "titulo": "Asakusa, Ueno y Yanaka (día tranquilo, cerca de casa)",
       "alojamiento": {
-        "nombre": "Louis Stage Iriya (Iriya, Taitō-ku)",
+        "nombre": "Louis Stage Iriya",
         "maps": "https://maps.app.goo.gl/eusKXT9zxKdyH7q79",
         "horario": ""
       },
@@ -1053,7 +1066,7 @@
       "ciudad": "Tokio",
       "titulo": "🚃 Excursión a Kawagoe (día completo)",
       "alojamiento": {
-        "nombre": "Louis Stage Iriya (Iriya, Taitō-ku)",
+        "nombre": "Louis Stage Iriya",
         "maps": "https://maps.app.goo.gl/eusKXT9zxKdyH7q79",
         "horario": ""
       },
@@ -1123,7 +1136,7 @@
       "ciudad": "Tokio",
       "titulo": "teamLab + Akihabara (día inmersivo, casi todo ❄️)",
       "alojamiento": {
-        "nombre": "Louis Stage Iriya (Iriya, Taitō-ku)",
+        "nombre": "Louis Stage Iriya",
         "maps": "https://maps.app.goo.gl/eusKXT9zxKdyH7q79",
         "horario": ""
       },
@@ -1238,7 +1251,7 @@
       "ciudad": "Tokio",
       "titulo": "Shinjuku + Shibuya/Harajuku (día completo)",
       "alojamiento": {
-        "nombre": "Louis Stage Iriya (Iriya, Taitō-ku)",
+        "nombre": "Louis Stage Iriya",
         "maps": "https://maps.app.goo.gl/eusKXT9zxKdyH7q79",
         "horario": ""
       },
@@ -1397,7 +1410,7 @@
       "ciudad": "Tokio",
       "titulo": "Katsushika (Oliver y Benji) + Shibamata (día tranquilo)",
       "alojamiento": {
-        "nombre": "Louis Stage Iriya (Iriya, Taitō-ku)",
+        "nombre": "Louis Stage Iriya",
         "maps": "https://maps.app.goo.gl/eusKXT9zxKdyH7q79",
         "horario": ""
       },
@@ -1513,7 +1526,7 @@
       "ciudad": "Tokio",
       "titulo": "🚃 Excursión a Kawasaki (museos)",
       "alojamiento": {
-        "nombre": "Louis Stage Iriya (Iriya, Taitō-ku)",
+        "nombre": "Louis Stage Iriya",
         "maps": "https://maps.app.goo.gl/eusKXT9zxKdyH7q79",
         "horario": ""
       },
@@ -1550,7 +1563,7 @@
       "ciudad": "Tokio",
       "titulo": "Oeste por la línea Chūō: Kichijōji + Nakano Broadway (día tranquilo)",
       "alojamiento": {
-        "nombre": "Louis Stage Iriya (Iriya, Taitō-ku)",
+        "nombre": "Louis Stage Iriya",
         "maps": "https://maps.app.goo.gl/eusKXT9zxKdyH7q79",
         "horario": ""
       },
@@ -1659,7 +1672,7 @@
       "ciudad": "Tokio",
       "titulo": "🎆 Sumidagawa Hanabi",
       "alojamiento": {
-        "nombre": "Louis Stage Iriya (Iriya, Taitō-ku)",
+        "nombre": "Louis Stage Iriya",
         "maps": "https://maps.app.goo.gl/eusKXT9zxKdyH7q79",
         "horario": ""
       },
@@ -1692,9 +1705,9 @@
       "ciudad": "Tokio → ✈",
       "titulo": "Salida",
       "alojamiento": {
-        "nombre": "Louis Stage Iriya (Iriya, Taitō-ku)",
+        "nombre": "Louis Stage Iriya",
         "maps": "https://maps.app.goo.gl/eusKXT9zxKdyH7q79",
-        "horario": "Check-out (hora por confirmar)"
+        "horario": "Check-out hasta las 11:00"
       },
       "items": [
         {
