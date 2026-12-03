@@ -33,11 +33,6 @@
           "kids": true
         },
         {
-          "n": "Opción de cena/ramen: Kuse ga Tsuyoi Menya Reiwa (local súper otaku, Minami) — solo efectivo",
-          "a": "Shinsaibashi",
-          "kids": true
-        },
-        {
           "n": "Cenar kushikatsu (brochetas fritas) en Shinsekai, junto a la torre Tsūtenkaku",
           "a": "Shinsekai",
           "kids": true
@@ -79,11 +74,6 @@
           "n": "Tennoji Park / Tenshiba (césped y juegos)",
           "lat": 34.64854,
           "lng": 135.51105
-        },
-        {
-          "n": "Kuse ga Tsuyoi Menya Reiwa (ramen)",
-          "lat": 34.67874,
-          "lng": 135.49804
         }
       ]
     },
