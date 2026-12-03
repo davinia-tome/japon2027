@@ -370,7 +370,7 @@
       "d": 6,
       "fecha": "vie 16 jul",
       "ciudad": "Kioto",
-      "titulo": "Higashiyama sur: Kiyomizu-dera y las cuestas al atardecer",
+      "titulo": "Higashiyama sur: Kiyomizu-dera a última hora (antes del cierre) y cena en Pontocho",
       "alojamiento": {
         "nombre": "FUUTEI (ryokan japonés, Mibu)",
         "maps": "https://maps.app.goo.gl/Ko6XXiFtrykyu2ML7",
@@ -378,99 +378,92 @@
       },
       "items": [
         {
-          "n": "Visitar Kiyomizu-dera y bajar por las cuestas de Ninenzaka y Sannenzaka",
-          "a": "Higashiyama",
-          "h": "Kiyomizu 06:00–18:30"
-        },
-        {
-          "n": "Ver el jardín del templo Kōdai-ji",
-          "a": "Higashiyama"
-        },
-        {
           "n": "Comer ramen casero en Ramen Mugyu (Karasuma; ⭐ Tabelog 3,56; cierra dom y lun)",
           "a": "Karasuma",
+          "h": "~12:30",
           "kids": true
         },
         {
-          "n": "Refrescarse los pies en la orilla del río Kamo (Sanjo/Shijo) al atardecer",
-          "a": "centro",
+          "n": "Alternativa de comida: tsukemen (fideos para mojar) en Ichiryumanbai",
+          "a": "Teramachi",
+          "kids": true
+        },
+        {
+          "n": "Alternativa de comida: depachika de Daimaru Kioto (comida preparada para llevar)",
+          "a": "Shijo-Karasuma",
+          "kids": false
+        },
+        {
+          "n": "Refugio de mediodía con AC: Museo Internacional del Manga de Kioto (❄️)",
+          "a": "Karasuma-Oike",
+          "h": "13–16 h",
+          "kids": true
+        },
+        {
+          "n": "A última hora de la tarde, subir a Kiyomizu-dera antes de que cierre (menos calor y menos gentío)",
+          "a": "Higashiyama",
+          "h": "~16:30",
+          "kids": true
+        },
+        {
+          "n": "Bajar por las cuestas de Sannenzaka y Ninenzaka (tiendas y ambiente tradicional)",
+          "a": "Higashiyama",
+          "kids": true
+        },
+        {
+          "n": "Ver el jardín del templo Kōdai-ji de camino hacia Gion",
+          "a": "Higashiyama",
+          "kids": false
+        },
+        {
+          "n": "Al atardecer, refrescarse los pies en la orilla del río Kamo (Sanjo/Shijo)",
+          "a": "Kamogawa",
+          "h": "atardecer",
           "kids": true
         },
         {
           "n": "Cenar gyozas en Hohei Gyoza (Pontocho)",
           "a": "Pontocho",
+          "h": "noche",
           "kids": true
         },
         {
           "n": "Alternativa de cena: Takeka (comida china suave de Kioto en Gion: rollitos y cerdo agridulce)",
-          "a": "Gion"
+          "a": "Gion",
+          "kids": true
         },
         {
-          "n": "Alternativa de paseo/cena: Kiyamachi-dōri (calle del canal con farolillos)",
-          "a": "centro"
-        },
-        {
-          "n": "Comprar comida preparada en la depachika de Daimaru Kioto",
-          "a": "Shijō"
-        },
-        {
-          "n": "Refugio de mediodía: Museo Internacional del Manga (❄️)",
-          "a": "Nakagyō-ku"
+          "n": "Alternativa de cena/paseo: Kiyamachi-dōri (calle del canal con farolillos)",
+          "a": "Kiyamachi",
+          "kids": true
         },
         {
           "n": "Alternativa de otra mañana (Higashiyama norte): pasear el Paseo del Filósofo, un sendero tranquilo junto a un canal con cerezos, parando en el templo Honen-in (puerta de paja con musgo y túmulos de arena rastrillada)",
-          "a": "Higashiyama norte"
+          "a": "Higashiyama norte",
+          "kids": false
         },
         {
           "n": "Alternativa: Nanzen-ji, con su gran puerta Sanmon y el acueducto de ladrillo de época Meiji; y el subtemplo Tenju-an (jardín de musgo y estanque de koi, poco masificado)",
-          "a": "Higashiyama norte"
+          "a": "Higashiyama norte",
+          "kids": false
         },
         {
           "n": "Alternativa: ver el Heian-jingū (enorme torii naranja y jardín)",
-          "a": "Higashiyama norte"
+          "a": "Okazaki",
+          "kids": true
         },
         {
           "n": "Alternativa: pedir la fortuna con un ema de conejo en el Okazaki-jinja (el 'santuario de los conejos')",
-          "a": "Higashiyama norte",
+          "a": "Okazaki",
           "kids": true
         }
       ],
       "mediodia": "A cubierto a mediodía (descanso / comida con AC); Refresco al atardecer: orillas del río Kamo en Sanjo/Shijo (pies en el agua), junto a Pontocho/Gion.",
       "pts": [
         {
-          "n": "Templo Kodai-ji (y paseo de bambu)",
-          "lat": 35.00077,
-          "lng": 135.78127
-        },
-        {
-          "n": "Templo Kiyomizu-dera",
-          "lat": 34.9949,
-          "lng": 135.785
-        },
-        {
-          "n": "Hohei Gyoza (餃子歩兵)",
-          "lat": 35.0052,
-          "lng": 135.77452
-        },
-        {
-          "n": "Pontocho (callejon tradicional)",
-          "lat": 35.00393,
-          "lng": 135.77104
-        },
-        {
-          "n": "Ninenzaka y Sannenzaka (cuestas tradicionales)",
-          "lat": 34.9984,
-          "lng": 135.78084
-        },
-        {
-          "n": "Ichiryumanbai (tsukemen/dipping noodles) - Teramachi",
-          "lat": 35.00399,
-          "lng": 135.77483
-        },
-        {
-          "n": "Takeka (広東料理竹香) - Kyo-Chūka en Gion",
-          "lat": 35.00571,
-          "lng": 135.77555
+          "n": "Ramen Mugyu Vol. 2 Karasuma Takoyakushi (ramen) - Kioto",
+          "lat": 35.00655,
+          "lng": 135.76029
         },
         {
           "n": "Museo Internacional del Manga de Kioto",
@@ -478,9 +471,9 @@
           "lng": 135.75942
         },
         {
-          "n": "Kiyamachi-dōri (calle junto al canal)",
-          "lat": 35.00085,
-          "lng": 135.76927
+          "n": "Ichiryumanbai (tsukemen/dipping noodles) - Teramachi",
+          "lat": 35.00399,
+          "lng": 135.77483
         },
         {
           "n": "Daimaru Kioto - Depachika (comida para llevar)",
@@ -488,9 +481,54 @@
           "lng": 135.76211
         },
         {
+          "n": "Templo Kiyomizu-dera",
+          "lat": 34.9949,
+          "lng": 135.785
+        },
+        {
+          "n": "Ninenzaka y Sannenzaka (cuestas tradicionales)",
+          "lat": 34.9984,
+          "lng": 135.78084
+        },
+        {
+          "n": "Templo Kodai-ji (y paseo de bambu)",
+          "lat": 35.00077,
+          "lng": 135.78127
+        },
+        {
           "n": "Río Kamo - orillas de Sanjo/Shijo (refresco al atardecer)",
           "lat": 35.00904,
           "lng": 135.77172
+        },
+        {
+          "n": "Pontocho (callejon tradicional)",
+          "lat": 35.00393,
+          "lng": 135.77104
+        },
+        {
+          "n": "Hohei Gyoza (餃子歩兵)",
+          "lat": 35.0052,
+          "lng": 135.77452
+        },
+        {
+          "n": "Takeka (広東料理竹香) - Kyo-Chūka en Gion",
+          "lat": 35.00571,
+          "lng": 135.77555
+        },
+        {
+          "n": "Kiyamachi-dōri (calle junto al canal)",
+          "lat": 35.00085,
+          "lng": 135.76927
+        },
+        {
+          "n": "Paseo del Filosofo (Tetsugaku-no-michi)",
+          "lat": 35.02662,
+          "lng": 135.79546
+        },
+        {
+          "n": "Honen-in (法然院)",
+          "lat": 35.02258,
+          "lng": 135.79515
         },
         {
           "n": "Templo Nanzen-ji",
@@ -503,11 +541,6 @@
           "lng": 135.7935
         },
         {
-          "n": "Honen-in (法然院)",
-          "lat": 35.02258,
-          "lng": 135.79515
-        },
-        {
           "n": "Santuario Heian (Heian-jingu)",
           "lat": 35.01607,
           "lng": 135.7829
@@ -516,16 +549,6 @@
           "n": "Okazaki-jinja (岡崎神社, santuario de los conejos)",
           "lat": 35.01733,
           "lng": 135.78893
-        },
-        {
-          "n": "Paseo del Filosofo (Tetsugaku-no-michi)",
-          "lat": 35.02662,
-          "lng": 135.79546
-        },
-        {
-          "n": "Ramen Mugyu Vol. 2 Karasuma Takoyakushi (ramen) - Kioto",
-          "lat": 35.00655,
-          "lng": 135.76029
         }
       ]
     },
