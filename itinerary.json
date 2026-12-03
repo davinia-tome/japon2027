@@ -156,6 +156,16 @@
           "n": "Parque Ogimachi (juegos + arroyo de verano)",
           "lat": 34.70416,
           "lng": 135.50915
+        },
+        {
+          "n": "Chibo (okonomiyaki) - Dotonbori",
+          "lat": 34.66884,
+          "lng": 135.5039
+        },
+        {
+          "n": "Dotonbori Imai (kitsune udon)",
+          "lat": 34.66856,
+          "lng": 135.50271
         }
       ],
       "opciones": [
@@ -188,6 +198,11 @@
             {
               "n": "Nintendo y Pokémon en Daimaru Shinsaibashi (❄️)",
               "a": "Shinsaibashi",
+              "kids": true
+            },
+            {
+              "n": "Comer en la zona: depachika y restaurantes del propio Daimaru, o a 5 min en Dōtonbori (okonomiyaki en Chibo, udon en Dōtonbori Imai)",
+              "a": "Shinsaibashi/Dōtonbori",
               "kids": true
             }
           ]
