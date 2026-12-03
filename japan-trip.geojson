@@ -1435,30 +1435,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          137.079,
-          35.1817
-        ]
-      },
-      "properties": {
-        "name": "Ghibli Park",
-        "category": "actividad",
-        "city": "Nagoya",
-        "area": "Nagakute, Aichi (Parque Conmemorativo Expo 2005)",
-        "station": "Aichi-kyuhaku-kinen-koen (linea Linimo, desde Fujigaoka/metro de Nagoya)",
-        "notes": "Parque tematico del Studio Ghibli (abierto 2022) dentro del Aichi Commemorative Park (Moricoro Park), en Nagakute, cerca de NAGOYA (NO es el Museo Ghibli de Mitaka/Tokio). Varias areas (Grand Warehouse, Valley of Witches, Dondoko Forest...). REQUIERE entrada con fecha/hora por adelantado, por areas; se agota rapido. Acceso: linea Linimo desde Fujigaoka (metro de Nagoya) hasta Aichi-kyuhaku-kinen-koen. Encaja con la parada de Nagoya (sumo). Coordenadas aproximadas.",
-        "hours": "L-V 10:00-17:00; findes/festivos 09:00-17:00. Cierra martes (6, 13, 20 y 27 jul 2027), aunque a finales de julio (vacaciones escolares) puede abrir alguno. Requiere reserva previa (entradas el dia 10 de dos meses antes = 10 may 2027).",
-        "url": "https://ghibli-park.jp/en/",
-        "priority": "media",
-        "day": null,
-        "marker-color": "#e67e22",
-        "marker-symbol": "star"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           135.4897,
           34.7052
         ]
