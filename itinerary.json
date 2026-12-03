@@ -33,7 +33,7 @@
           "kids": true
         },
         {
-          "n": "Cenar kushikatsu (brochetas fritas) en Shinsekai, junto a la torre Tsūtenkaku",
+          "n": "Cenar callejeando por Shinsekai y el callejón Jan-Jan Yokocho: kushikatsu, tonpeiyaki (tortilla de cerdo) o udon en Masuya, junto a la torre Tsūtenkaku",
           "a": "Shinsekai",
           "kids": true
         }
@@ -79,6 +79,16 @@
           "n": "Dōtonbori (calle de comida / kuidaore)",
           "lat": 34.66873,
           "lng": 135.50098
+        },
+        {
+          "n": "Jan-Jan Yokocho (callejón de comida) - Shinsekai",
+          "lat": 34.64989,
+          "lng": 135.50612
+        },
+        {
+          "n": "Masuya (udon) - Shinsekai",
+          "lat": 34.64989,
+          "lng": 135.50612
         }
       ]
     },

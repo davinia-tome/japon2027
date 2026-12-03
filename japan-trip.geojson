@@ -7169,6 +7169,56 @@
         "marker-color": "#bc1a1a",
         "marker-symbol": "star"
       }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          135.50612,
+          34.64989
+        ]
+      },
+      "properties": {
+        "name": "Jan-Jan Yokocho (callejón de comida) - Shinsekai",
+        "category": "restaurante",
+        "city": "Osaka",
+        "area": "Shinsekai (junto a Tsūtenkaku), a un paso de la base",
+        "station": "Dobutsuen-mae / Ebisuchō",
+        "notes": "Callejón de comida estrecho y retro en Shinsekai: KUSHIKATSU (brochetas rebozadas), TONPEIYAKI (tortilla de cerdo), y bares antiguos de ambiente popular (también mesas de shogi/go). Muy del gusto para callejear y picar; al lado de la torre Tsūtenkaku y de vuestro alojamiento. Coordenadas OSM.",
+        "hours": null,
+        "url": null,
+        "priority": "alta",
+        "day": null,
+        "marker-color": "#e74c3c",
+        "marker-symbol": "restaurant",
+        "plato": "Kushikatsu / fritos"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          135.50612,
+          34.64989
+        ]
+      },
+      "properties": {
+        "name": "Masuya (udon) - Shinsekai",
+        "category": "restaurante",
+        "city": "Osaka",
+        "area": "Shinsekai (Jan-Jan Yokocho)",
+        "station": "Dobutsuen-mae / Ebisuchō",
+        "notes": "Restaurante veterano de UDON (fideos gruesos) en el callejón Jan-Jan Yokocho de Shinsekai. Casero y popular. Coordenadas APROX (Jan-Jan Yokocho); pasar enlace para fijar.",
+        "hours": null,
+        "url": null,
+        "priority": "media",
+        "day": null,
+        "marker-color": "#e74c3c",
+        "marker-symbol": "restaurant",
+        "plato": "Udon"
+      }
     }
   ]
 }
