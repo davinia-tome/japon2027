@@ -707,7 +707,7 @@
       "alojamiento": "Louis Stage Iriya — Iriya, Taitō-ku (1.262 €)",
       "items": [
         {
-          "n": "Senso-ji temprano + Asakusa Culture Center 8F (vistas gratis) + Kagetsudo (melon pan)",
+          "n": "Asakusa de día: Asakusa Culture Center 8F (vistas gratis del templo) + Kagetsudō (melon pan)",
           "a": "Asakusa",
           "kids": true
         },
@@ -725,9 +725,14 @@
           "n": "Daruma Land: pintar tu propio daruma + gachapon (a 2 min de Senso-ji)",
           "a": "Asakusa",
           "kids": true
+        },
+        {
+          "n": "Por la noche (a un paso del alojamiento): Senso-ji iluminado, mucho más tranquilo que de día",
+          "a": "Asakusa",
+          "kids": true
         }
       ],
-      "mediodia": "Refugio ❄️: Museo Nacional de Naturaleza y Ciencia (Ueno) o vuelta al hotel (lo tenéis al lado). Agua: Parque Sumida (chorros 'Shinsui Terrace' con vistas al Skytree) y kakigori junto a Shinobazu. Senso-ji y Yanaka, temprano/atardecer.",
+      "mediodia": "Refugio ❄️: Museo Nacional de Naturaleza y Ciencia (Ueno) o vuelta al hotel (lo tenéis al lado). Agua: Parque Sumida (chorros 'Shinsui Terrace' con vistas al Skytree) y kakigori junto a Shinobazu. Yanaka a primera hora/atardecer; el Senso-ji, iluminado por la noche (lo tenéis al lado de casa).",
       "pts": [
         {
           "n": "Templo Senso-ji",
