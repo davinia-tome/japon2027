@@ -6971,6 +6971,30 @@
         "tabelog": "https://tabelog.com/en/kyoto/A2601/A260201/26006820/",
         "tabelog_score": "⭐ 3.66"
       }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          139.73888,
+          35.67336
+        ]
+      },
+      "properties": {
+        "name": "Hie-jinja (pasillo de toriis) - Akasaka",
+        "category": "visita",
+        "city": "Tokio",
+        "area": "Akasaka/Nagatachō (cerca de Roppongi/Azabudai)",
+        "station": "Akasaka / Tameike-sanno",
+        "notes": "Santuario con un bonito PASILLO DE TORIIS rojos subiendo por la ladera (estilo Fushimi pero en pequeno y MUCHO menos masificado). Tranquilo y fotogenico; cerca de Roppongi/Azabudai. Para los ninos: cruzar el tunel de toriis. Coordenadas OSM.",
+        "hours": "~06:00-17:00 (recinto; confirmar)",
+        "url": null,
+        "priority": "media",
+        "day": null,
+        "marker-color": "#bc1a1a",
+        "marker-symbol": "religious-shinto"
+      }
     }
   ]
 }

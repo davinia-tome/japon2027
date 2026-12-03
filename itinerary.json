@@ -295,18 +295,13 @@
       "d": 6,
       "fecha": "vie 16 jul",
       "ciudad": "Kioto",
-      "titulo": "Fushimi al amanecer + Higashiyama al atardecer",
+      "titulo": "Higashiyama: Tōfuku-ji y el sur al atardecer",
       "alojamiento": {
         "nombre": "FUUTEI (ryokan japonés, Mibu)",
         "maps": "https://maps.app.goo.gl/Ko6XXiFtrykyu2ML7",
         "horario": ""
       },
       "items": [
-        {
-          "n": "Subir entre los miles de toriis de Fushimi Inari al amanecer",
-          "a": "Fushimi",
-          "kids": true
-        },
         {
           "n": "Ver la gran puerta Sanmon y los jardines de Tōfuku-ji",
           "a": "Fushimi"
@@ -364,13 +359,8 @@
           "kids": true
         }
       ],
-      "mediodia": "A cubierto a mediodía (descanso / comida con AC); Fushimi al amanecer. Refresco al atardecer: orillas del río Kamo en Sanjo/Shijo (pies en el agua), junto a Pontocho/Gion.",
+      "mediodia": "A cubierto a mediodía (descanso / comida con AC); Refresco al atardecer: orillas del río Kamo en Sanjo/Shijo (pies en el agua), junto a Pontocho/Gion.",
       "pts": [
-        {
-          "n": "Santuario Fushimi Inari Taisha",
-          "lat": 34.9671,
-          "lng": 135.7727
-        },
         {
           "n": "Templo Kodai-ji (y paseo de bambu)",
           "lat": 35.00077,
@@ -553,7 +543,7 @@
       },
       "items": [
         {
-          "n": "OPCIÓN A · Oeste (tranvía Randen) — Mañana: bambú tranquilo en Arashiyama/Sagano (Jizō-in o Giō-ji + bambú de Adashino), con refresco en el río Katsura (pies al agua/barca) y el ashiyu de la estación Randen",
+          "n": "OPCIÓN A · Oeste (tranvía Randen) — Mañana: bambú tranquilo en Arashiyama/Sagano (Jizō-in o Giō-ji), con refresco en el río Katsura (pies al agua/barca) y el ashiyu de la estación Randen",
           "a": "Arashiyama/Sagano"
         },
         {
@@ -586,11 +576,6 @@
           "n": "Kinkaku-ji (Pabellon Dorado)",
           "lat": 35.0394,
           "lng": 135.7292
-        },
-        {
-          "n": "Bosque de bambu de Adashino",
-          "lat": 35.0283,
-          "lng": 135.6662
         },
         {
           "n": "Giou-ji (templo del musgo y bambu)",
@@ -1143,6 +1128,11 @@
           "kids": true
         },
         {
+          "n": "Cruzar el pasillo de toriis del Hie-jinja (Akasaka, estilo Fushimi pero sin masas; cerca de Azabudai)",
+          "a": "Akasaka",
+          "kids": true
+        },
+        {
           "n": "Tiendas de personajes en la Character Street de Tokyo Station (Dragon Ball, Jump, Pokémon)",
           "a": "Tokyo",
           "kids": true
@@ -1237,6 +1227,11 @@
           "n": "Hotate Biyori (ramen de vieira)",
           "lat": 35.69856,
           "lng": 139.77717
+        },
+        {
+          "n": "Hie-jinja (pasillo de toriis) - Akasaka",
+          "lat": 35.67336,
+          "lng": 139.73888
         }
       ]
     },
