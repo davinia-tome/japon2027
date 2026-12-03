@@ -7043,6 +7043,58 @@
         "marker-color": "#bc1a1a",
         "marker-symbol": "religious-shinto"
       }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          135.76029,
+          35.00655
+        ]
+      },
+      "properties": {
+        "name": "Ramen Mugyu Vol. 2 Karasuma Takoyakushi (ramen) - Kioto",
+        "category": "restaurante",
+        "city": "Kioto",
+        "area": "",
+        "station": null,
+        "notes": "Sitio de RAMEN CASERO en Kioto (recomendado). Coordenadas exactas (Google Maps).",
+        "hours": null,
+        "url": "https://maps.app.goo.gl/ZSvdLnpmLYKJKeDF6",
+        "priority": "media",
+        "day": null,
+        "marker-color": "#e74c3c",
+        "marker-symbol": "restaurant",
+        "plato": "Ramen",
+        "tabelog": "https://tabelog.com/en/kyoto/A2601/A260201/26031480/",
+        "tabelog_score": "⭐ 3.56"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          null,
+          null
+        ]
+      },
+      "properties": {
+        "name": "Tsukemen (probar)",
+        "category": "restaurante",
+        "city": null,
+        "area": null,
+        "station": null,
+        "notes": "TSUKEMEN: como el ramen pero los FIDEOS vienen APARTE (frios o templados) y se van MOJANDO en un caldo mas concentrado e intenso. A probar durante el viaje.",
+        "hours": null,
+        "url": null,
+        "priority": "baja",
+        "day": null,
+        "marker-color": "#e74c3c",
+        "marker-symbol": "restaurant",
+        "plato": "Ramen (tsukemen)"
+      }
     }
   ]
 }
