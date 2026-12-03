@@ -255,6 +255,14 @@
         {
           "n": "Refugio ❄️ a mediodía: Museo Internacional del Manga (Karasuma-Oike)",
           "a": "Nakagyō-ku"
+        },
+        {
+          "n": "Paseo/cena: Kiyamachi-dōri (canal y farolillos) — alternativa local a Pontocho",
+          "a": "centro"
+        },
+        {
+          "n": "Comida para llevar: Daimaru Kioto depachika (Shijō)",
+          "a": "Shijō"
         }
       ],
       "mediodia": "A cubierto a mediodía (descanso / comida con AC); Fushimi al amanecer. Refresco al atardecer: orillas del río Kamo en Sanjo/Shijo (pies en el agua), junto a Pontocho/Gion.",
@@ -308,6 +316,16 @@
           "n": "Museo Internacional del Manga de Kioto",
           "lat": 35.01186,
           "lng": 135.75942
+        },
+        {
+          "n": "Kiyamachi-dōri (calle junto al canal)",
+          "lat": 35.00085,
+          "lng": 135.76927
+        },
+        {
+          "n": "Daimaru Kioto - Depachika (comida para llevar)",
+          "lat": 35.00431,
+          "lng": 135.76211
         }
       ]
     },
@@ -376,6 +394,15 @@
         {
           "n": "Bambú tranquilo alternativo: Take-no-michi (sendero de bambú en Muko, casi vacío)",
           "a": "Muko"
+        },
+        {
+          "n": "Barrio de geishas tranquilo: Kamishichiken (NO, cerca de Kinkaku-ji)",
+          "a": "Kamigyō-ku"
+        },
+        {
+          "n": "Ramen local: Ichijōji Ramen Street (línea Eizan, de camino a Kibune/Kurama)",
+          "a": "Ichijōji",
+          "kids": true
         }
       ],
       "mediodia": "Mejor la opción de KIBUNE (montaña, río y sombra). Si hacéis Sagano/oeste: refresco en la orilla del río Katsura (Togetsukyo: pies al agua o barca) y el ashiyu (baño de pies) de la estación Randen.",
@@ -429,6 +456,16 @@
           "n": "Take-no-michi (竹の径, sendero de bambú)",
           "lat": 34.96225,
           "lng": 135.69161
+        },
+        {
+          "n": "Kamishichiken (barrio de geishas)",
+          "lat": 35.03062,
+          "lng": 135.73726
+        },
+        {
+          "n": "Ichijōji Ramen Street (calle del ramen)",
+          "lat": 35.04421,
+          "lng": 135.78742
         }
       ]
     },
@@ -872,6 +909,10 @@
           "n": "Shibuya Parco 6F: Nintendo Tokyo, Pokémon Center, Capcom, Jump Shop",
           "a": "Shibuya",
           "kids": true
+        },
+        {
+          "n": "Mirador nocturno GRATIS: Yebisu Garden Place Sky Lounge (Ebisu) — alternativa al Skytree",
+          "a": "Ebisu"
         }
       ],
       "mediodia": "A cubierto: grandes almacenes de Shinjuku o One Piece Base (Marui); Gyoen temprano y azoteas al atardecer. Frescor: bosque del Santuario Meiji y Parque Yoyogi; jabujabu-ike (chapoteo infantil) del Parque Shinjuku Chuo y niebla de la azotea de Miyashita Park.",
@@ -955,6 +996,11 @@
           "n": "Shibuya Parco (Nintendo Tokyo, Pokémon, Capcom, Jump)",
           "lat": 35.66205,
           "lng": 139.69878
+        },
+        {
+          "n": "Yebisu Garden Place - Sky Lounge (mirador gratis)",
+          "lat": 35.64216,
+          "lng": 139.71347
         }
       ]
     },
