@@ -647,10 +647,12 @@
         const days = data.dias || [];
         el.innerHTML = days.map(day => {
           const col = cityColor(day.ciudad);
-          const items = (day.items || []).map(it => `
+          const liItems = arr => (arr || []).map(it => `
             <li class="text-xs text-slate-600 leading-relaxed">
               • <b>${it.n}</b>${it.kids ? ' <span title="A los niños les encanta" style="white-space:nowrap">👍🧒</span>' : ''}${it.a ? ` <span class="text-slate-400">· ${it.a}</span>` : ''}${it.h ? ` <span class="text-rose-500">· 🕒 ${it.h}</span>` : ''}
             </li>`).join('');
+          const opcHtml = (day.opciones && day.opciones.length) ? `<div style="display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;margin-bottom:10px">${day.opciones.map(op => `<div style="background:#f8fafc;border:1px solid #e2e8f0;border-radius:8px;padding:8px"><div style="font-weight:800;font-size:11px;color:${col};margin-bottom:4px">${op.titulo}</div><ul class="space-y-1">${liItems(op.items)}</ul></div>`).join('')}</div>` : '';
+          const items = liItems(day.items);
           const hasMap = (day.pts || []).length > 0;
           return `
             <div id="dia-${day.d}" class="section-card p-5" style="border-left:5px solid ${col};scroll-margin-top:80px">
@@ -663,7 +665,7 @@
                   if (typeof a === 'string') return `<div class="text-[11px] text-slate-500 mb-2">🛏️ ${a}</div>`;
                   return `<div class="text-[11px] text-slate-500 mb-2">🛏️ <a href="${a.maps}" target="_blank" rel="noopener" class="text-rose-600 hover:underline font-semibold">${a.nombre}</a>${a.horario ? ` · <span class="text-slate-400">${a.horario}</span>` : ''}</div>`;
                 })()}
-              <ul class="space-y-1 mb-3">${items}</ul>
+              ${opcHtml}<ul class="space-y-1 mb-3">${items}</ul>
               ${day.mediodia ? `<div style="background:#fff7ed;border:1px solid #fed7aa;border-radius:0.5rem;padding:6px 9px;margin-bottom:10px" class="text-[11px] leading-relaxed"><span style="color:#9a3412"><b>🌞 12–17 h (calor):</b> ${day.mediodia}</span></div>` : ''}
               ${hasMap ? `<div id="mm-${day.d}" style="height:180px;border-radius:0.75rem;overflow:hidden;z-index:0"></div>` : ''}
               ${hasMap ? `<ol class="mt-2 space-y-1">${day.pts.map((p, i) => `

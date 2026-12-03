@@ -89,29 +89,6 @@
       },
       "items": [
         {
-          "n": "OPCIÓN A · Hacer tu bote de fideos en el Cup Noodles Museum (Ikeda, ❄️)",
-          "a": "Ikeda",
-          "h": "09:30–16:30 (abre lunes)",
-          "kids": true
-        },
-        {
-          "n": "OPCIÓN A · Ver los miles de darumas del templo Katsuō-ji",
-          "a": "Minoo"
-        },
-        {
-          "n": "OPCIÓN A · Pasear hasta la cascada de Minoo",
-          "a": "Minoo"
-        },
-        {
-          "n": "OPCIÓN B · Ver el exterior del Castillo de Osaka",
-          "a": "Chūō-ku"
-        },
-        {
-          "n": "OPCIÓN B · Nintendo y Pokémon en Daimaru Shinsaibashi (❄️)",
-          "a": "Shinsaibashi",
-          "kids": true
-        },
-        {
           "n": "Subir al atardecer al Umeda Sky Building (común a las dos opciones)",
           "a": "Umeda",
           "h": "09:30–22:30",
@@ -179,6 +156,41 @@
           "n": "Parque Ogimachi (juegos + arroyo de verano)",
           "lat": 34.70416,
           "lng": 135.50915
+        }
+      ],
+      "opciones": [
+        {
+          "titulo": "Opción A · Norte fresco",
+          "items": [
+            {
+              "n": "Hacer tu bote de fideos en el Cup Noodles Museum (Ikeda, ❄️)",
+              "a": "Ikeda",
+              "h": "09:30–16:30 (abre lunes)",
+              "kids": true
+            },
+            {
+              "n": "Ver los miles de darumas del templo Katsuō-ji",
+              "a": "Minoo"
+            },
+            {
+              "n": "Pasear hasta la cascada de Minoo",
+              "a": "Minoo"
+            }
+          ]
+        },
+        {
+          "titulo": "Opción B · Osaka centro",
+          "items": [
+            {
+              "n": "Ver el exterior del Castillo de Osaka",
+              "a": "Chūō-ku"
+            },
+            {
+              "n": "Nintendo y Pokémon en Daimaru Shinsaibashi (❄️)",
+              "a": "Shinsaibashi",
+              "kids": true
+            }
+          ]
         }
       ]
     },
@@ -541,35 +553,7 @@
         "maps": "https://maps.app.goo.gl/Ko6XXiFtrykyu2ML7",
         "horario": ""
       },
-      "items": [
-        {
-          "n": "OPCIÓN A · Oeste (tranvía Randen) — Mañana: bambú tranquilo en Arashiyama/Sagano (Jizō-in o Giō-ji), con refresco en el río Katsura (pies al agua/barca) y el ashiyu de la estación Randen",
-          "a": "Arashiyama/Sagano"
-        },
-        {
-          "n": "OPCIÓN A · Tarde: tranvía Randen a Kitano → Kinkaku-ji (Pabellón Dorado) y el barrio de geishas de Kamishichiken",
-          "a": "Kitano (NO)"
-        },
-        {
-          "n": "OPCIÓN A · Sagano con curiosidades: Adashino Nenbutsu-ji (miles de budas de piedra) y Otagi Nenbutsu-ji (1.200 rakan con caras divertidas), el jardín y bambú de Tenryū-ji y la villa-jardín Okōchi-Sansō",
-          "a": "Sagano",
-          "kids": true
-        },
-        {
-          "n": "OPCIÓN A · Bambú aún más vacío (opcional): Take-no-michi, en Muko",
-          "a": "Muko"
-        },
-        {
-          "n": "OPCIÓN B · Norte fresco (línea Eizan) — Kibune: pescar los fideos de nagashi sōmen en Hirobun y ver el santuario del agua Kifune-jinja",
-          "a": "Kibune",
-          "kids": true
-        },
-        {
-          "n": "OPCIÓN B · Sendero a Kurama-dera y baño en Kurama Onsen; de camino, ramen en Ichijōji Ramen Street",
-          "a": "Kurama/Ichijōji",
-          "kids": true
-        }
-      ],
+      "items": [],
       "mediodia": "Si aprieta el calor, mejor la OPCIÓN B (Kibune/Kurama: montaña, río, sombra y onsen). En la OPCIÓN A (oeste), los templos a primera hora y, a mediodía, refresco en el río Katsura (pies al agua) y el ashiyu de la estación Randen.",
       "pts": [
         {
@@ -661,6 +645,45 @@
           "n": "Okochi-Sanso (大河内山荘庭園)",
           "lat": 35.01663,
           "lng": 135.66959
+        }
+      ],
+      "opciones": [
+        {
+          "titulo": "Opción A · Oeste (tranvía Randen)",
+          "items": [
+            {
+              "n": "Mañana: bambú tranquilo en Arashiyama/Sagano (Jizō-in o Giō-ji), con refresco en el río Katsura (pies al agua o barca) y el ashiyu de la estación Randen",
+              "a": "Arashiyama/Sagano"
+            },
+            {
+              "n": "Sagano con curiosidades: Adashino Nenbutsu-ji (miles de budas de piedra) y Otagi Nenbutsu-ji (1.200 rakan con caras divertidas), el jardín y bambú de Tenryū-ji y la villa-jardín Okōchi-Sansō",
+              "a": "Sagano",
+              "kids": true
+            },
+            {
+              "n": "Tarde: tranvía Randen a Kitano → Kinkaku-ji y el barrio de geishas de Kamishichiken",
+              "a": "Kitano (NO)"
+            },
+            {
+              "n": "Bambú aún más vacío (opcional): Take-no-michi, en Muko",
+              "a": "Muko"
+            }
+          ]
+        },
+        {
+          "titulo": "Opción B · Norte fresco (línea Eizan)",
+          "items": [
+            {
+              "n": "Kibune: pescar los fideos de nagashi sōmen en Hirobun y ver el santuario del agua Kifune-jinja",
+              "a": "Kibune",
+              "kids": true
+            },
+            {
+              "n": "Sendero a Kurama-dera y baño en Kurama Onsen; de camino, ramen en Ichijōji Ramen Street",
+              "a": "Kurama/Ichijōji",
+              "kids": true
+            }
+          ]
         }
       ]
     },
