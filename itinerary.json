@@ -1128,11 +1128,6 @@
           "kids": true
         },
         {
-          "n": "Cruzar el pasillo de toriis del Hie-jinja (Akasaka, estilo Fushimi pero sin masas; cerca de Azabudai)",
-          "a": "Akasaka",
-          "kids": true
-        },
-        {
           "n": "Tiendas de personajes en la Character Street de Tokyo Station (Dragon Ball, Jump, Pokémon)",
           "a": "Tokyo",
           "kids": true
@@ -1227,11 +1222,6 @@
           "n": "Hotate Biyori (ramen de vieira)",
           "lat": 35.69856,
           "lng": 139.77717
-        },
-        {
-          "n": "Hie-jinja (pasillo de toriis) - Akasaka",
-          "lat": 35.67336,
-          "lng": 139.73888
         }
       ]
     },
