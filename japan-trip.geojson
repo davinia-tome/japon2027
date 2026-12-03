@@ -7085,17 +7085,17 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          139.7707,
-          35.7272
+          139.77717,
+          35.69856
         ]
       },
       "properties": {
         "name": "Hotate Biyori (ramen de vieira)",
         "category": "restaurante",
         "city": "Tokio",
-        "area": "Tokio (zona Ueno/Nippori-Arakawa)",
-        "station": null,
-        "notes": "Ramen de VIEIRA (hotate): caldo con sabor intenso a vieira. Ganador de un Gran Prix de ramen. Suele haber cola; mirar horario y sistema de ticket. Coordenadas APROX; pasar enlace para fijar.",
+        "area": "Kanda Sakumachō 2-25, Chiyoda-ku (~3 min de Akihabara, salida Shōwa-dōri)",
+        "station": "Akihabara",
+        "notes": "Ramen/TSUKEMEN de VIEIRA premiado (Gran Prix; en rankings Tabelog Hyakumeiten, top-100). Plato estrella: 'Kombusui tsukemen' de vieira (base shoyu o sal), con fideos en agua de alga kombu (Gagome/Rausu) y caldo caliente de vieira, pollo y pescado. Suele venir con carpaccio de vieira, wasabi, sal de bonito, aceite de trufa y eneldo; opciones 'tokusei' (especiales) con carne, huevo marinado, wontons y vieiras a la brasa. Local MUY pequeno (pocos asientos en barra) y con cola -> lista/turnos presenciales, ir TEMPRANO. Cierra miercoles. SOLO EFECTIVO. Coordenadas exactas (Google Maps/Tabelog).",
         "hours": null,
         "url": "https://share.google/vgmOV6JHHDz6jP1iP",
         "priority": "media",

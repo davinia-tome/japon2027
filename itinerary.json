@@ -876,6 +876,10 @@
           "n": "Akihabara (tarde ❄️): Electric Town, Radio Kaikan, Super Potato, Yodobashi, gachapon, Mandarake, Animate",
           "a": "Akihabara (1 parada de Tokyo Station)",
           "kids": true
+        },
+        {
+          "n": "Comer (Akihabara): Hotate Biyori — tsukemen de vieira premiado (cola; solo efectivo; cierra miércoles)",
+          "a": "Kanda/Akihabara"
         }
       ],
       "mediodia": "El día entero ES el refugio: teamLab + Akihabara, casi todo bajo techo con AC. Agua/sombra: arroyo 'Ashimizu' de Hinokicho Park (Tokyo Midtown, junto a Azabudai) y, en Akihabara, Parque Sakuma o las terrazas sobre el río de mAAch ecute Kanda Manseibashi.",
@@ -949,6 +953,11 @@
           "n": "Parque Sakuma + mAAch ecute (Akihabara/río)",
           "lat": 35.69772,
           "lng": 139.76945
+        },
+        {
+          "n": "Hotate Biyori (ramen de vieira)",
+          "lat": 35.69856,
+          "lng": 139.77717
         }
       ]
     },
