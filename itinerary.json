@@ -7,25 +7,29 @@
       "d": 1,
       "fecha": "dom 11 jul",
       "ciudad": "Osaka",
-      "titulo": "Llegada",
+      "titulo": "Llegada a Osaka",
       "alojamiento": "Sanmi Tsutenkaku 502 — Ebisuchō/Shinsekai (Naniwa-ku)",
       "items": [
         {
-          "n": "Llegada a KIX 14:50 → Ebisuchō",
-          "h": "tarde"
+          "n": "Llegada a KIX ~12:40 (11 jul) + trámites de inmigración, sacar ICOCA y 🚄 a Osaka (Nankai → Shin-Imamiya/Namba)",
+          "h": "mediodía"
         },
         {
-          "n": "Tsūtenkaku / Shinsekai (kushikatsu)",
-          "a": "Shinsekai",
+          "n": "Comida al llegar: butaman de 551 Horai + tortitas suflé de A Happy Pancake",
+          "a": "Namba",
           "kids": true
         },
         {
-          "n": "Dotonbori / Namba + cena 551 Horai (butaman) y A Happy Pancake",
-          "a": "Namba",
+          "n": "Check-in en el alojamiento (Sanmi Tsutenkaku 502, en Ebisuchō/Shinsekai) y un rato de descanso",
+          "a": "Ebisuchō / Shinsekai"
+        },
+        {
+          "n": "Tarde-noche: paseo por Dōtonbori/Namba (neones, Glico, Don Quijote) y cena — p. ej. kushikatsu (brochetas fritas) en Shinsekai, el barrio retro de la torre Tsūtenkaku",
+          "a": "Dōtonbori / Shinsekai",
           "kids": true
         }
       ],
-      "mediodia": "En tránsito (llegáis 14:50). Refugio de agua cerca de la base (Shinsekai): Spa World (piscinas cubiertas con bañador, a 2 min) o la explanada de Tennoji/Tenshiba (chorros de agua).",
+      "mediodia": "Llegáis a mediodía (KIX ~12:40): las horas de más calor pasan entre el aeropuerto, el tren (con AC) y el check-in. Si por la tarde aprieta, refresco en Spa World (piscinas cubiertas, al lado de la base) o la explanada de Tenshiba.",
       "pts": [
         {
           "n": "551 Horai (butaman) - Namba",
@@ -56,6 +60,16 @@
           "n": "Dotonbori Imai (kitsune udon)",
           "lat": 34.66856,
           "lng": 135.50271
+        },
+        {
+          "n": "Spa World (parque acuático cubierto + onsen)",
+          "lat": 34.65017,
+          "lng": 135.50557
+        },
+        {
+          "n": "Tennoji Park / Tenshiba (césped y juegos)",
+          "lat": 34.64854,
+          "lng": 135.51105
         }
       ]
     },
@@ -130,6 +144,21 @@
           "n": "Onigiri en Nakazakichō (Onigiri Gorichan)",
           "lat": 34.70712,
           "lng": 135.50588
+        },
+        {
+          "n": "Grand Green Osaka (fuentes/agua, Umekita)",
+          "lat": 34.70431,
+          "lng": 135.49346
+        },
+        {
+          "n": "Grand Front Osaka (plaza de agua)",
+          "lat": 34.70396,
+          "lng": 135.49474
+        },
+        {
+          "n": "Parque Ogimachi (juegos + arroyo de verano)",
+          "lat": 34.70416,
+          "lng": 135.50915
         }
       ]
     },
@@ -326,6 +355,11 @@
           "n": "Daimaru Kioto - Depachika (comida para llevar)",
           "lat": 35.00431,
           "lng": 135.76211
+        },
+        {
+          "n": "Río Kamo - orillas de Sanjo/Shijo (refresco al atardecer)",
+          "lat": 35.00904,
+          "lng": 135.77172
         }
       ]
     },
@@ -466,6 +500,16 @@
           "n": "Ichijōji Ramen Street (calle del ramen)",
           "lat": 35.04421,
           "lng": 135.78742
+        },
+        {
+          "n": "Río Katsura - orilla del Togetsukyo (pies al agua + barcas)",
+          "lat": 35.01287,
+          "lng": 135.67776
+        },
+        {
+          "n": "Ashiyu estación Randen Arashiyama (baño de pies)",
+          "lat": 35.00985,
+          "lng": 135.67785
         }
       ]
     },
@@ -662,6 +706,11 @@
           "n": "Sunshine City (Namja Town, tiendas)",
           "lat": 35.72885,
           "lng": 139.71955
+        },
+        {
+          "n": "Parque Ikebukuro Nishiguchi (Global Ring, fuente)",
+          "lat": 35.73017,
+          "lng": 139.70901
         }
       ]
     },
@@ -754,6 +803,16 @@
           "n": "Daruma Land (tienda de darumas)",
           "lat": 35.71229,
           "lng": 139.79721
+        },
+        {
+          "n": "Museo Nacional de Naturaleza y Ciencia (Ueno)",
+          "lat": 35.7159,
+          "lng": 139.77669
+        },
+        {
+          "n": "Parque Sumida (Shinsui Terrace, chorros + Skytree)",
+          "lat": 35.71551,
+          "lng": 139.80314
         }
       ]
     },
@@ -797,6 +856,11 @@
           "n": "Ameya (tienda de dulces) - Kawagoe",
           "lat": 35.9267,
           "lng": 139.482
+        },
+        {
+          "n": "Kawagoe Aquatic Park (parque acuático)",
+          "lat": 35.91325,
+          "lng": 139.45036
         }
       ]
     },
@@ -885,6 +949,16 @@
           "n": "Ginza Tendon Itsuki (tempura/tendon)",
           "lat": 35.67401,
           "lng": 139.76434
+        },
+        {
+          "n": "Hinokicho Park / Ashimizu (Tokyo Midtown)",
+          "lat": 35.66683,
+          "lng": 139.73263
+        },
+        {
+          "n": "Parque Sakuma + mAAch ecute (Akihabara/río)",
+          "lat": 35.69772,
+          "lng": 139.76945
         }
       ]
     },
@@ -1001,6 +1075,21 @@
           "n": "Yebisu Garden Place - Sky Lounge (mirador gratis)",
           "lat": 35.64216,
           "lng": 139.71347
+        },
+        {
+          "n": "Santuario Meiji (Meiji Jingu)",
+          "lat": 35.67484,
+          "lng": 139.69963
+        },
+        {
+          "n": "Parque Shinjuku Chuo (Jabujabu-ike)",
+          "lat": 35.69038,
+          "lng": 139.68927
+        },
+        {
+          "n": "Miyashita Park (azotea, niebla)",
+          "lat": 35.66196,
+          "lng": 139.70193
         }
       ]
     },
@@ -1093,6 +1182,16 @@
           "n": "Estatua de Tsubasa Ozora 'Twin Shoot'",
           "lat": 35.74468,
           "lng": 139.84742
+        },
+        {
+          "n": "Yagiri no Watashi + Parque Shibamata (río Edo)",
+          "lat": 35.75923,
+          "lng": 139.88298
+        },
+        {
+          "n": "Parque Mizumoto (canales y arroyos)",
+          "lat": 35.78784,
+          "lng": 139.86942
         }
       ]
     },
@@ -1211,6 +1310,11 @@
           "n": "Sashimi de atún (todas las partes) - Maguro Mart",
           "lat": 35.70955,
           "lng": 139.6665
+        },
+        {
+          "n": "Parque Heiwa-no-Mori (zona acuática, Nakano)",
+          "lat": 35.71654,
+          "lng": 139.66203
         }
       ]
     },
