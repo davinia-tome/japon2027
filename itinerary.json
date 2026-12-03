@@ -100,7 +100,13 @@
           "lat": 34.66557,
           "lng": 135.50233
         }
-      ]
+      ],
+      "inicio": {
+        "lat": 34.4342,
+        "lng": 135.22252,
+        "nombre": "Aeropuerto de Kansai (KIX)",
+        "emoji": "✈️"
+      }
     },
     {
       "d": 2,

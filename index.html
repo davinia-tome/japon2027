@@ -688,24 +688,26 @@
         };
         const days = data.dias || [];
         const MAPSPECS = [];
-        const mlHtml = (mapId, pts, col, aloj) => {
+        const mlHtml = (mapId, pts, col, start, end) => {
           if (!pts || !pts.length) return '';
-          MAPSPECS.push({ id: mapId, pts, col, aloj });
+          MAPSPECS.push({ id: mapId, pts, col, start, end });
           const leg = (a, b) => { const L = legInfo(a.lat, a.lng, b.lat, b.lng); const url = `https://www.google.com/maps/dir/?api=1&origin=${a.lat},${a.lng}&destination=${b.lat},${b.lng}&travelmode=${L.mode}`; return `<li style="list-style:none;margin:0 0 0 7px"><a href="${url}" target="_blank" rel="noopener" style="text-decoration:none" class="text-[10px] text-slate-400">↳ ${L.txt} · <span class="text-rose-500">ver ruta ↗</span></a></li>`; };
-          const node = txt => `<li style="list-style:none" class="text-[11px] font-bold"><span style="color:${col}">🛏️ ${txt}</span></li>`;
+          const node = (emoji, txt) => `<li style="list-style:none" class="text-[11px] font-bold"><span style="color:${col}">${emoji} ${txt}</span></li>`;
           let h = '';
-          if (aloj) h += node('Salida del alojamiento');
+          if (start) h += node(start.emoji, start.txtSalida);
           pts.forEach((p, i) => {
-            const prev = i === 0 ? aloj : pts[i - 1];
+            const prev = i === 0 ? start : pts[i - 1];
             if (prev) h += leg(prev, p);
             h += `<li><button type="button" class="pt-toggle" data-name="${encodeURIComponent(p.n)}" data-col="${col}" data-det="det-${mapId}-${i}" style="width:100%;text-align:left;display:flex;align-items:flex-start;gap:6px;background:none;border:none;cursor:pointer;padding:2px 0"><span style="flex:0 0 auto;background:${col};color:#fff;width:15px;height:15px;border-radius:50%;display:inline-flex;align-items:center;justify-content:center;font-size:9px;font-weight:700;margin-top:1px">${i + 1}</span><span class="text-[11px] text-slate-600" style="flex:1 1 auto">${p.n}</span><span style="flex:0 0 auto;font-size:12px" title="tipo">${ptIcon(p.n)}</span><span class="text-[10px] text-slate-400" style="flex:0 0 auto">ⓘ</span></button><div class="pt-detail" id="det-${mapId}-${i}" style="display:none;margin:2px 0 6px 21px"></div></li>`;
           });
-          if (aloj) { h += leg(pts[pts.length - 1], aloj); h += node('Vuelta al alojamiento'); }
+          if (end) { h += leg(pts[pts.length - 1], end); h += node(end.emoji, end.txtVuelta); }
           return `<div id="${mapId}" style="height:180px;border-radius:0.75rem;overflow:hidden;z-index:0"></div><ol class="mt-2 space-y-1">${h}</ol>`;
         };
         el.innerHTML = days.map(day => {
           const col = cityColor(day.ciudad);
           const aloj = alojLL(day.alojamiento);
+          const endPlace = aloj ? Object.assign({}, aloj, { emoji: '🛏️', txtSalida: 'Salida del alojamiento', txtVuelta: 'Vuelta al alojamiento' }) : null;
+          const startPlace = day.inicio ? { lat: day.inicio.lat, lng: day.inicio.lng, nombre: day.inicio.nombre, emoji: day.inicio.emoji || '✈️', txtSalida: 'Salida: ' + (day.inicio.nombre || '') } : endPlace;
           const liItems = arr => (arr || []).map(it => `
             <li class="text-xs text-slate-600 leading-relaxed">
               • <b>${it.n}</b>${it.kids ? ' <span title="A los niños les encanta" style="white-space:nowrap">👍🧒</span>' : ''}${it.a ? ` <span class="text-slate-400">· ${it.a}</span>` : ''}${it.h ? ` <span class="text-rose-500">· 🕒 ${it.h}</span>` : ''}
@@ -714,10 +716,10 @@
           const items = liItems(day.items);
           let mapsSection = '';
           if (day.opciones && day.opciones.some(o => (o.pts || []).length)) {
-            mapsSection = day.opciones.map((op, oi) => `<div style="margin-top:8px"><div style="font-size:10px;font-weight:800;color:${col};margin-bottom:3px">🗺️ ${op.titulo}</div>${mlHtml('mm-' + day.d + '-' + oi, op.pts || [], col, aloj)}</div>`).join('');
-            if ((day.pts || []).length) mapsSection += `<div style="margin-top:8px"><div style="font-size:10px;font-weight:800;color:${col};margin-bottom:3px">🗺️ Común a las dos</div>${mlHtml('mm-' + day.d + '-c', day.pts, col, aloj)}</div>`;
+            mapsSection = day.opciones.map((op, oi) => `<div style="margin-top:8px"><div style="font-size:10px;font-weight:800;color:${col};margin-bottom:3px">🗺️ ${op.titulo}</div>${mlHtml('mm-' + day.d + '-' + oi, op.pts || [], col, startPlace, endPlace)}</div>`).join('');
+            if ((day.pts || []).length) mapsSection += `<div style="margin-top:8px"><div style="font-size:10px;font-weight:800;color:${col};margin-bottom:3px">🗺️ Común a las dos</div>${mlHtml('mm-' + day.d + '-c', day.pts, col, startPlace, endPlace)}</div>`;
           } else {
-            mapsSection = mlHtml('mm-' + day.d, day.pts || [], col, aloj);
+            mapsSection = mlHtml('mm-' + day.d, day.pts || [], col, startPlace, endPlace);
           }
           return `
             <div id="dia-${day.d}" class="section-card p-5" style="border-left:5px solid ${col};scroll-margin-top:80px">
@@ -738,14 +740,12 @@
 
         // Mini-mapas (por día o por opción A/B) con alojamiento como inicio/fin
         MAPSPECS.forEach(spec => {
-          const pts = spec.pts, col = spec.col, aloj = spec.aloj;
+          const pts = spec.pts, col = spec.col, start = spec.start, end = spec.end;
+          const mk = pl => L.marker([pl.lat, pl.lng], { icon: L.divIcon({ className: '', iconSize: [22, 22], iconAnchor: [11, 11], html: `<div style="background:#1e293b;color:#fff;width:22px;height:22px;border-radius:50%;border:2px solid #fff;box-shadow:0 1px 3px rgba(0,0,0,.4);display:flex;align-items:center;justify-content:center;font-size:12px">${pl.emoji}</div>` }) }).bindPopup(`<b>${pl.emoji} ${pl.nombre}</b>`);
           const mp = L.map(spec.id, { zoomControl: false, attributionControl: false, scrollWheelZoom: false });
           L.tileLayer('https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png', { maxZoom: 19 }).addTo(mp);
           const latlngs = [], bounds = [];
-          if (aloj) {
-            L.marker([aloj.lat, aloj.lng], { icon: L.divIcon({ className: '', iconSize: [22, 22], iconAnchor: [11, 11], html: `<div style="background:#1e293b;color:#fff;width:22px;height:22px;border-radius:50%;border:2px solid #fff;box-shadow:0 1px 3px rgba(0,0,0,.4);display:flex;align-items:center;justify-content:center;font-size:12px">🛏️</div>` }) }).bindPopup(`<b>🛏️ ${aloj.nombre}</b>`).addTo(mp);
-            latlngs.push([aloj.lat, aloj.lng]); bounds.push([aloj.lat, aloj.lng]);
-          }
+          if (start) { mk(start).addTo(mp); latlngs.push([start.lat, start.lng]); bounds.push([start.lat, start.lng]); }
           pts.forEach((p, i) => {
             latlngs.push([p.lat, p.lng]); bounds.push([p.lat, p.lng]);
             L.marker([p.lat, p.lng], {
@@ -753,7 +753,7 @@
                 html: `<div style="background:${col};color:#fff;width:20px;height:20px;border-radius:50%;border:2px solid #fff;box-shadow:0 1px 3px rgba(0,0,0,.4);display:flex;align-items:center;justify-content:center;font-size:11px;font-weight:700">${i + 1}</div>` })
             }).bindPopup(`<b>${i + 1}. ${p.n}</b>`).addTo(mp);
           });
-          if (aloj) latlngs.push([aloj.lat, aloj.lng]);
+          if (end) { if (!start || end.lat !== start.lat || end.lng !== start.lng) { mk(end).addTo(mp); bounds.push([end.lat, end.lng]); } latlngs.push([end.lat, end.lng]); }
           if (latlngs.length > 1) L.polyline(latlngs, { color: col, weight: 2, opacity: 0.6, dashArray: '4,4' }).addTo(mp);
           if (bounds.length === 1) mp.setView(bounds[0], 15);
           else mp.fitBounds(bounds, { padding: [25, 25] });
