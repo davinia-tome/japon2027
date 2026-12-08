@@ -676,6 +676,12 @@
               "n": "Pedir la fortuna con un ema de conejo en el Okazaki-jinja (el 'santuario de los conejos')",
               "a": "Okazaki",
               "kids": true
+            },
+            {
+              "n": "Cenar ramen en la famosa Ichijōji Ramen Street (la 'calle del ramen' de Kioto, al NE)",
+              "a": "Ichijōji",
+              "h": "tarde-noche",
+              "kids": true
             }
           ],
           "pts": [
@@ -708,6 +714,11 @@
               "n": "Okazaki-jinja (岡崎神社, santuario de los conejos)",
               "lat": 35.01733,
               "lng": 135.78893
+            },
+            {
+              "n": "Ichijōji Ramen Street (calle del ramen)",
+              "lat": 35.04421,
+              "lng": 135.78742
             }
           ]
         },
@@ -720,7 +731,7 @@
               "kids": true
             },
             {
-              "n": "Sendero a Kurama-dera y baño en Kurama Onsen; de camino, ramen en Ichijōji Ramen Street",
+              "n": "Sendero a Kurama-dera y baño en Kurama Onsen",
               "a": "Kurama/Ichijōji",
               "kids": true
             }
@@ -750,11 +761,6 @@
               "n": "Kibune Kawadoko (comida sobre el río)",
               "lat": 35.121,
               "lng": 135.7625
-            },
-            {
-              "n": "Ichijōji Ramen Street (calle del ramen)",
-              "lat": 35.04421,
-              "lng": 135.78742
             },
             {
               "n": "Kurama Onsen (baño al aire libre)",
