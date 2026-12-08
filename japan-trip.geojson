@@ -1997,8 +1997,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          135.776634,
-          35.003587
+          135.7598,
+          35.000825
         ]
       },
       "properties": {
@@ -2007,9 +2007,9 @@
         "city": "Kioto",
         "area": "Centro de Kioto (Yasaka-jinja / Shijo-Karasuma)",
         "station": "Shijo (linea Karasuma, metro) y Karasuma (Hankyu); Gion-Shijo (Keihan)",
-        "notes": "El gran festival de Kioto, durante TODO julio. Puntos fuertes: los desfiles de carrozas yamaboko (Yamaboko Junko) ~17 jul (Saki Matsuri) y ~24 jul (Ato Matsuri), y las noches 'yoiyama' previas (14-16 y 21-23 jul) con las carrozas iluminadas y puestos de comida en el centro. COINCIDE con las fechas del viaje (jul 2027) - VERIFICAR fechas exactas del ano. Origen en el santuario Yasaka; las carrozas se concentran en la zona Shijo-Karasuma. Coordenadas OSM (geocodificado).",
+        "notes": "El gran festival de Kioto, durante TODO julio. Puntos fuertes: los desfiles de carrozas yamaboko (Yamaboko Junko) ~17 jul (Saki Matsuri) y ~24 jul (Ato Matsuri), y las noches 'yoiyama' previas (14-16 y 21-23 jul) con las carrozas iluminadas y puestos de comida en el centro. COINCIDE con las fechas del viaje (jul 2027) - VERIFICAR fechas exactas del ano. Origen en el santuario Yasaka; las carrozas se concentran en la zona Shijo-Karasuma. Coordenadas OSM (geocodificado). Punto de inicio del desfile Yamahoko Junkō (cruce Shijō-Karasuma). Coordenadas exactas (Google Maps).",
         "hours": "Todo julio. Yoiyama (Saki) 14-16 jul 18:00-23:00 (carrozas iluminadas, calles peatonales); Desfile Yamahoko Junko (Saki) sab 17 jul desde 09:00 (~hasta 11:30-13:00), 23 carrozas por Shijo/Kawaramachi/Oike; Yoiyama (Ato) 21-23 jul tarde-noche (sin puestos); Desfile (Ato) sab 24 jul desde 09:30 (~hasta 11:50), 11 carrozas en sentido inverso.",
-        "url": "https://kyoto.travel/en/travel-inspiration/gion-matsuri-festival/",
+        "url": "https://maps.app.goo.gl/F4yrRVQfzErBZ4Up8",
         "priority": "alta",
         "day": null,
         "marker-color": "#e67e22",
