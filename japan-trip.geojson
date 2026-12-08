@@ -7380,8 +7380,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          135.765418,
-          34.983745
+          135.764937,
+          34.983716
         ]
       },
       "properties": {
@@ -7390,9 +7390,9 @@
         "city": "Kioto",
         "area": "Shimogyo-ku (Hachijō-dōri, junto a la estación de Kioto)",
         "station": "Kyoto Station",
-        "notes": "Museo de ARTE DIGITAL INMERSIVO de teamLab en Kioto, CUBIERTO y con aire acondicionado: salas interactivas de luz, agua y proyecciones que encantan a los niños. Ideal como refugio en las horas de más calor. Junto a la estación de Kioto. Conviene reservar entrada online por franja horaria. Coordenadas OSM (geocodificado); pasar enlace de Google Maps para fijarlas exactas.",
+        "notes": "Museo de ARTE DIGITAL INMERSIVO de teamLab en Kioto, CUBIERTO y con aire acondicionado: salas interactivas de luz, agua y proyecciones que encantan a los niños. Ideal como refugio en las horas de más calor. Junto a la estación de Kioto. Conviene reservar entrada online por franja horaria. Coordenadas exactas (Google Maps).",
         "hours": null,
-        "url": "https://share.google/e3U8AthTMF9aGzXUe",
+        "url": "https://maps.app.goo.gl/bZV3YdM6mBjMB2UJ8",
         "priority": "alta",
         "day": null,
         "marker-color": "#f1c40f",
