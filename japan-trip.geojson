@@ -7273,6 +7273,31 @@
         "tabelog": "https://tabelog.com/en/osaka/A2701/A270201/27066967/",
         "tabelog_score": "⭐ 3.21"
       }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          135.507041,
+          34.666443
+        ]
+      },
+      "properties": {
+        "name": "Mercado Kuromon (Kuromon Ichiba)",
+        "category": "restaurante",
+        "city": "Osaka",
+        "area": "Nipponbashi (cerca de Namba/Dōtonbori)",
+        "station": "Nippombashi / Namba",
+        "notes": "'La cocina de Osaka': mercado cubierto de ~580 m con puestos de marisco a la brasa (vieiras, ostras, atún, cangrejo), wagyu, fruta, takoyaki y dulces para picar sobre la marcha. Mejor por la mañana/mediodía (muchos puestos cierran por la tarde). Muy del gusto de los niños. Coordenadas OSM (geocodificado).",
+        "hours": "Mejor 9:00–15:00 (varía por puesto)",
+        "url": null,
+        "priority": "alta",
+        "day": null,
+        "marker-color": "#e74c3c",
+        "marker-symbol": "restaurant",
+        "plato": "Mercado (marisco a la brasa)"
+      }
     }
   ]
 }

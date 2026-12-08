@@ -283,7 +283,7 @@
         if (sym === 'religious-buddhist' || has('templo', 'temple', '-dera', 'nenbutsu', 'kannon')) return '🛕';
         if (sym === 'castle' || has('castillo', 'castle')) return '🏯';
         if (has('mirador', 'sky', 'observ', 'skytree', '展望', 'government building', 'hikarie', 'tower', 'torre')) return '🔭';
-        if (sym === 'swimming' || has('piscina', 'pool', 'seawater', 'acuático', 'acuatico', 'water', 'spa world')) return '🏊';
+        if (sym === 'swimming' || has('piscina', 'pool', 'seawater', 'acuático', 'acuatico', 'water', 'spa world', 'spa land', 'agua', 'fuente', 'chorro', 'jabujabu', 'ashiyu', 'onsen', 'pies al agua')) return '🏊';
         if (sym === 'park' || sym === 'garden' || has('parque', 'park', 'jardín', 'jardin', 'garden', 'gyoen')) return '🌳';
         if (has('calle', 'street', 'yokocho', '横丁', 'pontocho', 'dōtonbori', 'dotonbori', 'galería', 'galeria', 'shopping', 'arcade', 'mercado', 'market', 'naramachi', 'barrio', 'road', '-dori', '-dōri', 'ruta')) return '🏮';
         if (has('cascada', 'falls', 'bosque', 'bambú', 'bamboo', 'río ', 'river', 'monte', 'sendero')) return '🌿';
@@ -299,11 +299,12 @@
         return `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent((p.name||'') + ' ' + (p.city||''))}`;
       }
 
-      function pinIcon(cat) {
+      function pinIcon(cat, name) {
         const c = catOf(cat);
+        const emoji = name ? ptIcon(name) : c.emoji;
         return L.divIcon({
           className: '',
-          html: `<div class="marker-pin" style="background:${c.color}"><span>${c.emoji}</span></div>`,
+          html: `<div class="marker-pin" style="background:${c.color}"><span>${emoji}</span></div>`,
           iconSize: [30, 30], iconAnchor: [15, 30], popupAnchor: [0, -28],
         });
       }
@@ -442,7 +443,7 @@
           const g = f.geometry.coordinates;
           if (!g || g[0] == null || g[1] == null) return;
           const p = f.properties;
-          const m = L.marker([g[1], g[0]], { icon: pinIcon(p.category) });
+          const m = L.marker([g[1], g[0]], { icon: pinIcon(p.category, p.name) });
           m.bindPopup(`
             <div style="min-width:180px">
               <b>${p.name}</b><br>
