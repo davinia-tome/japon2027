@@ -7374,6 +7374,30 @@
         "marker-symbol": "restaurant",
         "plato": "Mochi (dulces)"
       }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          135.765418,
+          34.983745
+        ]
+      },
+      "properties": {
+        "name": "teamLab Biovortex Kyoto (arte digital cubierto)",
+        "category": "museo",
+        "city": "Kioto",
+        "area": "Shimogyo-ku (Hachijō-dōri, junto a la estación de Kioto)",
+        "station": "Kyoto Station",
+        "notes": "Museo de ARTE DIGITAL INMERSIVO de teamLab en Kioto, CUBIERTO y con aire acondicionado: salas interactivas de luz, agua y proyecciones que encantan a los niños. Ideal como refugio en las horas de más calor. Junto a la estación de Kioto. Conviene reservar entrada online por franja horaria. Coordenadas OSM (geocodificado); pasar enlace de Google Maps para fijarlas exactas.",
+        "hours": null,
+        "url": "https://share.google/e3U8AthTMF9aGzXUe",
+        "priority": "alta",
+        "day": null,
+        "marker-color": "#f1c40f",
+        "marker-symbol": "museum"
+      }
     }
   ]
 }

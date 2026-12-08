@@ -574,8 +574,10 @@
           "kids": true
         },
         {
-          "n": "Refugio de mediodía a cubierto (grandes almacenes de Shijō o Kyoto Station)",
-          "h": "mediodía"
+          "n": "Refugio de mediodía (❄️): teamLab Biovortex, museo de arte digital inmersivo cubierto junto a la estación de Kioto",
+          "a": "Kyoto Station",
+          "h": "13–16 h",
+          "kids": true
         },
         {
           "n": "Pasear por Pontocho y la orilla del Kamogawa al fresco (tarde-noche)",
@@ -592,7 +594,7 @@
           "a": "Gion"
         }
       ],
-      "mediodia": "A cubierto: grandes almacenes de Shijō (Daimaru/Takashimaya) o Kyoto Station; el desfile es por la mañana.",
+      "mediodia": "A cubierto en las horas de calor: teamLab Biovortex (arte digital, ❄️) junto a la estación de Kioto; alternativa, los grandes almacenes de Shijō (Daimaru/Takashimaya). El desfile es por la mañana.",
       "pts": [
         {
           "n": "Gion Matsuri (festival de julio)",
@@ -623,6 +625,11 @@
           "n": "Kennin-ji (建仁寺)",
           "lat": 35.00026,
           "lng": 135.77374
+        },
+        {
+          "n": "teamLab Biovortex Kyoto (arte digital cubierto)",
+          "lat": 34.983745,
+          "lng": 135.765418
         }
       ]
     },
