@@ -5880,8 +5880,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          135.50915,
-          34.70416
+          135.509037,
+          34.704034
         ]
       },
       "properties": {
@@ -5890,7 +5890,7 @@
         "city": "Osaka",
         "area": "Kita-ku (junto a Kids Plaza Osaka)",
         "station": "Ogimachi / Tenma",
-        "notes": "Parque del centro de Osaka con gran zona de juegos infantiles y un arroyo poco profundo en verano para chapotear. Justo AL LADO del museo interactivo Kids Plaza Osaka (aire acondicionado para las horas de calor). Combina con el Castillo de Osaka (pocas paradas de metro). Coordenadas OSM.",
+        "notes": "Parque del centro de Osaka con gran zona de juegos infantiles y un arroyo poco profundo en verano para chapotear. Justo AL LADO del museo interactivo Kids Plaza Osaka (aire acondicionado para las horas de calor). Combina con el Castillo de Osaka (pocas paradas de metro). Coordenadas exactas (Google Maps).",
         "hours": null,
         "url": null,
         "priority": "media",
@@ -7397,6 +7397,30 @@
         "day": null,
         "marker-color": "#f1c40f",
         "marker-symbol": "museum"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          135.53296,
+          34.721081
+        ]
+      },
+      "properties": {
+        "name": "Nishinamibashi Park (juegos de agua)",
+        "category": "actividad",
+        "city": "Osaka",
+        "area": "Asahi-ku/Miyakojima (norte, junto al río Ōkawa)",
+        "station": "Senbayashi / Miyakojima",
+        "notes": "Parque de barrio en el norte de Osaka con ZONA DE AGUA/fuentes para que los niños chapoteen en verano. Gratis y muy local. Coordenadas exactas (Google Maps).",
+        "hours": null,
+        "url": "https://maps.app.goo.gl/oD38ygEAkADfsdnL6",
+        "priority": "media",
+        "day": null,
+        "marker-color": "#e67e22",
+        "marker-symbol": "swimming"
       }
     }
   ]
