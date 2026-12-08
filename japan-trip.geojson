@@ -7298,6 +7298,33 @@
         "marker-symbol": "restaurant",
         "plato": "Mercado (marisco a la brasa)"
       }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          135.503363,
+          34.665217
+        ]
+      },
+      "properties": {
+        "name": "Takoyaki Wanaka Sennichimae (takoyaki) - Osaka",
+        "category": "restaurante",
+        "city": "Osaka",
+        "area": "",
+        "station": null,
+        "notes": "Sitio para comer TAKOYAKI (bolitas de pulpo) en Osaka. Coordenadas exactas (Google Maps).",
+        "hours": null,
+        "url": "https://maps.app.goo.gl/f3nyYggcwdLF1rye9",
+        "priority": "media",
+        "day": null,
+        "marker-color": "#e74c3c",
+        "marker-symbol": "restaurant",
+        "plato": "Takoyaki",
+        "tabelog": "https://tabelog.com/en/osaka/A2701/A270202/27002320/",
+        "tabelog_score": "⭐ 3.49"
+      }
     }
   ]
 }

@@ -41,6 +41,11 @@
           "n": "Comprar la tarta de queso temblorosa de Rikuro's (recién horneada, en Namba)",
           "a": "Namba",
           "kids": true
+        },
+        {
+          "n": "Probar el takoyaki de Takoyaki Wanaka (Sennichimae; ⭐ Tabelog 3,49), a un paso de Dōtonbori",
+          "a": "Sennichimae/Namba",
+          "kids": true
         }
       ],
       "mediodia": "Llegáis a mediodía (KIX ~12:40): las horas de más calor pasan entre el aeropuerto, el tren (con AC) y el check-in. Si por la tarde aprieta, refresco en Spa World (piscinas cubiertas, al lado de la base) o la explanada de Tenshiba.",
@@ -99,6 +104,11 @@
           "n": "Rikuro's (tarta de queso) - Namba Honten",
           "lat": 34.66557,
           "lng": 135.50233
+        },
+        {
+          "n": "Takoyaki Wanaka Sennichimae (takoyaki) - Osaka",
+          "lat": 34.665217,
+          "lng": 135.503363
         }
       ],
       "inicio": {
