@@ -7349,6 +7349,31 @@
         "marker-color": "#3498db",
         "marker-symbol": "shop"
       }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          135.828857,
+          34.681925
+        ]
+      },
+      "properties": {
+        "name": "Nakatanidō (中谷堂, mochi en directo) - Nara",
+        "category": "restaurante",
+        "city": "Nara",
+        "area": "Higashimuki (galería comercial, camino al Parque de Nara)",
+        "station": "Kintetsu Nara",
+        "notes": "Famosa tienda de MOCHI de Nara: hacen el 'mochitsuki' EN DIRECTO, golpeando el mochi con mazos a toda velocidad (un espectáculo que encanta a los niños). Su estrella es el yomogi mochi (de artemisa) relleno de anko, recién hecho y calentito. Está en la galería Higashimuki, de camino al Parque de Nara. Coordenadas OSM.",
+        "hours": null,
+        "url": "https://share.google/e1MzdgZ2SaYnCKtAT",
+        "priority": "alta",
+        "day": null,
+        "marker-color": "#e74c3c",
+        "marker-symbol": "restaurant",
+        "plato": "Mochi (dulces)"
+      }
     }
   ]
 }

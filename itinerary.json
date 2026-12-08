@@ -364,6 +364,11 @@
           "kids": true
         },
         {
+          "n": "Ver cómo hacen el mochi a mazazos en directo en Nakatanidō y probar el yomogi mochi calentito",
+          "a": "Higashimuki",
+          "kids": true
+        },
+        {
           "n": "Ver el Gran Buda en el templo Tōdai-ji",
           "a": "Nara",
           "kids": true
@@ -398,6 +403,11 @@
           "n": "FUUTEI (ryokan japonés) - Kioto (Mibu)",
           "lat": 35.008059,
           "lng": 135.740078
+        },
+        {
+          "n": "Nakatanidō (中谷堂, mochi en directo) - Nara",
+          "lat": 34.681925,
+          "lng": 135.828857
         }
       ]
     },
