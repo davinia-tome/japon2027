@@ -7246,6 +7246,33 @@
         "marker-symbol": "restaurant",
         "plato": "Dulces (tarta de queso)"
       }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          135.501195,
+          34.671871
+        ]
+      },
+      "properties": {
+        "name": "Cheese Tart Pablo Shinsaibashi - Osaka",
+        "category": "restaurante",
+        "city": "Osaka",
+        "area": "",
+        "station": null,
+        "notes": "Tienda de TARTA DE QUESO en Osaka. Coordenadas exactas (Google Maps).",
+        "hours": null,
+        "url": "https://maps.app.goo.gl/EuHvRG6z298xo93R8",
+        "priority": "media",
+        "day": null,
+        "marker-color": "#e74c3c",
+        "marker-symbol": "restaurant",
+        "plato": "Dulces (tarta de queso)",
+        "tabelog": "https://tabelog.com/en/osaka/A2701/A270201/27066967/",
+        "tabelog_score": "⭐ 3.21"
+      }
     }
   ]
 }

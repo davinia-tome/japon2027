@@ -214,6 +214,11 @@
               "n": "Nintendo y Pokémon en Daimaru Shinsaibashi (❄️) y comer en Dōtonbori (okonomiyaki en Chibo, udon en Dōtonbori Imai)",
               "a": "Shinsaibashi/Dōtonbori",
               "kids": true
+            },
+            {
+              "n": "Probar la tarta de queso recién horneada de Cheese Tart Pablo (Shinsaibashi; ⭐ Tabelog 3,21)",
+              "a": "Shinsaibashi",
+              "kids": true
             }
           ],
           "pts": [
@@ -256,6 +261,11 @@
               "n": "Dotonbori Imai (kitsune udon)",
               "lat": 34.66856,
               "lng": 135.50271
+            },
+            {
+              "n": "Cheese Tart Pablo Shinsaibashi - Osaka",
+              "lat": 34.671871,
+              "lng": 135.501195
             }
           ]
         }
