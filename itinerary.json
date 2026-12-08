@@ -201,7 +201,7 @@
           "titulo": "Opción B · Osaka ciudad + agua",
           "items": [
             {
-              "n": "Picar en el Mercado Kuromon: marisco a la brasa (vieiras, atún), wagyu, takoyaki y fruta (mejor a mediodía)",
+              "n": "Picar en el Mercado Kuromon: marisco a la brasa (vieiras, atún), wagyu, takoyaki y fruta (abre de mañana a media tarde; buen primer bocado de camino al centro)",
               "a": "Nipponbashi",
               "h": "mediodía",
               "kids": true
@@ -239,36 +239,6 @@
               "lng": 135.507041
             },
             {
-              "n": "Grand Green Osaka (fuentes/agua, Umekita)",
-              "lat": 34.70431,
-              "lng": 135.49346
-            },
-            {
-              "n": "Grand Front Osaka (plaza de agua)",
-              "lat": 34.70396,
-              "lng": 135.49474
-            },
-            {
-              "n": "Parque Ogimachi (juegos + arroyo de verano)",
-              "lat": 34.70416,
-              "lng": 135.50915
-            },
-            {
-              "n": "Tenjinbashisuji Shopping Street",
-              "lat": 34.70088,
-              "lng": 135.51163
-            },
-            {
-              "n": "Castillo de Osaka",
-              "lat": 34.68726,
-              "lng": 135.52585
-            },
-            {
-              "n": "Daimaru Shinsaibashi (grandes almacenes)",
-              "lat": 34.67326,
-              "lng": 135.50096
-            },
-            {
               "n": "Chibo (okonomiyaki) - Dotonbori",
               "lat": 34.66884,
               "lng": 135.5039
@@ -282,6 +252,36 @@
               "n": "Cheese Tart Pablo Shinsaibashi - Osaka",
               "lat": 34.671871,
               "lng": 135.501195
+            },
+            {
+              "n": "Daimaru Shinsaibashi (grandes almacenes)",
+              "lat": 34.67326,
+              "lng": 135.50096
+            },
+            {
+              "n": "Castillo de Osaka",
+              "lat": 34.68726,
+              "lng": 135.52585
+            },
+            {
+              "n": "Tenjinbashisuji Shopping Street",
+              "lat": 34.70088,
+              "lng": 135.51163
+            },
+            {
+              "n": "Parque Ogimachi (juegos + arroyo de verano)",
+              "lat": 34.70416,
+              "lng": 135.50915
+            },
+            {
+              "n": "Grand Front Osaka (plaza de agua)",
+              "lat": 34.70396,
+              "lng": 135.49474
+            },
+            {
+              "n": "Grand Green Osaka (fuentes/agua, Umekita)",
+              "lat": 34.70431,
+              "lng": 135.49346
             }
           ]
         }
