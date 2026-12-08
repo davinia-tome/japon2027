@@ -56,11 +56,6 @@
           "lng": 135.50135
         },
         {
-          "n": "Sanmi Tsutenkaku 502 (alojamiento Osaka - RESERVA TEMPORAL)",
-          "lat": 34.654009,
-          "lng": 135.508692
-        },
-        {
           "n": "Chibo (okonomiyaki) - Dotonbori",
           "lat": 34.66884,
           "lng": 135.5039
@@ -398,11 +393,6 @@
           "n": "Naramachi (barrio antiguo)",
           "lat": 34.678357,
           "lng": 135.837091
-        },
-        {
-          "n": "FUUTEI (ryokan japonés) - Kioto (Mibu)",
-          "lat": 35.008059,
-          "lng": 135.740078
         },
         {
           "n": "Nakatanidō (中谷堂, mochi en directo) - Nara",
@@ -806,11 +796,6 @@
           "n": "Torneo de sumo de Nagoya (Nagoya Basho)",
           "lat": 35.1844,
           "lng": 136.8967
-        },
-        {
-          "n": "Kuretake Inn Premium Meieki-minami",
-          "lat": 35.16655,
-          "lng": 136.88642
         }
       ]
     },
@@ -843,11 +828,6 @@
           "n": "Nagashima Onsen / Nagashima Spa Land",
           "lat": 35.03067,
           "lng": 136.73334
-        },
-        {
-          "n": "Kuretake Inn Premium Meieki-minami",
-          "lat": 35.16655,
-          "lng": 136.88642
         }
       ]
     },
@@ -886,11 +866,6 @@
           "n": "Iga-ryu Ninja Museum",
           "lat": 34.77161,
           "lng": 136.12919
-        },
-        {
-          "n": "Kuretake Inn Premium Meieki-minami",
-          "lat": 35.16655,
-          "lng": 136.88642
         }
       ]
     },
@@ -927,11 +902,6 @@
           "n": "Hisaya Odori Park",
           "lat": 35.171,
           "lng": 136.908
-        },
-        {
-          "n": "Kuretake Inn Premium Meieki-minami",
-          "lat": 35.16655,
-          "lng": 136.88642
         }
       ]
     },
@@ -969,11 +939,6 @@
           "n": "Yanaka Ginza (calle de comida callejera)",
           "lat": 35.72767,
           "lng": 139.76532
-        },
-        {
-          "n": "Louis Stage Iriya (alojamiento Tokio - RESERVADO)",
-          "lat": 35.719794,
-          "lng": 139.789363
         },
         {
           "n": "Animate Ikebukuro (tienda insignia)",
