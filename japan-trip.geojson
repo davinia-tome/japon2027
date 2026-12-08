@@ -7325,6 +7325,30 @@
         "tabelog": "https://tabelog.com/en/osaka/A2701/A270202/27002320/",
         "tabelog_score": "⭐ 3.49"
       }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          135.552958,
+          34.723977
+        ]
+      },
+      "properties": {
+        "name": "Senbayashi Shōtengai (galería comercial local)",
+        "category": "tienda",
+        "city": "Osaka",
+        "area": "Asahi-ku (estación Senbayashi, líneas Keihan/Tanimachi)",
+        "station": "Senbayashi / Shimizu",
+        "notes": "Larga galería comercial cubierta MUY LOCAL y económica de Osaka (Asahi-ku): comida callejera, croquetas, dulces, verdura y tiendas de barrio a precios populares, sin turismo. Ambiente auténtico del día a día. Coordenadas exactas (Google Maps).",
+        "hours": null,
+        "url": "https://maps.app.goo.gl/PHnxqLjLQhCFAaQt8",
+        "priority": "media",
+        "day": null,
+        "marker-color": "#3498db",
+        "marker-symbol": "shop"
+      }
     }
   ]
 }
