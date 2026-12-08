@@ -560,17 +560,26 @@
       },
       "items": [
         {
-          "n": "Ver el gran desfile de carrozas Yamahoko Junko del Gion Matsuri",
-          "a": "Shijō/Kawaramachi",
-          "h": "desde ~09:00"
+          "n": "Ver el gran desfile de carrozas Yamahoko Junkō del Gion Matsuri (arranca en Shijō-Karasuma)",
+          "a": "Shijō-Karasuma",
+          "h": "mañana",
+          "kids": true
+        },
+        {
+          "n": "Picar por el Mercado Nishiki ('la cocina de Kioto')",
+          "a": "Nishiki",
+          "h": "media mañana",
+          "kids": true
         },
         {
           "n": "Comer ramen en Wajōryōmen Sugari (⭐ Tabelog 3,66)",
-          "a": "Shijō"
+          "a": "centro",
+          "h": "comida",
+          "kids": true
         },
         {
           "n": "Merendar dónuts artesanales en Hitsuji Doughnuts",
-          "a": "centro",
+          "a": "centro-norte",
           "kids": true
         },
         {
@@ -580,18 +589,16 @@
           "kids": true
         },
         {
-          "n": "Pasear por Pontocho y la orilla del Kamogawa al fresco (tarde-noche)",
-          "a": "centro",
-          "kids": true
-        },
-        {
-          "n": "Picar por el Mercado Nishiki ('la cocina de Kioto')",
-          "a": "Nishiki",
-          "kids": true
-        },
-        {
           "n": "Ver el techo del dragón gemelo del templo zen Kennin-ji (en Gion)",
-          "a": "Gion"
+          "a": "Gion",
+          "h": "tarde",
+          "kids": false
+        },
+        {
+          "n": "Pasear por Pontocho y la orilla del Kamogawa al fresco",
+          "a": "Pontocho",
+          "h": "tarde-noche",
+          "kids": true
         }
       ],
       "mediodia": "A cubierto en las horas de calor: teamLab Biovortex (arte digital, ❄️) junto a la estación de Kioto; alternativa, los grandes almacenes de Shijō (Daimaru/Takashimaya). El desfile es por la mañana.",
@@ -602,9 +609,9 @@
           "lng": 135.7598
         },
         {
-          "n": "Pontocho (callejon tradicional)",
-          "lat": 35.00393,
-          "lng": 135.77104
+          "n": "Mercado Nishiki (Nishiki Ichiba)",
+          "lat": 35.00502,
+          "lng": 135.76557
         },
         {
           "n": "Wajoryomen Sugari (ramen) - Kioto",
@@ -617,9 +624,9 @@
           "lng": 135.76494
         },
         {
-          "n": "Mercado Nishiki (Nishiki Ichiba)",
-          "lat": 35.00502,
-          "lng": 135.76557
+          "n": "teamLab Biovortex Kyoto (arte digital cubierto)",
+          "lat": 34.983716,
+          "lng": 135.764937
         },
         {
           "n": "Kennin-ji (建仁寺)",
@@ -627,9 +634,9 @@
           "lng": 135.77374
         },
         {
-          "n": "teamLab Biovortex Kyoto (arte digital cubierto)",
-          "lat": 34.983716,
-          "lng": 135.764937
+          "n": "Pontocho (callejon tradicional)",
+          "lat": 35.00393,
+          "lng": 135.77104
         }
       ]
     },
