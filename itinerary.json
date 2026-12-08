@@ -196,6 +196,12 @@
           "titulo": "Opción B · Osaka ciudad + agua",
           "items": [
             {
+              "n": "Picar en el Mercado Kuromon: marisco a la brasa (vieiras, atún), wagyu, takoyaki y fruta (mejor a mediodía)",
+              "a": "Nipponbashi",
+              "h": "mediodía",
+              "kids": true
+            },
+            {
               "n": "Ver el exterior del Castillo de Osaka",
               "a": "Osaka-jō",
               "kids": true
@@ -222,6 +228,11 @@
             }
           ],
           "pts": [
+            {
+              "n": "Mercado Kuromon (Kuromon Ichiba)",
+              "lat": 34.666443,
+              "lng": 135.507041
+            },
             {
               "n": "Grand Green Osaka (fuentes/agua, Umekita)",
               "lat": 34.70431,
