@@ -92,11 +92,6 @@
       </div>
     </nav>
 
-    <!-- Stats -->
-    <section class="py-10 max-w-6xl mx-auto px-6">
-      <div id="stats" class="grid grid-cols-2 md:grid-cols-6 gap-4 text-center"></div>
-    </section>
-
     <!-- Calendario -->
     <section id="calendario" class="py-6 max-w-6xl mx-auto px-6">
       <div class="section-card p-6 md:p-8">
@@ -333,21 +328,6 @@
         document.querySelectorAll('[data-cat]').forEach(card => {
           card.style.display = active.has(card.dataset.cat) ? '' : 'none';
         });
-      }
-
-      function renderStats(feats) {
-        const byCity = {};
-        feats.forEach(f => { const c = f.properties.city || 'Sin ciudad'; byCity[c] = (byCity[c]||0)+1; });
-        const el = document.getElementById('stats');
-        const cards = [['Lugares', feats.length, '📌']];
-        CITY_ORDER.forEach(c => { if (byCity[c]) cards.push([c, byCity[c], '🏙️']); });
-        Object.keys(byCity).forEach(c => { if (!CITY_ORDER.includes(c) && c!=='Sin ciudad') cards.push([c, byCity[c], '🏙️']); });
-        el.innerHTML = cards.map(([l,n,e]) => `
-          <div class="section-card py-4">
-            <div class="text-2xl">${e}</div>
-            <div class="text-2xl font-black text-rose-600">${n}</div>
-            <div class="text-[10px] uppercase tracking-widest text-slate-500 font-bold">${l}</div>
-          </div>`).join('');
       }
 
       function placeCard(f) {
@@ -779,7 +759,6 @@
           const feats = geo.features || [];
           window.FE = {};
           feats.forEach(f => { const c = f.geometry.coordinates || []; window.FE[f.properties.name] = { props: f.properties, lat: (c[1] != null ? c[1] : null), lng: (c[0] != null ? c[0] : null) }; });
-          renderStats(feats);
           renderLegend();
           initMap(feats);
           renderPlaces(feats);
